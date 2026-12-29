@@ -16,6 +16,7 @@ import hk211Ca9hRaw from "@/data/exams/hk211-ca-9h.json";
 import nganHang450Raw from "@/data/banks/ngan-hang-450.json";
 import tuyenTap150Raw from "@/data/banks/tuyen-tap-150.json";
 import tomTatTrongTamRaw from "@/data/banks/tom-tat-trong-tam.json";
+import quizKhanhBangRaw from "@/data/banks/quiz-khanh-bang.json";
 
 import type { QuestionSet, QuizQuestion, SetGroup } from "@/lib/quiz-types";
 
@@ -231,6 +232,14 @@ export function loadAllQuestionSets(): {
       "Tóm tắt trọng tâm",
       null,
       tomTatTrongTamRaw
+    ),
+    buildSet(
+      "quiz-khanh-bang",
+      "bank",
+      "Quiz Khánh Băng",
+      "Quiz Khánh Băng",
+      null,
+      quizKhanhBangRaw
     ),
   ];
 

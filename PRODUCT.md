@@ -27,9 +27,9 @@ web
 ## Capabilities and Constraints
 - **Đã xác nhận:**
   - Dự án web sử dụng Next.js 16.5.3, React 19.3.1, Tailwind CSS 4 và TypeScript 5.
-  - Dùng dữ liệu JSON tĩnh thật trong `quiz-web/data/chapters/` (8 bộ), `quiz-web/data/exams/` (5 đề) và `quiz-web/data/banks/` (3 bộ); không dùng dữ liệu mẫu, không tải file, không đăng nhập, không realtime.
+  - Dùng dữ liệu JSON tĩnh thật trong `quiz-web/data/chapters/` (8 bộ), `quiz-web/data/exams/` (5 đề) và `quiz-web/data/banks/` (4 bộ); không dùng dữ liệu mẫu, không tải file, không đăng nhập, không realtime.
   - **Trang chọn bài:**
-    - Ba nhóm: **Ôn theo chương** (7 chương + Tổng hợp), **Đề kiểm tra** (5 đề HK203 & HK211) và **Ngân hàng câu hỏi** (`Ngân hàng 450 câu (2024)`, `Tuyển tập 150 câu ngân hàng đề` và `Tóm tắt trọng tâm & lưu ý tránh bẫy`). Hiển thị số câu và số câu sai đang lưu.
+    - Ba nhóm: **Ôn theo chương** (7 chương + Tổng hợp), **Đề kiểm tra** (5 đề HK203 & HK211) và **Ngân hàng câu hỏi** (`Ngân hàng 450 câu (2024)`, `Tuyển tập 150 câu ngân hàng đề`, `Tóm tắt trọng tâm & lưu ý tránh bẫy` và `Quiz Khánh Băng`). Hiển thị số câu và số câu sai đang lưu.
     - Theo chương: chọn `10`, `20`, `40` hoặc `Tất cả`, lấy ngẫu nhiên câu hỏi (ẩn mức vượt quá số câu hiện có).
     - Đề kiểm tra: luôn đủ câu và giữ đúng thứ tự đề gốc.
     - Ngân hàng câu hỏi: chọn `10`, `20`, `40` (lấy ngẫu nhiên câu hỏi) hoặc `Tất cả` (giữ đúng thứ tự gốc), giữ nguyên thứ tự đáp án.
@@ -54,7 +54,7 @@ web
 - Dữ liệu JSON thật trong `quiz-web/data/`:
   - `quiz-web/data/chapters/`: 8 file (`chuong-1.json` đến `chuong-7.json`, `tong-hop.json`) — **689 câu** duy nhất.
   - `quiz-web/data/exams/`: 5 file (`hk203-ca-13h.json`, `hk203-ca-16h.json`, `hk203-kiem-tra-lai.json`, `hk211-ca-7h.json`, `hk211-ca-9h.json`) — **197 câu**.
-  - `quiz-web/data/banks/`: 3 file (`ngan-hang-450.json` — **450 câu**, `tuyen-tap-150.json` — **150 câu**, `tom-tat-trong-tam.json` — **45 câu**).
+  - `quiz-web/data/banks/`: 4 file (`ngan-hang-450.json` — **450 câu**, `tuyen-tap-150.json` — **150 câu**, `tom-tat-trong-tam.json` — **45 câu**, `quiz-khanh-bang.json` — **15 câu**).
 - `quiz-web/needs_review.md` và `quiz-web/suspicious_answers.md`: hồ sơ đối chiếu đáp án.
 - `quiz-web/DESIGN.md`: tài liệu quy tắc thiết kế đã cập nhật.
 - **Không có sẵn (không được bịa đặt):** giải thích đáp án, nội dung lý thuyết, số liệu người dùng, testimonial hay tuyên bố tiếp thị.

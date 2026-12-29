@@ -1,0 +1,242 @@
+[
+  {
+    "id": "kb-001",
+    "question": "Mốc đánh dấu sự ra đời của chủ nghĩa xã hội khoa học là từ tác phẩm",
+    "options": [
+      "Tình cảnh giai cấp công nhân Anh",
+      "Tuyên ngôn của Đảng cộng sản",
+      "Bản thảo kinh tế-triết học 1844",
+      "Nhà nước và cách mạng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 1,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh1.jpg",
+    "sourcePage": 1
+  },
+  {
+    "id": "kb-002",
+    "question": "Học thuyết của chủ nghĩa Mác - Lênin đã làm sáng tỏ vai trò lịch sử toàn thế giới của",
+    "options": [
+      "tầng lớp trí thức",
+      "giai cấp công nhân",
+      "giai cấp nông dân",
+      "tầng lớp doanh nhân"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh2.jpg",
+    "sourcePage": 2
+  },
+  {
+    "id": "kb-003",
+    "question": "Phát minh nào của C.Mác và Ph.Ăngghen được coi là cơ sở lý luận trực tiếp hình thành nên bộ phận thứ ba trong học thuyết của C.Mác?",
+    "options": [
+      "Chủ nghĩa duy vật lịch sử",
+      "Chủ nghĩa duy vật biện chứng",
+      "Học thuyết giá trị thặng dư",
+      "Sứ mệnh lịch sử giai cấp công nhân"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 1,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh3.jpg",
+    "sourcePage": 3
+  },
+  {
+    "id": "kb-004",
+    "question": "Các nhà tư tưởng xã hội chủ nghĩa trước Mác có hạn chế cơ bản gì?",
+    "options": [
+      "Không chủ trương xóa bỏ chế độ tư hữu về tư liệu sản xuất",
+      "Không chủ trương thực hiện xóa bỏ chế độ người bóc lột người",
+      "Không phát hiện được lực lượng xã hội để sáng tạo ra xã hội mới",
+      "Xây dựng được lý luận về sứ mệnh lịch sử giai cấp công nhân."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 1,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh4.jpg",
+    "sourcePage": 4
+  },
+  {
+    "id": "kb-005",
+    "question": "Việt Nam quá độ lên chủ nghĩa xã hội bỏ qua tư bản chủ nghĩa, thực chất bỏ qua",
+    "options": [
+      "việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng",
+      "việc xác lập vị trí thống trị của quan hệ sản xuất và cơ sở hạ tầng",
+      "sự phát triển của lực lượng sản xuất và quan hệ sản xuất phù hợp",
+      "nền kinh tế thị trường nhiều thành phần và quan hệ sản xuất tư bản chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh5.jpg",
+    "sourcePage": 5
+  },
+  {
+    "id": "kb-006",
+    "question": "Chủ nghĩa Mác - Lênin là vũ khí tư tưởng để nhận thức và cải tạo thế giới của",
+    "options": [
+      "giai cấp tư sản",
+      "giai cấp nông dân",
+      "giai cấp công nhân",
+      "tầng lớp trí thức"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 1,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh6.jpg",
+    "sourcePage": 6
+  },
+  {
+    "id": "kb-007",
+    "question": "Theo quan điểm chủ nghĩa Mác- Lênin, lực lượng nào là con đẻ của nền đại công nghiệp và là sản phẩm của nền đại công nghiệp?",
+    "options": [
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Tầng lớp trí thức",
+      "Tầng lớp doanh nhân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh7.jpg",
+    "sourcePage": 7
+  },
+  {
+    "id": "kb-008",
+    "question": "Theo quan điểm chủ nghĩa Mác- Lênin, sứ mệnh lịch sử toàn thế giới của giai cấp công nhân là",
+    "options": [
+      "xóa bỏ chế độ tư bản chủ nghĩa, xây dựng chế độ cộng sản chủ nghĩa",
+      "làm cuộc cách mạng giải phóng dân tộc, xây dựng chế độ chủ nghĩa xã hội",
+      "thực hiện xóa bỏ chế độ người bóc lột người, giải phóng dân tộc khỏi áp bức",
+      "xóa bỏ chế độ tư bản chủ nghĩa, xóa bỏ chế độ người bóc lột người"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh8.jpg",
+    "sourcePage": 8
+  },
+  {
+    "id": "kb-009",
+    "question": "Theo quan điểm chủ nghĩa Mác- Lênin, nhân tố chủ quan quan trọng trong việc thực hiện thắng lợi sứ mệnh lịch sử của giai cấp công nhân là",
+    "options": [
+      "tinh thần cách mạng triệt để",
+      "tính tổ chức kỉ luật lao động",
+      "mang bản chất quốc tế",
+      "Đảng Cộng sản"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh9.jpg",
+    "sourcePage": 9
+  },
+  {
+    "id": "kb-010",
+    "question": "Một trong những đặc điểm của giai cấp công nhân Việt Nam là",
+    "options": [
+      "ra đời sau tầng lớp doanh nhân",
+      "ra đời trước giai cấp nông dân",
+      "ra đời trước giai cấp tư sản",
+      "ra đời sau giai cấp tư sản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh10.jpg",
+    "sourcePage": 10
+  },
+  {
+    "id": "kb-011",
+    "question": "Phân phối theo lao động là hình thức phân phối cơ bản của xã hội nào?",
+    "options": [
+      "Xã hội tư bản chủ nghĩa",
+      "Xã hội xã hội chủ nghĩa",
+      "Xã hội cộng sản chủ nghĩa",
+      "Xã hội phong kiến"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh11.jpg",
+    "sourcePage": 11
+  },
+  {
+    "id": "kb-012",
+    "question": "Thời kỳ phục hưng giai cấp tư sản có vị trí như thế nào đối với sự phát triển của xã hội?",
+    "options": [
+      "Là giai cấp tiến bộ, cách mạng",
+      "Là giai cấp thống trị xã hội",
+      "Là giai cấp bảo thủ lạc hậu",
+      "Là giai cấp không có lợi ích"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 1,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh12.jpg",
+    "sourcePage": 12
+  },
+  {
+    "id": "kb-013",
+    "question": "Chủ nghĩa xã hội với tư cách là một chế độ xã hội ra đời trên thực tế từ thắng lợi của cuộc",
+    "options": [
+      "cách mạng Tháng Tám năm 1945 ở Việt Nam",
+      "cách mạng Tháng Mười Nga năm 1917",
+      "cách mạng Tân Hợi năm 1911 ở Trung Quốc",
+      "cách mạng tư sản Pháp năm 1789"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh13.jpg",
+    "sourcePage": 13
+  },
+  {
+    "id": "kb-014",
+    "question": "Thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là bước quá độ",
+    "options": [
+      "trực tiếp, từ chủ nghĩa tư bản lên chủ nghĩa xã hội",
+      "gián tiếp, bỏ qua chế độ chủ nghĩa tư bản tiến lên chủ nghĩa xã hội",
+      "gián tiếp, bỏ qua chế độ phong kiến tiến lên chủ nghĩa xã hội",
+      "có qua trung gian, bỏ qua chế độ chủ nghĩa tư bản"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh14.jpg",
+    "sourcePage": 14
+  },
+  {
+    "id": "kb-015",
+    "question": "Đặc điểm chính trị - xã hội của giai cấp công nhân là",
+    "options": [
+      "vận hành các công cụ sản xuất có tính chất công nghiệp",
+      "những người lao động mang tính xã hội hóa ngày càng cao",
+      "không sở hữu tư liệu sản xuất, bị bóc lột giá trị thặng dư",
+      "tất cả các đáp án trên đều đúng"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Quiz Khánh Băng",
+    "sourceFile": "quiz_Khánh băng/anh15.jpg",
+    "sourcePage": 15
+  }
+]
