@@ -1,0 +1,722 @@
+[
+  {
+    "id": "summary-001",
+    "question": "Theo chủ nghĩa Mác - Lênin, xét về phương thức lao động, giai cấp công nhân có đặc điểm nổi bật nào sau đây?",
+    "options": [
+      "Lao động thủ công, phân tán trong các hộ gia đình và làng nghề truyền thống",
+      "Lao động bằng phương thức công nghiệp, là sản phẩm và “con đẻ” của nền đại công nghiệp",
+      "Lao động quản lý hành chính, gắn chặt với bộ máy nhà nước và sở hữu tư nhân",
+      "Lao động nông nghiệp theo mùa vụ, tự cung tự cấp và phụ thuộc vào tự nhiên"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-002",
+    "question": "Tính chất xã hội hóa trong quá trình lao động của giai cấp công nhân có xu hướng vận động như thế nào?",
+    "options": [
+      "Ổn định, ít biến đổi qua các giai đoạn công nghiệp hóa",
+      "Giảm dần do máy móc tự động thay thế hoàn toàn con người",
+      "Ngày càng cao theo sự phát triển của nền đại công nghiệp",
+      "Thay đổi ngẫu nhiên, không tuân theo quy luật khách quan"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-003",
+    "question": "Trong chế độ tư bản chủ nghĩa, đặc điểm nào phản ánh địa vị kinh tế - xã hội cơ bản của giai cấp công nhân (cần tránh nhầm lẫn với khái niệm mặt kinh tế của CNXH)?",
+    "options": [
+      "Không sở hữu tư liệu sản xuất chủ yếu của xã hội, phải bán sức lao động để sống",
+      "Trực tiếp sở hữu một phần lớn tư liệu sản xuất và điều hành doanh nghiệp",
+      "Nắm giữ quyền lực nhà nước và chi phối hệ tư tưởng thống trị",
+      "Độc lập về kinh tế, không chịu sự chi phối của quan hệ sản xuất tư bản chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-004",
+    "question": "Trong các điều kiện quy định sứ mệnh lịch sử của giai cấp công nhân, nhân tố chủ quan nào giữ vai trò quan trọng nhất?",
+    "options": [
+      "Sự phát triển về số lượng của tầng lớp trí thức",
+      "Sự ủng hộ về tài chính của giai cấp tư sản tiến bộ",
+      "Sự ra đời và lãnh đạo của Đảng Cộng sản",
+      "Trình độ phát triển của các tổ chức phi chính phủ"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-005",
+    "question": "Theo quy luật phổ biến, Đảng Cộng sản là sản phẩm của sự kết hợp giữa những yếu tố nào?",
+    "options": [
+      "Phong trào nông dân với chủ nghĩa yêu nước",
+      "Chủ nghĩa Mác - Lênin với phong trào công nhân",
+      "Chủ nghĩa Mác - Lênin với phong trào tư sản dân tộc",
+      "Phong trào công nhân với chủ nghĩa xã hội không tưởng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-006",
+    "question": "So với quy luật chung trên thế giới, quy luật ra đời của Đảng Cộng sản Việt Nam có điểm đặc thù là kết hợp thêm yếu tố nào?",
+    "options": [
+      "Phong trào dân chủ tư sản",
+      "Phong trào nông dân tự phát",
+      "Phong trào cải cách văn hóa",
+      "Phong trào yêu nước"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-007",
+    "question": "Hai xu hướng biến đổi nổi bật của giai cấp công nhân hiện nay trên thế giới là gì?",
+    "options": [
+      "Trí tuệ hóa tăng nhanh và trung lưu hóa gia tăng",
+      "Thủ công hóa tăng nhanh và nông thôn hóa gia tăng",
+      "Giảm mạnh về chất lượng và thu hẹp quy mô tuyệt đối",
+      "Tách rời hoàn toàn khỏi sản xuất công nghiệp và khoa học"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-008",
+    "question": "Việc thực hiện chế độ cổ phần hóa cho công nhân ở các nước tư bản phát triển hiện nay gắn liền với xu hướng nào?",
+    "options": [
+      "Xu hướng vô sản hóa tuyệt đối",
+      "Xu hướng thủ công hóa lao động",
+      "Xu hướng trung lưu hóa gia tăng",
+      "Xu hướng xóa bỏ hoàn toàn quan hệ làm thuê"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-009",
+    "question": "Điểm khác biệt về thời điểm ra đời của giai cấp công nhân Việt Nam so với giai cấp công nhân ở các nước tư bản phương Tây là gì?",
+    "options": [
+      "Ra đời sau giai cấp tư sản dân tộc vào giữa thế kỷ XX",
+      "Ra đời cùng lúc với cuộc cách mạng công nghiệp lần thứ hai",
+      "Ra đời sau khi giành được độc lập dân tộc năm 1945",
+      "Ra đời trước giai cấp tư sản dân tộc vào đầu thế kỷ XX"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-010",
+    "question": "Trong giai đoạn trước Cách mạng tháng Tám, giai cấp công nhân Việt Nam có nguồn gốc xuất thân chủ yếu từ đâu và trực tiếp đối kháng với lực lượng nào?",
+    "options": [
+      "Xuất thân chủ yếu từ tầng lớp tiểu tư sản, đối kháng với địa chủ phong kiến",
+      "Xuất thân chủ yếu từ giai cấp nông dân, đối kháng trực tiếp với thực dân Pháp",
+      "Xuất thân chủ yếu từ thợ thủ công thành thị, đối kháng với tư sản dân tộc",
+      "Xuất thân chủ yếu từ trí thức phong kiến, đối kháng với quân đội phát xít"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-011",
+    "question": "Trong giai đoạn hiện nay, nội dung trọng tâm trên lĩnh vực kinh tế của sứ mệnh lịch sử giai cấp công nhân Việt Nam là gì?",
+    "options": [
+      "Đi đầu trong quá trình công nghiệp hóa, hiện đại hóa đất nước",
+      "Giữ vai trò tự cung tự cấp trong sản xuất nông nghiệp truyền thống",
+      "Chuyển toàn bộ lực lượng sang khu vực kinh tế cá thể nhỏ lẻ",
+      "Tập trung phát triển độc lập ngoài sự lãnh đạo của Đảng"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-012",
+    "question": "Khi xét về mặt kinh tế của chủ nghĩa xã hội, nền tảng sở hữu cơ bản được xác lập là gì?",
+    "options": [
+      "Chế độ tư hữu tuyệt đối về mọi tư liệu sản xuất",
+      "Chế độ công hữu (sở hữu xã hội) về tư liệu sản xuất chủ yếu",
+      "Chế độ sở hữu phong kiến gắn với ruộng đất công xã",
+      "Chế độ sở hữu tư nhân cá thể giữ vai trò thống trị duy nhất"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-013",
+    "question": "Xét riêng về mặt chính trị, nhà nước và nền dân chủ trong thời kỳ quá độ lên chủ nghĩa xã hội mang bản chất của giai cấp/lực lượng nào?",
+    "options": [
+      "Toàn thể nhân dân",
+      "Nhân dân lao động nói chung",
+      "Giai cấp công nhân",
+      "Liên minh giữa giai cấp tư sản và nông dân"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-014",
+    "question": "Xét về mặt văn hóa - tư tưởng, hệ tư tưởng giữ vai trò chủ đạo trong xã hội xã hội chủ nghĩa là gì?",
+    "options": [
+      "Chủ nghĩa Mác - Lênin",
+      "Tư tưởng dân chủ tư sản",
+      "Chủ nghĩa xã hội không tưởng - phê phán",
+      "Các học thuyết duy tâm tôn giáo"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "summary-015",
+    "question": "Trong hình thái kinh tế - xã hội cộng sản chủ nghĩa, giai đoạn đầu gọi là gì và áp dụng nguyên tắc phân phối nào?",
+    "options": [
+      "Chủ nghĩa cộng sản — làm theo năng lực, hưởng theo nhu cầu",
+      "Chủ nghĩa xã hội — làm theo lao động, hưởng theo nhu cầu",
+      "Chủ nghĩa tư bản hiện đại — làm theo năng lực, hưởng theo vốn góp",
+      "Chủ nghĩa xã hội — làm theo năng lực, hưởng theo lao động"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-016",
+    "question": "Ở giai đoạn cao của hình thái kinh tế - xã hội cộng sản chủ nghĩa (chủ nghĩa cộng sản), nguyên tắc phân phối nào được thực hiện?",
+    "options": [
+      "Làm theo năng lực, hưởng theo lao động",
+      "Làm theo năng lực, hưởng theo nhu cầu",
+      "Làm theo nhu cầu, hưởng theo năng lực",
+      "Phân phối bình quân tuyệt đối không phụ thuộc lao động"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-017",
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin về đặc trưng cơ bản của chủ nghĩa xã hội (chú ý phân biệt với cách diễn đạt của Việt Nam), chủ thể làm chủ xã hội là ai?",
+    "options": [
+      "Nhân dân lao động làm chủ",
+      "Nhân dân làm chủ",
+      "Tầng lớp trí thức làm chủ",
+      "Mọi giai cấp kể cả giai cấp bóc lột"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-018",
+    "question": "Theo đặc trưng xây dựng chủ nghĩa xã hội ở Việt Nam (phân biệt với cách diễn đạt chung của chủ nghĩa Mác - Lênin), chủ thể làm chủ xã hội được xác định là gì?",
+    "options": [
+      "Giai cấp nông dân làm chủ",
+      "Nhân dân lao động làm chủ",
+      "Nhân dân làm chủ",
+      "Đội ngũ doanh nhân làm chủ"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-019",
+    "question": "Thời kỳ quá độ lên chủ nghĩa xã hội có mấy hình thức và thực tế lịch sử đến nay diễn ra như thế nào?",
+    "options": [
+      "Có 2 hình thức (trực tiếp và gián tiếp); đa số các nước đã quá độ trực tiếp",
+      "Có 3 hình thức (trực tiếp, gián tiếp và trung gian); Việt Nam thuộc hình thức trung gian",
+      "Chỉ có 1 hình thức duy nhất là quá độ trực tiếp từ chủ nghĩa tư bản phát triển cao",
+      "Có 2 hình thức (trực tiếp và gián tiếp); đến nay chưa có nước nào quá độ trực tiếp"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-020",
+    "question": "Con đường quá độ gián tiếp lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam được hiểu đúng như thế nào?",
+    "options": [
+      "Bỏ qua toàn bộ thành tựu khoa học - công nghệ mà chủ nghĩa tư bản đã tạo ra",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, đồng thời tiếp thu thành tựu khoa học - công nghệ",
+      "Bỏ qua giai đoạn phát triển lực lượng sản xuất và kinh tế hàng hóa nhiều thành phần",
+      "Quá độ trực tiếp từ chủ nghĩa tư bản phát triển cao lên chủ nghĩa xã hội"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-021",
+    "question": "Trong đặc trưng và phương hướng xây dựng CNXH ở Việt Nam, mục tiêu tổng quát và mốc định hướng đến năm 2045 là gì?",
+    "options": [
+      "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh; đến năm 2045 là nước phát triển, thu nhập cao",
+      "Dân giàu, nước mạnh, xã hội công bằng, văn minh; đến năm 2045 là nước công nghiệp trung bình thấp",
+      "Xã hội ổn định, kinh tế kế hoạch hóa; đến năm 2045 là nước đang phát triển, thu nhập trung bình cao",
+      "Độc lập dân tộc gắn với tự cung tự cấp; đến năm 2045 hoàn thành quá độ trực tiếp lên CNCS"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-022",
+    "question": "Trong xã hội cộng sản nguyên thủy và lịch sử các hình thái nhà nước, khái niệm nào chỉ hình thức dân chủ sơ khai chưa gắn với nhà nước và nền dân chủ đầu tiên gắn với nhà nước?",
+    "options": [
+      "Dân chủ chủ nô chưa có nhà nước; dân chủ phong kiến là nền dân chủ đầu tiên",
+      "Dân chủ nguyên thủy (dân chủ quân sự) chưa gắn với nhà nước; dân chủ chủ nô là nền dân chủ đầu tiên",
+      "Dân chủ tư sản chưa có nhà nước; dân chủ chủ nô là nền dân chủ đầu tiên",
+      "Dân chủ xã hội chủ nghĩa chưa có nhà nước; dân chủ tư sản là nền dân chủ đầu tiên"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 4,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-023",
+    "question": "Với tư cách là một hình thái nhà nước, lịch sử nhân loại đã tồn tại ba nền dân chủ nào sau đây?",
+    "options": [
+      "Dân chủ chủ nô, dân chủ phong kiến và dân chủ tư sản",
+      "Dân chủ nguyên thủy, dân chủ phong kiến và dân chủ xã hội chủ nghĩa",
+      "Dân chủ chủ nô, dân chủ tư sản và dân chủ xã hội chủ nghĩa",
+      "Dân chủ quân sự, dân chủ chủ nô và dân chủ tư sản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 4,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-024",
+    "question": "Nhận định nào sau đây phân biệt đúng giữa dân chủ tư sản và dân chủ xã hội chủ nghĩa?",
+    "options": [
+      "Dân chủ tư sản mang lại quyền làm chủ thực chất cho đại đa số nhân dân lao động",
+      "Dân chủ tư sản mở rộng quyền công dân về pháp lý nhưng thực chất nghiêng về lợi ích giai cấp tư sản; dân chủ XHCN hướng tới quyền làm chủ của đại đa số nhân dân lao động",
+      "Cả hai nền dân chủ đều không mang tính giai cấp và phục vụ như nhau cho mọi tầng lớp",
+      "Dân chủ XHCN chỉ tồn tại về mặt pháp lý, còn dân chủ tư sản tồn tại trên cả kinh tế và chính trị"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 4,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "summary-025",
+    "question": "Chức năng của nhà nước xã hội chủ nghĩa được phân chia theo phạm vi, lĩnh vực và tính chất như thế nào?",
+    "options": [
+      "Phạm vi: đối nội, đối ngoại; lĩnh vực: kinh tế, chính trị, văn hóa, xã hội; tính chất: chức năng giai cấp, chức năng xã hội",
+      "Phạm vi: trung ương, địa phương; lĩnh vực: quân sự, tôn giáo; tính chất: lập pháp, hành pháp",
+      "Phạm vi: giai cấp, dân tộc; lĩnh vực: đối nội, đối ngoại; tính chất: kinh tế, văn hóa",
+      "Phạm vi: hành chính, tư pháp; lĩnh vực: giai cấp, xã hội; tính chất: đối nội, đối ngoại"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 4,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-026",
+    "question": "Mối quan hệ biện chứng giữa dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa được xác định là gì?",
+    "options": [
+      "Nhà nước là cơ sở, dân chủ là công cụ cưỡng chế",
+      "Hai phạm trù tách rời, không tác động lẫn nhau",
+      "Dân chủ là mục tiêu tạm thời, nhà nước là hình thức vĩnh viễn",
+      "Dân chủ là cơ sở, nền tảng; nhà nước là công cụ thực thi quyền làm chủ của nhân dân"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 4,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-027",
+    "question": "Ở Việt Nam hiện nay, hai hình thức thực hiện dân chủ chủ yếu là gì và khác nhau như thế nào?",
+    "options": [
+      "Dân chủ trực tiếp (thông qua đại biểu ủy quyền) và dân chủ gián tiếp (nhân dân tự quyết trực tiếp)",
+      "Dân chủ trực tiếp (nhân dân bằng hành động trực tiếp của mình) và dân chủ gián tiếp (giao quyền, ủy quyền)",
+      "Dân chủ tự do (cá nhân tách khỏi pháp luật) và dân chủ cưỡng chế (chỉ do cơ quan hành pháp thực hiện)",
+      "Dân chủ quân sự (gắn với bộ lạc) và dân chủ đại nghị (chỉ do giai cấp tư sản thực hiện)"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 4,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-028",
+    "question": "Đặc điểm tổ chức quyền lực của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là gì?",
+    "options": [
+      "Tam quyền phân lập tuyệt đối, các cơ quan tách rời không phối hợp",
+      "Quyền lực tập trung vào một cá nhân đứng đầu, không cần kiểm soát",
+      "Quyền lực nhà nước là thống nhất, coi con người là chủ thể và thực hiện nguyên tắc tập trung dân chủ",
+      "Quyền lực nhà nước phân chia cho các đảng phái chính trị đối lập cạnh tranh"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 4,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-029",
+    "question": "Trong hệ thống cơ cấu xã hội, cơ cấu xã hội - giai cấp có vị trí gì và sự biến đổi của nó chịu sự quy định trực tiếp bởi yếu tố nào?",
+    "options": [
+      "Vị trí quan trọng hàng đầu; biến đổi do sự biến đổi của cơ cấu kinh tế quy định",
+      "Vị trí thứ yếu sau cơ cấu dân số; biến đổi chủ yếu do yếu tố địa lý quy định",
+      "Vị trí ngang bằng mọi cơ cấu khác; hoàn toàn độc lập với nền kinh tế",
+      "Vị trí tạm thời trong công nghiệp hóa; do tâm lý xã hội quyết định"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 5,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-030",
+    "question": "Xu hướng biến đổi của cơ cấu xã hội - giai cấp trong thời kỳ quá độ nói chung và tại Việt Nam hiện nay có đặc điểm gì?",
+    "options": [
+      "Chỉ diễn ra đấu tranh một chiều và sớm ổn định bất biến",
+      "Ở Việt Nam chỉ mang tính đặc thù riêng, không tuân theo quy luật chung nào",
+      "Biến đổi theo quy luật vừa đấu tranh vừa liên minh; ở Việt Nam vừa mang tính quy luật vừa mang tính đặc thù và biến đổi không ngừng",
+      "Các giai cấp tự động hòa tan ngay từ đầu thời kỳ quá độ lên chủ nghĩa xã hội"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 5,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-031",
+    "question": "Trong quá trình công nghiệp hóa, hiện đại hóa ở Việt Nam hiện nay, giai cấp nào có xu hướng giảm dần về số lượng tuyệt đối và tỷ lệ trong cơ cấu xã hội - giai cấp?",
+    "options": [
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Đội ngũ trí thức",
+      "Đội ngũ doanh nhân"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 5,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-032",
+    "question": "Trình tự phát triển lịch sử của các hình thức cộng đồng người từ thấp đến cao theo chủ nghĩa Mác - Lênin là gì?",
+    "options": [
+      "Bộ lạc → Thị tộc → Bộ tộc → Dân tộc",
+      "Thị tộc → Bộ tộc → Bộ lạc → Dân tộc",
+      "Thị tộc → Bộ lạc → Dân tộc → Bộ tộc",
+      "Thị tộc → Bộ lạc → Bộ tộc → Dân tộc"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-033",
+    "question": "Khi phân biệt hai nghĩa của khái niệm dân tộc, cách hiểu nào sau đây là chính xác?",
+    "options": [
+      "Nghĩa rộng là quốc gia dân tộc (toàn bộ nhân dân trong một đất nước); nghĩa hẹp là tộc người",
+      "Nghĩa rộng là tộc người; nghĩa hẹp là quốc gia dân tộc",
+      "Nghĩa rộng là dân tộc đa số; nghĩa hẹp là dân tộc thiểu số",
+      "Nghĩa rộng là vùng lãnh thổ; nghĩa hẹp là ngôn ngữ giao tiếp chung"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-034",
+    "question": "Theo V.I. Lênin, hai xu hướng khách quan của sự phát triển quan hệ dân tộc trong thời đại tư bản chủ nghĩa là gì?",
+    "options": [
+      "Xu hướng đồng hóa văn hóa và xu hướng biệt lập kinh tế",
+      "Xu hướng tách ra (hình thành quốc gia dân tộc độc lập) và xu hướng liên hiệp giữa các dân tộc",
+      "Xu hướng xóa bỏ hoàn toàn lãnh thổ và xu hướng xóa bỏ ngôn ngữ bản địa",
+      "Xu hướng phân chia chủng tộc và xu hướng thống trị thuộc địa"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-035",
+    "question": "Trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin (các dân tộc bình đẳng, tự quyết, liên hiệp công nhân), nội dung quan trọng nhất và tiên quyết của quyền dân tộc tự quyết là gì?",
+    "options": [
+      "Tự quyết về văn hóa và ngôn ngữ",
+      "Tự quyết về thương mại đối ngoại",
+      "Tự quyết về chính trị",
+      "Tự quyết về tín ngưỡng tôn giáo"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-036",
+    "question": "Đặc điểm nổi bật nhất trong quan hệ dân tộc ở Việt Nam và trọng tâm ưu tiên trong chính sách kinh tế - xã hội cho vùng dân tộc thiểu số là gì?",
+    "options": [
+      "Đặc điểm nổi bật là tách biệt độc lập; ưu tiên phát triển đô thị ven biển",
+      "Đặc điểm nổi bật là đoàn kết dân tộc; ưu tiên phát triển kinh tế - xã hội các vùng miền núi",
+      "Đặc điểm nổi bật là đồng nhất về quy mô dân số; ưu tiên phát triển đồng bằng sông Hồng",
+      "Đặc điểm nổi bật là thường xuyên xung đột lợi ích; ưu tiên thu hẹp khu vực biên giới"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-037",
+    "question": "Về thế giới quan, tôn giáo mang tính chất nào và theo chủ nghĩa Mác - Lênin có ba nguồn gốc cơ bản nào?",
+    "options": [
+      "Thế giới quan duy vật; nguồn gốc sinh học, địa lý và văn hóa",
+      "Thế giới quan khoa học; nguồn gốc kinh tế, giai cấp và chính trị",
+      "Thế giới quan duy vật biện chứng; nguồn gốc lịch sử, xã hội và đạo đức",
+      "Thế giới quan duy tâm; nguồn gốc kinh tế - xã hội, nhận thức và tâm lý"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "summary-038",
+    "question": "Tính chính trị của tôn giáo xuất hiện từ khi nào và nguyên tắc giải quyết vấn đề tôn giáo yêu cầu phân biệt hai mặt nào?",
+    "options": [
+      "Xuất hiện khi tư hữu ra đời (xã hội chiếm hữu nô lệ); phân biệt mặt chính trị (phản ánh lợi ích giai cấp) và mặt tư tưởng (phản ánh niềm tin tôn giáo)",
+      "Xuất hiện ngay từ cộng sản nguyên thủy; phân biệt mặt kinh tế và mặt văn hóa",
+      "Xuất hiện từ khi có chữ viết; chỉ xử lý mặt chính trị và bỏ qua mặt tư tưởng",
+      "Xuất hiện trong xã hội xã hội chủ nghĩa; xem cả hai mặt hoàn toàn đồng nhất"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "summary-039",
+    "question": "Trong công tác tôn giáo ở Việt Nam hiện nay, nội dung nào được xác định là cốt lõi và chủ thể thực hiện công tác này là ai?",
+    "options": [
+      "Cốt lõi là biện pháp hành chính cưỡng chế; chỉ do cơ quan công an phụ trách",
+      "Cốt lõi là đồng hóa các tôn giáo về một mối; do các tổ chức quốc tế thực hiện",
+      "Cốt lõi là công tác vận động quần chúng; là nhiệm vụ của cả hệ thống chính trị",
+      "Cốt lõi là tách tín đồ khỏi đời sống xã hội; chỉ do Mặt trận Tổ quốc phụ trách"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "summary-040",
+    "question": "Trong ba mối quan hệ cơ sở hình thành gia đình (hôn nhân, huyết thống và nuôi dưỡng), đâu là quan hệ nền tảng cơ sở và đâu là quan hệ tự nhiên giữa những người cùng dòng máu?",
+    "options": [
+      "Huyết thống là quan hệ nền tảng cơ sở; hôn nhân là quan hệ tự nhiên cùng dòng máu",
+      "Hôn nhân là quan hệ nền tảng cơ sở; huyết thống là quan hệ tự nhiên cùng dòng máu",
+      "Nuôi dưỡng là quan hệ nền tảng cơ sở; hôn nhân là quan hệ cùng dòng máu",
+      "Hôn nhân là quan hệ tự nhiên cùng dòng máu; nuôi dưỡng là quan hệ nền tảng cơ sở"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "summary-041",
+    "question": "Hình thức gia đình đầu tiên của loài người là gì và đặc điểm của gia đình trong chế độ quần hôn thời kỳ đầu ra sao?",
+    "options": [
+      "Gia đình hạt nhân; xác định rõ cha mẹ và kinh tế tư nhân",
+      "Gia đình đối ngẫu; kinh tế thị trường và sở hữu cá nhân",
+      "Gia đình huyết tộc; thời quần hôn không xác định rõ cha mẹ và sinh hoạt kinh tế tập thể",
+      "Gia đình một vợ một chồng; quyền thừa kế thuộc riêng người cha"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "summary-042",
+    "question": "Hình thức gia đình một vợ một chồng ra đời trong hình thái xã hội nào và gắn liền với điều kiện kinh tế nào?",
+    "options": [
+      "Xã hội chiếm hữu nô lệ, khi chế độ tư hữu ra đời",
+      "Xã hội cộng sản nguyên thủy, khi còn chế độ quần hôn",
+      "Xã hội phong kiến, khi kinh tế công nghiệp phát triển",
+      "Xã hội xã hội chủ nghĩa, khi xác lập chế độ công hữu"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "summary-043",
+    "question": "Chức năng nào được xem là chức năng đặc thù của gia đình mà không một cộng đồng xã hội nào khác có thể thay thế được?",
+    "options": [
+      "Chức năng kinh tế và tổ chức tiêu dùng",
+      "Chức năng nuôi dưỡng và giáo dục",
+      "Chức năng thỏa mãn nhu cầu tâm sinh lý",
+      "Chức năng tái sản xuất ra con người"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "summary-044",
+    "question": "Nguyên tắc hôn nhân tự nguyện trong thời kỳ quá độ lên chủ nghĩa xã hội bao hàm quyền nào sau đây?",
+    "options": [
+      "Chỉ bảo đảm quyền tự do kết hôn, nghiêm cấm hoàn toàn việc ly hôn",
+      "Bảo đảm quyền tự do kết hôn và ly hôn, nhưng không khuyến khích ly hôn",
+      "Khuyến khích ly hôn tự do không cần căn cứ pháp luật",
+      "Kết hôn và ly hôn đều phải do gia đình hai bên định đoạt"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "summary-045",
+    "question": "Nhận định nào phản ánh đúng xu hướng biến đổi của gia đình Việt Nam hiện nay về quy mô, kinh tế và giáo dục?",
+    "options": [
+      "Phổ biến là gia đình đa thế hệ; kinh tế quay về tự cấp tự túc; giáo dục tách rời xã hội",
+      "Quy mô mở rộng thành đại gia đình; kinh tế kế hoạch hóa tập trung; nhà trường thay thế hoàn toàn gia đình",
+      "Phổ biến là gia đình hạt nhân (2 thế hệ); kinh tế chuyển từ tự cấp tự túc sang kinh tế thị trường (hàng hóa); giáo dục xã hội bao gồm giáo dục gia đình",
+      "Phổ biến là hộ đơn thân; chấm dứt hoạt động kinh tế hộ gia đình; bỏ hoàn toàn vai trò giáo dục gia đình"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
+    "sourceFile": "Audio tóm tăt.pdf",
+    "sourcePage": 4
+  }
+]

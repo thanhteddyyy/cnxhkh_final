@@ -1,0 +1,642 @@
+[
+  {
+    "id": "exam-hk211-ca-9h-01",
+    "question": "Tổ chức nào là cầu nối giữa công nhân và doanh nghiệp, là nơi bảo vệ quyền và lợi ích chính đáng của công nhân?",
+    "options": [
+      "Mặt trận tổ quốc",
+      "Công đoàn",
+      "Các đoàn thể",
+      "Đảng Cộng sản"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 27
+  },
+  {
+    "id": "exam-hk211-ca-9h-02",
+    "question": "Tại Hội nghị lần thứ sáu Ban Chấp hành Trung ương khóa X, Đảng ta xác định vị trí của giai cấp công nhân Việt Nam là một",
+    "options": [
+      "lực lượng xã hội to lớn",
+      "nhân tố chính của xã hội",
+      "giai cấp mới trong xã hội",
+      "thành phần của giai cấp"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 27
+  },
+  {
+    "id": "exam-hk211-ca-9h-03",
+    "question": "Nguyên tắc nào khẳng định chủ nghĩa Mác – Lenin không chủ trương can thiệp công việc nội bộ của tôn giáo",
+    "options": [
+      "Tôn trọng bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân",
+      "Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải gắn liền quá trình cải tạo xã hội cũ, xây dựng xã hội mới",
+      "Cần phân biệt hai mặt chính trị và tư tưởng của tôn giáo trong quá trình giải quyết vấn đề tôn giáo",
+      "Phải nhận thức và quán triệt đúng đắn, sâu sắc quan điểm lịch sử cụ thể trong quá trình giải quyết vấn đề tín ngưỡng, tôn giáo"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 27
+  },
+  {
+    "id": "exam-hk211-ca-9h-04",
+    "question": "Ý nghĩa của việc xây dựng gia đình văn hóa là gì?",
+    "options": [
+      "Lưu giữ giá trị truyền thống dân tộc",
+      "Xây dựng xã hội kinh tế phát triển",
+      "Xây dựng xã hội văn minh tiến bộ",
+      "Xây dựng nhân cách toàn diện"
+    ],
+    "answer": 2,
+    "needsReview": true,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 27
+  },
+  {
+    "id": "exam-hk211-ca-9h-05",
+    "question": "Chủ nghĩa xã hội là xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu. Theo chủ nghĩa Mac – Lenin, đây là đặc trưng về phương diện",
+    "options": [
+      "xã hội",
+      "kinh tế",
+      "chính trị",
+      "văn hóa"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 27
+  },
+  {
+    "id": "exam-hk211-ca-9h-06",
+    "question": "Nghị quyết số 20-NQ/TW ngày 28/1/2008 của Ban Chấp hành Trung ương Đảng khóa X về “Tiếp tục xây dựng giai cấp công nhân Việt Nam thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước” xác định xây dựng giai cấp công nhân nước ta lớn mạnh là nhiệm vụ",
+    "options": [
+      "trước mắt và lâu dài",
+      "quan trọng và trước hết",
+      "quan trọng và cấp bách",
+      "chủ yếu và quan trọng"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 27
+  },
+  {
+    "id": "exam-hk211-ca-9h-07",
+    "question": "Trong quá trình xây dựng Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam, khi đề cập đến nguyên tắc “quyền lực thống nhất”, Đại hội XIII của Đảng ta yêu cầu quyền lực nhà nước phải có sự",
+    "options": [
+      "phân công rành mạch, phối hợp chặt chẽ và tăng cường kiểm soát",
+      "tổ chức rành mạch, phối hợp chặt chẽ và tăng cường kiểm soát",
+      "tổ chức rõ ràng, phối hợp chặt chẽ và thường xuyên kiểm soát",
+      "phân công rõ ràng, phối hợp đều đặn và thường xuyên kiểm soát"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 28
+  },
+  {
+    "id": "exam-hk211-ca-9h-08",
+    "question": "Dân chủ quân sự là hình thức dân chủ xuất hiện trong xã hội nào?",
+    "options": [
+      "Chiếm hữu nô lệ",
+      "Xã hội phong kiến",
+      "Cộng sản nguyên thủy",
+      "Tư bản chủ nghĩa"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 28
+  },
+  {
+    "id": "exam-hk211-ca-9h-09",
+    "question": "Khi đề cập đến quá trình chuyển biến từ chủ nghĩa tư bản lên chủ nghĩa cộng sản, với tư cách là một khoa học, chủ nghĩa xã hội khoa học nghiên cứu về những",
+    "options": [
+      "quá trình và tính quy luật kinh tế, chính trị",
+      "trào lưu và tính quy luật kinh tế, chính trị",
+      "luận điểm và quy luật chính trị - xã hội",
+      "quy luật và tính quy luật chính trị - xã hội"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 28
+  },
+  {
+    "id": "exam-hk211-ca-9h-10",
+    "question": "“Từ chuyên chế đến dân chủ tư sản, từ dân chủ tư sản đến dân chủ vô sản, từ dân chủ vô sản đến không còn dân chủ nữa”. Lenin đề cập đến điều gì từ nhận định trên?",
+    "options": [
+      "Bản chất của các chế độ xã hội mà người dân đang sống",
+      "Các hình thức dân chủ trong lịch sử nhân loại",
+      "Hình thức tổ chức nhà nước của giai cấp cầm quyền",
+      "Con đường biện chứng trong sự phát triển của dân chủ"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 28
+  },
+  {
+    "id": "exam-hk211-ca-9h-11",
+    "question": "Nguyên tắc về chính trị của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Thực hiện theo nguyên tắc tập trung dân chủ, tập thể lãnh đạo, cá nhân phụ trách",
+      "Kết hợp hài hòa lợi ích các giai cấp, tầng lớp trong quá trình liên minh",
+      "Liên minh trên cơ sở lợi ích, bình đẳng, tự nguyện, tiến bộ và toàn diện",
+      "Do Đảng Cộng sản Việt Nam, Đảng của giai cấp công nhân lãnh đạo"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 28
+  },
+  {
+    "id": "exam-hk211-ca-9h-12",
+    "question": "Quyết định số 629/QĐ-TTg ngày 29/5/2012 của Thủ tướng Chính phủ về phê duyệt chiến lược phát triển gia đình Việt Nam đến năm 2020, tầm nhìn 2030 chủ trương xây dựng gia đình",
+    "options": [
+      "no ấm, tiến bộ, văn minh",
+      "no ấm, tiến bộ, hạnh phúc",
+      "hiện đại, bình đẳng, tiến bộ",
+      "hiện đại, tiến bộ, hạnh phúc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 28
+  },
+  {
+    "id": "exam-hk211-ca-9h-13",
+    "question": "Chỉ ra đáp án SAI về đặc điểm quá độ lên chủ nghĩa xã hội ở Việt Nam",
+    "options": [
+      "Trình độ của lực lượng sản xuất còn thấp",
+      "Hậu quả nặng nề do chiến tranh để lại",
+      "Các thế lực thù địch thường xuyên chống phá",
+      "Tàn dư thực dân, phong kiến bị xóa bỏ"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 28
+  },
+  {
+    "id": "exam-hk211-ca-9h-14",
+    "question": "Trong suốt thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, lực lượng nào là lực lượng chính trị - xã hội cơ bản, là nền tảng của nhà nước pháp quyền xã hội chủ nghĩa?",
+    "options": [
+      "Liên minh giữa nông dân và tư sản",
+      "Liên minh công – nông – tư sản",
+      "Liên minh công – trí thức – tư sản",
+      "Liên minh công – nông – trí thức"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-15",
+    "question": "Tiền đề kinh tế - xã hội nào dẫn đến sự sụp đổ được dự báo trước của chủ nghĩa tư bản?",
+    "options": [
+      "Giai cấp công nhân không thể chịu được sự áp bức, bóc lột của giai cấp tư sản",
+      "Cuộc cách mạng khoa học hiện đại và sự phát triển nhanh chóng của lực lượng sản xuất",
+      "Mâu thuẫn xã hội trong lòng chủ nghĩa tư bản không thể nào khắc phục được",
+      "Sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-16",
+    "question": "Ý thức chính trị của giai cấp công nhân Việt Nam được thể hiện rõ nét từ khi:",
+    "options": [
+      "Đảng Cộng sản Việt Nam thành lập",
+      "Thắng lợi của cuộc cách mạng dân tộc",
+      "Đảng Cộng sản Việt Nam cầm quyền",
+      "Đứng lên chống lại thực dân, đế quốc"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-17",
+    "question": "Quan hệ hôn nhân, gia đình thực chất là quan hệ",
+    "options": [
+      "tình cảm giữa người nam và người nữ trên cơ sở tự nguyện",
+      "tình cảm bắt buộc phải có trong cuộc đời của mỗi cá nhân",
+      "xã hội được biểu hiện bằng thủ tục pháp lý trong hôn nhân",
+      "dân sự, vấn đề riêng tư của mỗi người trong đời sống xã hội"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-18",
+    "question": "Tôn giáo mang tính chất chính trị trong xã hội",
+    "options": [
+      "chưa có nhà nước xuất hiện",
+      "không có giai cấp đối kháng",
+      "xuất hiện giai cấp đối kháng",
+      "có sự ra đời của công nhân"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-19",
+    "question": "Hạt nhân của tín ngưỡng tôn giáo là gì?",
+    "options": [
+      "Cơ sở thờ tự tôn giáo",
+      "Tín đồ của tôn giáo",
+      "Nghi thức của tôn giáo",
+      "Tín ngưỡng tâm linh"
+    ],
+    "answer": 3,
+    "needsReview": true,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-20",
+    "question": "Đội ngũ công nhân ở Việt Nam hiện nay được xem là tiêu biểu, đóng vai trò nòng cốt chủ đạo trong khu vực kinh tế",
+    "options": [
+      "nhà nước",
+      "tập thể",
+      "tư nhân",
+      "gia đình"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-21",
+    "question": "Mục tiêu phát triển đất nước theo định hướng xã hội chủ nghĩa đến năm 2045 được Đại hội XIII (2021) của Đảng xác định khi đó Việt Nam là nước",
+    "options": [
+      "phát triển, thu nhập cao",
+      "phát triển trung bình",
+      "phát triển lớn mạnh",
+      "phát triển, thu nhập vừa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-22",
+    "question": "Chủ trương của Đảng và Nhà nước Việt Nam hiện nay, thực chất công tác tôn giáo là",
+    "options": [
+      "công tác tuyên truyền giáo dân",
+      "công tác vận động quần chúng",
+      "công tác chống lợi dụng tôn giáo",
+      "công tác đoàn kết toàn dân tộc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "exam-hk211-ca-9h-23",
+    "question": "Quan hệ giữa sự tiêu vong của nền dân chủ xã hội chủ nghĩa với sự phát triển và hoàn thiện của nó là quan hệ",
+    "options": [
+      "tỷ lệ thuận",
+      "hai chiều",
+      "tỷ lệ nghịch",
+      "đối lập nhau"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "exam-hk211-ca-9h-24",
+    "question": "Về nội hàm, so với tôn giáo, tín ngưỡng",
+    "options": [
+      "đối lập với tôn giáo",
+      "rộng hơn tôn giáo",
+      "hẹp hơn tôn giáo",
+      "đồng nhất với tôn giáo"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "exam-hk211-ca-9h-25",
+    "question": "Chủ trương xây dựng nông thôn mới trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay thể hiện nội dung của liên minh giai cấp, tầng lớp trên lĩnh vực",
+    "options": [
+      "chính trị - xã hội",
+      "kinh tế, chính trị",
+      "văn hóa – xã hội",
+      "kinh tế - xã hội"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "exam-hk211-ca-9h-26",
+    "question": "Tiền đề, nền tảng cho sự biến đổi theo chiều hướng tích cực của cơ cấu xã hội ở nước ta hiện nay là gì?",
+    "options": [
+      "Tăng trưởng kinh tế với phát triển văn hóa, đảm bảo tiến bộ, công bằng xã hội và bảo vệ tài nguyên môi trường",
+      "Đẩy mạnh chuyển dịch cơ cấu thành phần kinh tế, nâng cao năng suất, chất lượng, hiệu quả lao động",
+      "Đẩy mạnh quá trình công nghiệp hóa, hiện đại hóa đất nước, tạo nền tảng xây dựng cơ sở vật chất – kỹ thuật",
+      "Phát triển nguồn nhân lực chất lượng cao thích ứng với cuộc cách mạng công nghiệp lần thứ tư"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "exam-hk211-ca-9h-27",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lenin, trong quá trình giải quyết vấn đề tôn giáo thì mặt nào phản ánh mối quan hệ giữa yếu tố tiến bộ với yếu tố phản tiến bộ?",
+    "options": [
+      "Quyền lợi",
+      "Niềm tin",
+      "Chính trị",
+      "Tư tưởng"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "exam-hk211-ca-9h-28",
+    "question": "Chỉ ra đáp án SAI giải thích tại sao tôn giáo mặc dù là hạnh phúc hư ảo, song người ta vẫn viện dẫn đến nó, vẫn bám víu vào nó",
+    "options": [
+      "Giải thích các hiện tượng thế giới một cách khoa học",
+      "Đáp ứng nhu cầu tinh thần của một bộ phận nhân dân",
+      "An ủi khi con người đang gặp rất nhiều khó khăn",
+      "Bù đắp những hụt hẫng trong cuộc sống của con người"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "exam-hk211-ca-9h-29",
+    "question": "Trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa và hội nhập quốc tế ở Việt Nam hiện nay, giai cấp nông dân có vị trí",
+    "options": [
+      "là lực lượng đi đầu trong phát triển kinh tế - xã hội",
+      "chiến lược quan trọng trong phát triển đất nước",
+      "là lực lượng hỗ trợ giai cấp công nhân trong hội nhập",
+      "là lực lượng tiên phong trong phát triển đất nước"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "exam-hk211-ca-9h-30",
+    "question": "Khi đề cập đến quá trình phát triển của nền dân chủ xã hội chủ nghĩa, phải không ngừng mở rộng dân chủ, nâng cao mức độ giải phóng cho người lao động. Yêu cầu trên được các nhà kinh điển của chủ nghĩa Mác – Lenin xem là",
+    "options": [
+      "nhiệm vụ cơ bản",
+      "nội dung cơ bản",
+      "quyền lợi cơ bản",
+      "nguyên tắc cơ bản"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "exam-hk211-ca-9h-31",
+    "question": "Trong các hình thức phân phối ở Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội, hình thức phân phối nào được Đảng và Nhà nước ta xác định là hình thức phân phối chủ yếu hiện nay",
+    "options": [
+      "Phân phối theo mức đóng góp vốn, tài chính tài công",
+      "Phân phối theo kết quả lao động và hiệu quả kinh tế",
+      "Phân phối theo nhu cầu của người lao động",
+      "Phân phối theo lao động và mức đóng góp vốn"
+    ],
+    "answer": 1,
+    "needsReview": true,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "exam-hk211-ca-9h-32",
+    "question": "Ở Việt Nam hiện nay, mô hình tiến bộ nào được Đảng và Nhà nước ta chủ trương tiếp tục phát triển và nâng cao chất lượng",
+    "options": [
+      "Gia đình hạnh phúc",
+      "Gia đình văn hóa",
+      "Gia đình gương mẫu",
+      "Gia đình hòa thuận"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "exam-hk211-ca-9h-33",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lenin, xét đến cùng nhân tố quyết định sự tồn tại và phát triển của tôn giáo là",
+    "options": [
+      "sự phát triển của nhận thức loài người",
+      "hoạt động kinh tế và chính trị - xã hội",
+      "sản xuất vật chất và các quan hệ kinh tế",
+      "sự phát triển đời sống văn hóa xã hội"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "exam-hk211-ca-9h-34",
+    "question": "Trong các phương hướng cơ bản để xây dựng cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, cơ cấu xã hội muốn biến đổi theo hướng tích cực phải dựa trên cơ sở nào?",
+    "options": [
+      "Vai trò của các giai cấp, tầng lớp được phát huy",
+      "Lực lượng sản xuất phát triển mạnh về chất lượng",
+      "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+      "Tăng trưởng và phát triển kinh tế nhanh, bền vững"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "exam-hk211-ca-9h-35",
+    "question": "Trong quá trình xây dựng nền dân chủ xã hội chủ nghĩa, yếu tố quan trọng nhất để quyền lực thực sự thuộc về Nhân dân là gì?",
+    "options": [
+      "Thực hiện quy chế dân chủ cơ sở",
+      "Hiến định các quyền làm chủ",
+      "Sự lãnh đạo của Đảng Cộng sản",
+      "Xác định rõ quyền của công dân"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "exam-hk211-ca-9h-36",
+    "question": "Để lưu giữ truyền thống văn hóa dân tộc, gia đình thực hiện chức năng",
+    "options": [
+      "tái sản xuất",
+      "nuôi dưỡng",
+      "chính trị",
+      "văn hóa"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "exam-hk211-ca-9h-37",
+    "question": "Xét về bản chất kinh tế, nền dân chủ xã hội chủ nghĩa và nền dân chủ tư sản khác nhau ở điểm nào?",
+    "options": [
+      "Xuất phát điểm của nền kinh tế đất nước",
+      "Cơ cấu kinh tế thành phần trong xã hội",
+      "Chế độ sở hữu và hình thức phân phối",
+      "Hệ tư tưởng, cơ cấu xã hội – giai cấp"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 32
+  },
+  {
+    "id": "exam-hk211-ca-9h-38",
+    "question": "Ở Việt Nam hiện nay, để đảm bảo sự phát triển của xã hội, ngành dân số khuyến khích mỗi cặp vợ chồng",
+    "options": [
+      "tự do sinh con",
+      "chỉ nên có 01 con",
+      "nên sinh đủ 2 con",
+      "không cần sinh con"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 32
+  },
+  {
+    "id": "exam-hk211-ca-9h-39",
+    "question": "Tại Đại hội lần thứ IX (2001), Đảng ta nhận định: Con đường phát triển quá độ lên chủ nghĩa xã hội ở Việt Nam là bỏ qua",
+    "options": [
+      "thời kỳ tư bản chủ nghĩa",
+      "giai đoạn tư bản chủ nghĩa",
+      "xã hội tư bản chủ nghĩa",
+      "chế độ tư bản chủ nghĩa"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 32
+  },
+  {
+    "id": "exam-hk211-ca-9h-40",
+    "question": "Nội dung của dân chủ xã hội chủ nghĩa trên lĩnh vực chính trị",
+    "options": [
+      "Người dân được quyền tham gia nhiều vào công việc quản lý nhà nước",
+      "Thực hiện trấn áp những phần tử chống đối nhà nước, phản động",
+      "Không còn tình trạng người bóc lột người trong xã hội có giai cấp",
+      "Người dân được nhà nước tạo điều kiện để phát triển nhận thức bản thân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK211 ca 9h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 32
+  }
+]

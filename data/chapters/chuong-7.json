@@ -1,0 +1,978 @@
+[
+  {
+    "id": "ch7-d0ba1484",
+    "question": "Hôn nhân tiến bộ dựa trên cơ sở nào?",
+    "options": [
+      "Tình yêu",
+      "Tự nguyện",
+      "Hôn nhân 1 vợ một chồng",
+      "Cả a, b và c"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 10
+  },
+  {
+    "id": "ch7-9303c2ae",
+    "question": "Quan hệ nào được coi là quan hệ cơ bản nhất trong gia đình?",
+    "options": [
+      "Quan hệ hôn nhân",
+      "Quan hệ hôn nhân và huyết thống",
+      "Quan hệ quần tụ trong một không gian sinh tồn",
+      "Quan hệ nuôi dưỡng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch7-8bb3daef",
+    "question": "Chức năng nào được coi là chức năng cơ bản và riêng có của gia đình?",
+    "options": [
+      "Tái sản xuất ra con người",
+      "Tổ chức đời sống gia đình",
+      "Giáo dục gia đình",
+      "Thoả mãn tâm sinh lý."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch7-1272c386",
+    "question": "Điều kiện và tiền đề kinh tế - xã hội để xây dựng gia đình trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "Xoá bỏ chế độ tư hữu, xác lập chế độ công hữu về tư liệu sản xuất.",
+      "Phát triển kinh tế - xã hội",
+      "Nhà nước xã hội chủ nghĩa ban hành và thực hiện luật Hôn nhân và nâng cao trình độ văn hoá và dân trí cho mọi người dân",
+      "Cả a, b và c"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch7-fb1848e4",
+    "question": "Nội dung cơ bản và trực tiếp để xây dựng gia đình ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Phát triển kinh tế - xã hội",
+      "Nâng cao trình độ dân trí cho nhân dân lao động",
+      "Xây dựng gia đình no ấm, bình đẳng, tiến bộ và hạnh phúc",
+      "Giải phóng người phụ nữ"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 21
+  },
+  {
+    "id": "ch7-b72a5489",
+    "question": "Hình thức gia đình nào hình thành sớm nhất trong lịch sử:",
+    "options": [
+      "Gia đình một vợ một chồng.",
+      "Gia đình mẫu hệ (huyết thống).",
+      "Đại gia đình phụ hệ.",
+      "Gia đình phụ hệ."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch7-67830fb1",
+    "question": "Quan hệ nào xác định vị trí các thành viên trong gia đình:",
+    "options": [
+      "Hôn nhân.",
+      "Huyết thống.",
+      "Quần tụ.",
+      "Nuôi dưỡng."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch7-204aefec",
+    "question": "Phương thức sản xuất nào thủ tiêu mọi gia đình đối với người vô sản:",
+    "options": [
+      "Nguyên thủy.",
+      "Phong kiến.",
+      "Tư bản.",
+      "Cả ba phương thức sản xuất trên."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch7-22de1d2c",
+    "question": "Giải phóng phụ nữ là mục tiêu quan trọng của cách mạng XHCN, do chức năng nào của gia đình quy định:",
+    "options": [
+      "Tái sản xuất ra con người.",
+      "Tổ chức đời sống gia đình.",
+      "Giáo dục.",
+      "Thỏa mãn các nhu cầu tâm, sinh lý, tình cảm."
+    ],
+    "answer": 3,
+    "needsReview": true,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch7-f9e6a0ca",
+    "question": "Xây dựng gia đình mới ở Việt Nam hiện nay phải kế thừa, phát huy truyền thống nào của gia đình truyền thống:",
+    "options": [
+      "Phong tục cưới hỏi.",
+      "Sự cố kết chặt chẽ giữa các thành viên.",
+      "Gia đình đông con.",
+      "Uy quyền tuyệt đối của người chồng."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch7-6c6e9ecd",
+    "question": "Chức năng nào sau đây của gia đình quyết định đến mật độ dân cư và nguồn lực lao động của một quốc gia và quốc tế?",
+    "options": [
+      "Chức năng thoả mãn nhu cầu tâm, sinh lý",
+      "Chức năng tái sản xuất ra con người",
+      "Chức năng kinh tế và tổ chức tiêu dùng",
+      "Chức năng nuôi dưỡng, giáo dục"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "ch7-6bbc1981",
+    "question": "Hôn nhân tự nguyện là hôn nhân được xây dựng dựa trên cơ sở",
+    "options": [
+      "mai mối",
+      "tình cảm nam nữ",
+      "tình yêu chân chính",
+      "môn đăng hộ đối"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "ch7-96aa5d36",
+    "question": "Điền vào chỗ trống cụm từ thích hợp để hoàn chỉnh khái niệm sau: “Gia đình là một hình thức … xã hội đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình”.",
+    "options": [
+      "tập hợp",
+      "chủ thể",
+      "tế bào",
+      "cộng đồng"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "ch7-66f67fc3",
+    "question": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay thể hiện ở những khía cạnh nào?",
+    "options": [
+      "Quy mô, kết cấu gia đình; Các chức năng của gia đình; Quan hệ gia đình",
+      "Quy mô, kết cấu gia đình; Các chức năng của gia đình",
+      "Quy mô, kết cấu gia đình; Các chức năng của gia đình; Chuẩn mực văn hoá gia đình",
+      "Quy mô, kết cấu gia đình; Quan hệ giữa các thế hệ, các giá trị, chuẩn mực văn hoá gia đình"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch7-344c8281",
+    "question": "Ngày gia đình Việt Nam là ngày",
+    "options": [
+      "28/4",
+      "28/7",
+      "28/5",
+      "28/6"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch7-a2d37e7a",
+    "question": "Cơ sở hình thành gia đình dựa trên các mối quan hệ cơ bản nào?",
+    "options": [
+      "Quan hệ giữa nghĩa vụ và quyền lợi",
+      "Quan hệ giữa cha mẹ và con cái",
+      "Quan hệ quần tụ trong một không gian sinh tồn",
+      "Quan hệ hôn nhân và quan hệ huyết thống"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 8
+  },
+  {
+    "id": "ch7-1eb1ed9d",
+    "question": "Theo chủ nghĩa Mác - Lênin, gia đình được hiểu là gì?",
+    "options": [
+      "Gia đình là một hình thức cộng đồng xã hội đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên quan hệ hôn nhân và huyết thống.",
+      "Gia đình là một hình thức cộng đồng chính trị - xã hội đặc biệt, được hình thành, duy trì và củng cố yếu trên cơ sở hôn nhân và huyết thống.",
+      "Gia đình là một hình thức cộng đồng xã hội đặc biệt, được hình thành, duy trì và củng cố chủ yếu trên cơ sở tình yêu và huyết thống.",
+      "Gia đình là một hình thức cộng đồng kinh tế - xã hội đặc biệt, được hình thành, duy trì và củng cố chủ yếu trên cơ sở huyết thống và sự nuôi dưỡng."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 123
+  },
+  {
+    "id": "ch7-053425ee",
+    "question": "Quan hệ nào được coi là cơ sở pháp lý cho sự tồn tại của gia đình?",
+    "options": [
+      "Quan hệ tình cảm",
+      "Quan hệ huyết thống",
+      "Quan hệ hôn nhân",
+      "Quan hệ nuôi dưỡng"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 124
+  },
+  {
+    "id": "ch7-77b58ad0",
+    "question": "Quan hệ giữa những người cùng một dòng máu, nảy sinh từ quan hệ hôn nhân được gọi là gì?",
+    "options": [
+      "Quan hệ hôn nhân",
+      "Quan hệ huyết thống",
+      "Quan hệ vợ chồng",
+      "Quan hệ nuôi dưỡng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 124
+  },
+  {
+    "id": "ch7-98e668ac",
+    "question": "Nhận định nào sau đây là đúng?",
+    "options": [
+      "Quan hệ hôn nhân và huyết thống là hai quan hệ cơ bản nhất của gia đình",
+      "Gia đình nào cũng chỉ có quan hệ hôn nhân và huyết thống",
+      "Quan hệ nuôi dưỡng, quan hệ tình cảm cũng là những quan hệ đặc trưng của gia đình",
+      "Cả A và C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 124
+  },
+  {
+    "id": "ch7-4f5cf8d2",
+    "question": "Các quan hệ của gia đình biến đổi, phát triển phụ thuộc vào yếu tố nào dưới đây?",
+    "options": [
+      "Trình độ phát triển kinh tế - xã hội",
+      "Thể chế chính trị - xã hội",
+      "Quan niệm tình yêu",
+      "Cả A và B"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 125
+  },
+  {
+    "id": "ch7-c704496c",
+    "question": "Vị trí của gia đình trong xã hội là gì?",
+    "options": [
+      "Gia đình là tế bào của xã hội",
+      "Gia đình là tổ ấm, mang lại những giá trị hạnh phúc cho các thành viên",
+      "Gia đình là cầu nối giữa cá nhân và xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 125
+  },
+  {
+    "id": "ch7-169417a7",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Những trật tự xã hội, trong đó những con người của một thời đại lịch sử nhất định và của một nước nhất định đang sống, là do hai loại sản xuất quyết định: một mặt là do trình độ phát triển của lao động và mặt khác là do trình độ phát triển của (...)” (Ph. Ăngghen).",
+    "options": [
+      "Chế độ hôn nhân",
+      "Gia đình",
+      "Nhà nước",
+      "Giáo dục"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 125
+  },
+  {
+    "id": "ch7-9d978fd1",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Hạt nhân của (...) là gia đình. Chính vì muốn xây dựng chủ nghĩa xã hội mà phải chú ý hạt nhân cho tốt” (Hồ Chí Minh).",
+    "options": [
+      "Chế độ",
+      "Chủ nghĩa xã hội",
+      "Xã hội",
+      "Nhân loại"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 125
+  },
+  {
+    "id": "ch7-60f95f62",
+    "question": "Đâu là chức năng cơ bản của gia đình?",
+    "options": [
+      "Chức năng kinh tế",
+      "Chức năng giáo dục",
+      "Chức năng xã hội hóa",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": true,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 126
+  },
+  {
+    "id": "ch7-759643bb",
+    "question": "Chức năng kinh tế của gia đình bao gồm những gì?",
+    "options": [
+      "Tham gia vào quá trình sản xuất của xã hội",
+      "Cung cấp tư liệu sinh hoạt cho các thành viên gia đình và xã hội",
+      "Tham gia vào quá trình sản xuất và tái sản xuất sức lao động cho xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 126
+  },
+  {
+    "id": "ch7-3c265cdf",
+    "question": "Chức năng giáo dục của gia đình bao gồm những gì?",
+    "options": [
+      "Giáo dục kỹ năng sống cho các thành viên",
+      "Truyền đạt các giá trị và chuẩn mực xã hội cho các thành viên",
+      "Giáo dục các tri thức cho thành viên",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 126
+  },
+  {
+    "id": "ch7-43d5e8a0",
+    "question": "Chức năng nào dưới đây của gia đình mà các tổ chức khác không thể thay thế?",
+    "options": [
+      "Chức năng giáo dục",
+      "Chức năng kinh tế",
+      "Chức năng thõa mãn nhu cầu tâm sinh lý",
+      "Chức năng tái sản xuất ra con người"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 127
+  },
+  {
+    "id": "ch7-293604c5",
+    "question": "Chức năng tái sản xuất ra con người của gia đình bao gồm những biểu hiện nào?",
+    "options": [
+      "Duy trì nòi giống cho gia đình, dòng họ",
+      "Duy trì sức lao động cho gia đình và xã hội",
+      "Duy trì sự trường tồn cho nhân loại",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 127
+  },
+  {
+    "id": "ch7-f293116c",
+    "question": "Chức năng thõa mãn nhu cầu tâm sinh lý của gia đình thể hiện như thế nào?",
+    "options": [
+      "Là chỗ dựa tinh thần cho các thành viên",
+      "Là nơi duy trì tình cảm cho các thành viên",
+      "Là nơi đảm bảo sự cân bằng tâm sinh lý cho các thành viên",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 127
+  },
+  {
+    "id": "ch7-d9433489",
+    "question": "Chức năng văn hóa của gia đình thể hiện như thế nào?",
+    "options": [
+      "Lưu giữ các giá trị văn hóa của gia đình",
+      "Lưu giữ các giá trị văn hóa của cộng đồng",
+      "Sáng tạo ra các giá trị văn hóa",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 127
+  },
+  {
+    "id": "ch7-0c8b7c9f",
+    "question": "Chức năng chính trị của gia đình thể hiện như thế nào?",
+    "options": [
+      "Là nơi thực hiện chính sách, pháp luật của nhà nước",
+      "Là nơi sáng tạo ra chính sách, luật pháp của nhà nước",
+      "Là nơi tổ chức bầu cử cho xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 128
+  },
+  {
+    "id": "ch7-7d0dbee7",
+    "question": "Việc thực hiện chức năng giáo dục gia đình cần tránh khuynh hướng nào dưới đây?",
+    "options": [
+      "Không kết hợp với giáo dục nhà trường và xã hội",
+      "Coi trọng giáo dục gia đình, coi nhẹ giáo dục nhà trường và xã hội",
+      "Coi trọng giáo dục nhà trường, coi nhẹ giáo dục gia đình",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 128
+  },
+  {
+    "id": "ch7-28a45da8",
+    "question": "Việc thực hiện tốt các chức năng của gia đình góp phần vào sự phát triển xã hội như thế nào?",
+    "options": [
+      "Góp phần thúc đẩy nền sản xuất xã hội phát triển",
+      "Góp phần ổn định chính trị - xã hội",
+      "Góp phần vào phát triển văn hóa - xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 128
+  },
+  {
+    "id": "ch7-56f36919",
+    "question": "Việc xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội dựa trên cơ sở kinh tế - xã hội nào?",
+    "options": [
+      "Chế độ tư hữu tư liệu sản xuất",
+      "Chế độ công hữu các tư liệu sản xuất chủ yếu",
+      "Chế độ sở hữu tập thể",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 128
+  },
+  {
+    "id": "ch7-b7619583",
+    "question": "Nguồn gốc sâu xa của bất bình đẳng trong gia đình là do đâu?",
+    "options": [
+      "Chế độ tư hữu tư liệu sản xuất",
+      "Chế độ giáo dục xã hội",
+      "Truyền thống văn hóa xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 129
+  },
+  {
+    "id": "ch7-4e865bb8",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Xóa bỏ (...) về tư liệu sản xuất là xóa bỏ nguồn gốc gây nên tình trạng thống trị của người đàn ông trong gia đình, sự bất bình đẳng giữa nam và nữ, giữa vợ và chồng, sự nô dịch đối với phụ nữ” (Ph. Ăngghen).",
+    "options": [
+      "Chế độ tư hữu",
+      "Chế độ công hữu",
+      "Quyền sở hữu",
+      "Bất bình đẳng"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 129
+  },
+  {
+    "id": "ch7-983c7009",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Cơ sở chính trị để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội là việc thiết lập chính quyền nhà nước của (...) và nhân dân lao động, nhà nước xã hội chủ nghĩa”.",
+    "options": [
+      "Giai cấp công nhân",
+      "Giai cấp tư sản",
+      "Giai cấp nông dân",
+      "Tầng lớp trí thức"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 130
+  },
+  {
+    "id": "ch7-0f8e4247",
+    "question": "Trong quá trình xây dựng gia đình mới, nhà nước xã hội chủ nghĩa có thể tác động đến gia đình như thế nào?",
+    "options": [
+      "Xóa bỏ những luật lệ cũ kỹ, lạc hậu",
+      "Ban hành chính sách, luật pháp tiến bộ",
+      "Xóa bỏ bất bình đẳng giữa nam và nữ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 130
+  },
+  {
+    "id": "ch7-4fc58991",
+    "question": "Để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội, nhà nước xã hội chủ nghĩa cần hoàn thiện nội dung nào dưới đây?",
+    "options": [
+      "Luật hôn nhân và gia đình",
+      "Các chính sách xã hội về gia đình",
+      "Chính sách về dân số",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 131
+  },
+  {
+    "id": "ch7-17a73b32",
+    "question": "Nhận định nào dưới đây về gia đình là đúng nhất?",
+    "options": [
+      "Xóa bỏ chế độ tư hữu về tư liệu sản xuất là xóa bỏ nguồn gốc gây nên tình trạng thống trị của người đàn ông trong gia đình, sự bất bình đẳng giữa nam và nữ, giữa vợ và chồng",
+      "Nhà nước xã hội chủ nghĩa trong thời kỳ quá độ lên chủ nghĩa xã hội, cần hoàn chỉnh hệ thống pháp luật, hệ thống chính sách xã hội về gia đình",
+      "Chừng nào và ở đâu, hệ thống chính sách, pháp luật chưa hoàn thiện thì việc xây dựng gia đình và đảm bảo hạnh phúc gia đình còn hạn chế",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 131
+  },
+  {
+    "id": "ch7-6b48ef95",
+    "question": "Gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội sẽ bị quy định bởi cơ sở văn hóa - xã hội nào dưới đây?",
+    "options": [
+      "Hệ tư tưởng chính trị của giai cấp công nhân",
+      "Sự phát triển hệ thống giáo dục, đào tạo",
+      "Sự phát triển của khoa học và công nghệ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 132
+  },
+  {
+    "id": "ch7-e7b6742f",
+    "question": "Nền tảng cho sự hình thành những giá trị, chuẩn mực mới, điều chỉnh các mối quan hệ gia đình trong quá trình xây dựng chủ nghĩa xã hội là gì?",
+    "options": [
+      "Kiến thức khoa học",
+      "Hệ tư tưởng khoa học và cách mạng của giai cấp công nhân",
+      "Thành tựu văn hóa dân tộc và văn minh nhân loại",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 132
+  },
+  {
+    "id": "ch7-616dfae2",
+    "question": "Các yếu tố lạc hậu trong gia đình do xã hội cũ để lại sẽ mất đi khi có điều kiện nào dưới đây?",
+    "options": [
+      "Hệ tư tưởng của giai cấp công nhân từng bước hình thành và dần dần giữ vai trò chi phối nền tảng văn hóa tinh thần của xã hội",
+      "Xã hội có sự phát triển của giáo dục, đào tạo",
+      "Xã hội có sự phát triển của khoa học",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 132
+  },
+  {
+    "id": "ch7-0474dce9",
+    "question": "Sự phát triển hệ thống giáo dục, đào tạo, khoa học trong xã hội sẽ tác động đến văn hóa gia đình như thế nào?",
+    "options": [
+      "Góp phần nâng cao trình độ dân trí cho thành viên gia đình",
+      "Góp phần hình thành lối sống văn minh cho các thành viên gia đình",
+      "Góp phần đẩy lùi các yếu tố lạc hậu trong gia đình",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 132
+  },
+  {
+    "id": "ch7-e52b7cc6",
+    "question": "Hệ tư tưởng của giai cấp nào sẽ giữ vai trò chủ đạo, định hướng cho sự phát triển của gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Giai cấp tư sản",
+      "Giai cấp công nhân",
+      "Tầng lớp trí thức",
+      "Giai cấp nông dân"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 133
+  },
+  {
+    "id": "ch7-c8aa7893",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, gia đình Việt Nam biến đổi như thế nào?",
+    "options": [
+      "Sự chuyển biến từ hình thức gia đình nhiều thế hệ sang gia đình hạt nhân",
+      "Sự gia tăng về số lượng thành viên trong một gia đình",
+      "Sự giảm bớt về vai trò của gia đình trong xã hội",
+      "Sự mở rộng quy mô gia đình"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 133
+  },
+  {
+    "id": "ch7-ac947eb5",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, yếu tố nào góp phần làm thay đổi cấu trúc gia đình ở Việt Nam?",
+    "options": [
+      "Chính sách phát triển kinh tế - xã hội",
+      "Chính sách dân số",
+      "Sự phát triển của thời đại",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 133
+  },
+  {
+    "id": "ch7-f3886caf",
+    "question": "Yếu tố quyết định làm biến đổi quy mô, cấu trúc gia đình ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Sự thay đổi về phương thức sản xuất",
+      "Sự thay đổi về công nghệ thông tin",
+      "Sự thay đổi về luật hôn nhân và gia đình",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 133
+  },
+  {
+    "id": "ch7-35902ccc",
+    "question": "Yếu tố nào tác động trực tiếp đến việc giảm số lượng con cái trong gia đình Việt Nam hiện nay?",
+    "options": [
+      "Sự điều chỉnh chính sách dân số của Nhà nước",
+      "Sự phát triển của y học hiện đại",
+      "Sự thay đổi trong tư duy của xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 134
+  },
+  {
+    "id": "ch7-f9af41a0",
+    "question": "Việc gia đình truyền thống ở Việt Nam thường sinh đông con là do yếu tố nào quyết định?",
+    "options": [
+      "Nhu cầu sản xuất nông nghiệp",
+      "Nhu cầu kết nối, duy trì quan hệ gia đình",
+      "Nhu cầu nối dõi tông đường",
+      "Nhu cầu đánh giặc giữ nước"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 134
+  },
+  {
+    "id": "ch7-b8986c98",
+    "question": "Ở Việt Nam, kinh tế hộ gia đình thường có đặc điểm gì?",
+    "options": [
+      "Có quy mô nhỏ, lao động ít và tự sản xuất là chính",
+      "Có quy mô lớn, lao động đông và hiện đại là chính",
+      "Sản xuất hàng hóa lớn là chủ yếu",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 134
+  },
+  {
+    "id": "ch7-1fb3fff6",
+    "question": "Hiện tượng trẻ em hư, bỏ học sớm, lang thang, nghiện hút ma túy, v.v. là một trong những biểu hiện của sự suy giảm chức năng nào sau đây của gia đình?",
+    "options": [
+      "Chức năng nuôi dưỡng, giáo dục",
+      "Chức năng kinh tế",
+      "Chức năng sinh đẻ",
+      "Chức năng tiêu dùng"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 134
+  },
+  {
+    "id": "ch7-43094cc8",
+    "question": "Để có được gia đình tiến bộ, chế độ hôn nhân của xã hội phải như thế nào?",
+    "options": [
+      "Hôn nhân một vợ, một chồng",
+      "Có quyền tự do kết hôn",
+      "Có quyền tự do ly hôn",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 135
+  },
+  {
+    "id": "ch7-16339f17",
+    "question": "Truyền thống tốt đẹp của gia đình Việt Nam là gì?",
+    "options": [
+      "Thủy chung",
+      "Kính trên, nhường dưới",
+      "Hiếu học",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 135
+  },
+  {
+    "id": "ch7-13f70ecb",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Nếu tình yêu đã hoàn toàn phai nhạt hoặc bị một tình yêu say đắm mới át đi, thì (...) sẽ là điều hay cho cả đôi bên cũng như cho xã hội”.",
+    "options": [
+      "Chia tay",
+      "Ly hôn",
+      "Hòa giải",
+      "Kết hôn"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 135
+  },
+  {
+    "id": "ch7-58924d07",
+    "question": "Vì sao ly hôn là quyền của mỗi người, song xã hội không khuyến khích?",
+    "options": [
+      "Vì ly hôn để lại hậu quả nhất định cho xã hội",
+      "Vì ly hôn ảnh hưởng đến vợ và chồng",
+      "Vì ly hôn ảnh hưởng đến con cái của họ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 135
+  },
+  {
+    "id": "ch7-7ac2a7b1",
+    "question": "Thế nào là hôn nhân tự nguyện?",
+    "options": [
+      "Hôn nhân xuất phát từ tình yêu giữa nam và nữ",
+      "Do gia đình sắp đặt",
+      "Dựa trên tính toán lợi ích vật chất",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 136
+  },
+  {
+    "id": "ch7-968590c2",
+    "question": "Chế độ hôn nhân trong chủ nghĩa xã hội phải được bảo đảm bằng yếu tố nào dưới đây?",
+    "options": [
+      "Luật pháp",
+      "Luật tục",
+      "Xã hội không can thiệp vì đó là việc riêng của mỗi người",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 136
+  },
+  {
+    "id": "ch7-e055084f",
+    "question": "Mục tiêu của Đảng và Nhà nước trong xây dựng gia đình ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Xây dựng gia đình ấm no, tiến bộ, hạnh phúc, văn minh",
+      "Xây dựng gia đình một vợ một chồng, bình đẳng vợ chồng",
+      "Xây dựng gia đình trên cơ sở hôn nhân tiến bộ",
+      "Xây dựng gia đình hạt nhân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 136
+  },
+  {
+    "id": "ch7-f9a3e690",
+    "question": "Những phương hướng của Đảng và Nhà nước trong xây dựng gia đình ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Tăng cường sự lãnh đạo của Đảng; nâng cao nhận thức của xã hội về xây dựng và phát triển gia đình Việt Nam",
+      "Đẩy mạnh phát triển kinh tế - xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình",
+      "Kế thừa những giá trị của gia đình truyền thống đồng thời tiếp thu những tiến bộ của nhân loại về gia đình trong xây dựng gia đình Việt Nam hiện nay",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 7,
+    "set": "Chương 7: Vấn đề gia đình",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 136
+  }
+]

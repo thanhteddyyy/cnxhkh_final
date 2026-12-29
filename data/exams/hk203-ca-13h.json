@@ -1,0 +1,626 @@
+[
+  {
+    "id": "exam-hk203-ca-13h-01",
+    "question": "Tiêu chí để xem xét và phân biệt các dân tộc ở Việt Nam hiện nay là:",
+    "options": [
+      "Cộng đồng về văn hóa, ý thức tự giác tộc người và nguồn gốc hình thành dân tộc",
+      "Ý thức tự giác tộc người, cộng đồng về ngôn ngữ và cộng đồng về văn hóa",
+      "Cộng đồng về văn hóa, ý thức tự giác tộc người và số lượng của cộng đồng người",
+      "Ý thức tự giác tộc người, cộng đồng về văn hóa và tộc danh của dân tộc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "exam-hk203-ca-13h-02",
+    "question": "Xác lập và bảo vệ lãnh thổ quốc gia dân tộc là nhiệm vụ quan trọng quyết định:",
+    "options": [
+      "Mức độ ổn định của dân tộc",
+      "Bắc sản dân tộc",
+      "Sự phát triển của dân tộc",
+      "Vận mệnh dân tộc"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "exam-hk203-ca-13h-03",
+    "question": "Ở các nước xã hội chủ nghĩa, trong quá trình công nghiệp hóa, giai cấp công nhân thực hiện việc gì để tăng năng suất lao động, đảm bảo công bằng xã hội?",
+    "options": [
+      "Tiến hành cách mạng xã hội",
+      "Phát triển lực lượng sản xuất hiện đại",
+      "Xóa bỏ áp bức, bóc lột",
+      "Thiết lập một kiểu tổ chức xã hội mới về lao động"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "exam-hk203-ca-13h-04",
+    "question": "Mâu thuẫn về lợi ích cơ bản không thể điều hòa giữa giai cấp vô sản và giai cấp tư sản đã trở thành:",
+    "options": [
+      "Mục tiêu quan trọng của cách mạng xã hội",
+      "Nhiệm vụ cơ bản của giai cấp công nhân",
+      "Đặc điểm nổi bật của xã hội tư bản",
+      "Động lực chính cho cuộc đấu tranh giai cấp trong xã hội hiện đại"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "exam-hk203-ca-13h-05",
+    "question": "Chọn đáp án SAI",
+    "options": [
+      "Công nhân cũng là một phát minh của thời đại mới",
+      "Giai cấp công nhân hiện đại là bộ phận tiêu biểu cho công nhân công xưởng",
+      "Giai cấp vô sản là sản phẩm của bản thân nền đại công nghiệp",
+      "Công nhân Anh là đứa con đầu lòng của nền công nghiệp hiện đại"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "exam-hk203-ca-13h-06",
+    "question": "Nội dung nào vừa là nội dung chủ yếu, vừa là giải pháp quan trọng để liên kết các nội dung cương lĩnh dân tộc thành 1 chỉnh thể thống nhất.",
+    "options": [
+      "Đoàn kết tất cả công nhân các dân tộc",
+      "Liên hiệp công nhân tất cả các dân tộc",
+      "Bình đẳng giữa các dân tộc",
+      "Liên kết tất cả các dân tộc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "exam-hk203-ca-13h-07",
+    "question": "Phương pháp nghiên cứu đặc trưng của chủ nghĩa xã hội khoa học khi nghiên cứu về sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu là",
+    "options": [
+      "Phương pháp so sánh",
+      "Phương pháp kết hợp logic và lịch sử",
+      "Các phương pháp có tính liên ngành",
+      "Phương pháp khảo sát và phân tích về mặt chính trị - xã hội"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "exam-hk203-ca-13h-08",
+    "question": "Theo đúng lý luận của chủ nghĩa Mác – Lênin, ngày nay các nước đi lên chủ nghĩa xã hội với những trình độ phát triển khác nhau đều đã và đang trải qua:",
+    "options": [
+      "Thời kỳ quá độ gián tiếp",
+      "Thời kỳ cải biến cách mạng",
+      "Thời kỳ chuyển biến cách mạng",
+      "Thời kỳ quá độ trực tiếp"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "exam-hk203-ca-13h-09",
+    "question": "Chọn đáp án SAI – Theo quan điểm của chủ nghĩa Mác – Lênin, thực chất của quá trình phát triển dân chủ xã hội chủ nghĩa là:",
+    "options": [
+      "Xác lập địa vị chủ thể quyền lực của nhân dân",
+      "Xác lập nền dân chủ dựa trên chế độ tư hữu về tư liệu sản xuất",
+      "Không ngừng mở rộng dân chủ đối với nhân dân",
+      "Tạo điều kiện để nhân dân tham gia quản lý nhà nước, quản lý xã hội"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "exam-hk203-ca-13h-10",
+    "question": "Quá trình phát triển của nền dân chủ xã hội chủ nghĩa có sự kế thừa, chọn lọc giá trị những nền dân chủ trước đó, mà trước hết là:",
+    "options": [
+      "Nền quân chủ phong kiến",
+      "Nền dân chủ chủ nô",
+      "Nền dân chủ chuyên chế",
+      "Nền dân chủ tư sản"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "exam-hk203-ca-13h-11",
+    "question": "Điền từ thích hợp vào chỗ trống, Lê nin khẳng định rằng: cách mạng vô sản có thể nổ ra và thắng lợi ở một số nước, thậm chí ở một số nước riêng lẻ, nơi_________ chưa phải là phát triển nhất, nhưng là khâu yếu nhất trong sợi dây chuyền ____________",
+    "options": [
+      "chủ nghĩa xã hội/ xã hội chủ nghĩa",
+      "tư bản chủ nghĩa/ chủ nghĩa tư bản",
+      "xã hội chủ nghĩa/chủ nghĩa xã hội",
+      "chủ nghĩa tư bản/tư bản chủ nghĩa"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "exam-hk203-ca-13h-12",
+    "question": "Đặc điểm nổi bật nhất của thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": [
+      "Tồn tại những yếu tố của xã hội cũ bên cạnh những nhân tố mới của chủ nghĩa xã hội trên tất cả các lĩnh vực",
+      "Tồn tại một nền kinh tế nhiều thành phần trong một hệ thống kinh tế quốc dân thống nhất",
+      "Tồn tại nhiều yếu tố văn hóa và tư tưởng khác nhau",
+      "Kết cấu giai cấp trong xã hội đa dạng và phức tạp"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "exam-hk203-ca-13h-13",
+    "question": "Đầu những năm 40 của thế kỷ XIX, nhiều cuộc khởi nghĩa, nhiều phong trào đấu tranh đã bắt đầu và từng bước có tổ chức và trên quy mô rộng lớn là do yếu tố cơ bản nào?",
+    "options": [
+      "mâu thuẫn giữa giai cấp thống trị và giai cấp bị trị",
+      "mâu thuẫn giữa tồn tại xã hội và ý thức xã hội",
+      "mâu thuẫn giữa cơ sở hạ tầng và kiến trúc thượng tầng",
+      "mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "exam-hk203-ca-13h-14",
+    "question": "Phát kiến vĩ đại thứ ba của Mác và Ăngghen đã khắc phục những hạn chế có tính lịch sử của:",
+    "options": [
+      "chủ nghĩa tư bản",
+      "<Không có đáp án>",
+      "chủ nghĩa xã hội không tưởng",
+      "chủ nghĩa xã hội không tưởng – phê phán"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "exam-hk203-ca-13h-15",
+    "question": "Ở những nước công nghiệp phát triển, sự phát triển của giai cấp công nhân với sự phát triển kinh tế là:",
+    "options": [
+      "Chênh lệch thấp",
+      "Tỷ lệ thuận",
+      "Chênh lệch cao",
+      "Tỷ lệ nghịch"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "exam-hk203-ca-13h-16",
+    "question": "Mác khẳng định:” Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kia”, đó chính là:",
+    "options": [
+      "Thời kỳ quá độ lên xã hội chủ nghĩa",
+      "Thời kỳ chuyển biến cách mạng",
+      "Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "Thời kỳ quá độ chính trị"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "exam-hk203-ca-13h-17",
+    "question": "Chọn câu SAI – Quyền tự quyết dân tộc bao gồm cả:",
+    "options": [
+      "Quyền phân lập thành quốc gia độc lập của các tộc người thiểu số trong một quốc gia đa tộc người",
+      "Quyền tách ra thành lập một quốc gia dân tộc độc lập",
+      "Quyền của các dân tộc tự quyết định lấy vận mệnh của dân tộc mình",
+      "Quyền tự nguyện liên hiệp với dân tộc khác trên cơ sở bình đẳng"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "exam-hk203-ca-13h-18",
+    "question": "Cương lĩnh chính trị, kim chỉ nam hành động của toàn bộ phong trào cộng sản và công nhân quốc tế là:",
+    "options": [
+      "Tuyên ngôn nhân quyền",
+      "Tuyên ngôn độc lập",
+      "Tuyên ngôn dân quyền",
+      "Tuyên ngôn của Đảng Cộng sản"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "exam-hk203-ca-13h-19",
+    "question": "Trong tác phẩm Tuyên ngôn của Đảng cộng sản, Mác và Ăngghen khẳng định giai cấp vô sản không thể hoàn thành sứ mệnh lịch sử nếu không:",
+    "options": [
+      "xây dựng nhà nước vô sản",
+      "xóa bỏ mâu thuẫn giai cấp",
+      "tổ chức ra chính đảng của giai cấp",
+      "thiết lập chế độ dân chủ vô sản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "exam-hk203-ca-13h-20",
+    "question": "Hiện nay, trong bối cảnh đổi mới và hội nhập quốc tế, sứ mệnh lịch sử của giai cấp công nhân trong lĩnh vực kinh tế cần phải:",
+    "options": [
+      "Tiến hành cuộc cách mạng cải tạo xã hội cũ và xây dựng xã hội mới",
+      "Phát triển nền kinh tế hàng hóa nhiều thành phần theo định hướng xã hội chủ nghĩa",
+      "Đẩy mạnh công nghiệp hóa gần hiện đại hóa, với phát triển kinh tế tri thức và bảo vệ tài nguyên, môi trường",
+      "Tiến hành cách mạng chính trị để lật đổ quyền thống trị của giai cấp tư sản, xóa bỏ chế độ bóc lột"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "exam-hk203-ca-13h-21",
+    "question": "Những đặc điểm chính trị - xã hội của giai cấp công nhân:",
+    "options": [
+      "Tiên phong, triệt để cách mạng nhất; không có tư liệu sản xuất, làm thuê kiếm sống",
+      "Tiên phong, triệt để cách mạng nhất; bị bóc lột giá trị thặng dư, đoàn kết nội bộ",
+      "Tiên phong, triệt để cách mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế",
+      "Tiên phong, triệt để cách mạng nhất; gần với nền đại công nghiệp, ý thức tổ chức, kỷ luật cao"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "exam-hk203-ca-13h-23",
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, các dân tộc trong cùng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau là do:",
+    "options": [
+      "Sự thức tỉnh, sự trưởng thành về ý thức dân",
+      "Các dân tộc thuộc địa và phụ thuộc muốn thoát khỏi sự áp bức bóc lột",
+      "Sự phát triển lực lượng sản xuất, của khoa học và công nghệ",
+      "Sự mong muốn của các quốc gia dân tộc"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "exam-hk203-ca-13h-24",
+    "question": "Giai cấp công nhân Việt Nam thể hiện đặc tính cách mạng của mình ở ý thức giai cấp, lập trường chính trị và yếu tố nào",
+    "options": [
+      "Giác ngộ Cách mạng",
+      "Trung thành với chủ nghĩa Mác-Lênin",
+      "Tin tưởng vào sự lãnh đạo của Đảng",
+      "Tinh thần dân tộc"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "exam-hk203-ca-13h-25",
+    "question": "Nguồn gốc của giá trị thặng dư và sự giàu có của giai cấp tư sản chủ yếu từ",
+    "options": [
+      "Tư liệu sản xuất của công nhân",
+      "Công cụ lao động của công nhân",
+      "Lao động sống của công nhân",
+      "Sản phẩm lao động của công nhân"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "exam-hk203-ca-13h-26",
+    "question": "Theo chủ nghĩa Mác-Lênin, điều kiện nào để các nước lạc hậu có thể rút ngắn quá trình phát triển của mình lên xã hội chủ nghĩa?",
+    "options": [
+      "Sự giúp đỡ của giai cấp vô sản đã chiến thắng",
+      "Lựa vào lợi thế và đặc điểm của đất nước",
+      "Sự chủ động của các nước",
+      "Học hỏi và kế thừa kinh nghiệm của các nước đi trước"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "exam-hk203-ca-13h-27",
+    "question": "Nền dân chủ vô sản được thiết lập đầu tiên từ khi nào",
+    "options": [
+      "Sau cách mạng tháng 10 Nga thắng lợi 1917",
+      "Cách mạng Tân Hợi",
+      "Sau cách mạng tháng 8 năm 1945",
+      "Sau khi chế độ tư bản chủ nghĩa bị thủ tiêu"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "exam-hk203-ca-13h-28",
+    "question": "Trong tiến trình phát triển của lịch sử, dân chủ xuất hiện manh nha, mầm mống từ chế độ xã hội nào",
+    "options": [
+      "Xã hội công xã nguyên thủy",
+      "Xã hội phong kiến",
+      "Xã hội chiếm hữu nô lệ",
+      "Xã hội tư bản chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "exam-hk203-ca-13h-29",
+    "question": "Chủ nghĩa xã hội là khoa học chỉ ra con đường thực hiện bước chuyển biến từ chủ nghĩa tư bản lên chủ nghĩa xã hội bằng việc",
+    "options": [
+      "Khắc phục những hạn chế của xã hội TBCN",
+      "Thực hiện cuộc cách mạng vô sản",
+      "Tiến hành cuộc đấu tranh cách mạng của giai cấp công nhân dưới sự lãnh đạo của Đảng Cộng sản",
+      "Xóa bỏ mọi áp bức bóc lột của chủ nghĩa tư bản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "exam-hk203-ca-13h-30",
+    "question": "Tại sao nền dân chủ xã hội chủ nghĩa vừa mang bản tính giai cấp công nhân, vừa mang tính nhân dân rộng rãi và tính dân tộc sâu sắc",
+    "options": [
+      "Vì lợi ích của giai cấp công nhân, nhân dân và dân tộc phù hợp với xu thế phát triển chung của thời đại",
+      "Vì phù hợp với xu thế toàn cầu hóa và hội nhập kinh tế quốc tế trong thời đại công nghiệp lần thứ 4",
+      "Vì đây là cơ sở để tổ chức, cải tạo và xây dựng đất nước trong thời kỳ đổi mới",
+      "Vì lợi ích của giai cấp công nhân thống nhất với lợi ích của nhân dân và dân tộc"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "exam-hk203-ca-13h-31",
+    "question": "Cơ sở kinh tế của nền dân chủ xã hội chủ nghĩa là chế độ công hữu về những tư liệu sản xuất chủ yếu của toàn xã hội vì chế độ công hữu",
+    "options": [
+      "Đảm bảo mọi công dân trong xã hội đều có quyền quyết định đối với đời sống kinh tế của mình",
+      "Cơ sở để nhà nước thực thi dân chủ có hiệu quả hơn",
+      "Thủ tiêu sự cạnh tranh, loại trừ sự bất công trong xã hội",
+      "tạo điều kiện để mọi người có tài sản như nhau, có quyền như nhau."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "exam-hk203-ca-13h-32",
+    "question": "Mác và Ăngghen nghiên cứu giai cấp công nhân trong chủ nghĩa tư bản từ:",
+    "options": [
+      "Phương diện chính trị - tư tưởng và văn hóa - xã hội",
+      "Phương diện chính trị - văn hóa – xã hội",
+      "Phương diện kinh tế - xã hội và chính trị - xã hội",
+      "Phương diện kinh tế - chính trị - xã hội"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "exam-hk203-ca-13h-33",
+    "question": "“Sống có việc làm hay là chết trong đấu tranh” là khẩu hiệu của phong trào đấu tranh nào:",
+    "options": [
+      "Phong trào Hiến chương của những người lao động ở nước Anh năm 1926",
+      "phong trào công nhân dệt ở thành phố Xi-lê-di năm 1844",
+      "phong trào đấu tranh của giai cấp công nhân Li-on năm 1831",
+      "phong trào đấu tranh của giai cấp công nhân ở Đức năm 1846"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "exam-hk203-ca-13h-34",
+    "question": "Điền từ thích hợp vào chỗ trống: Giai cấp tư sản trong quá trình thống trị giai cấp chưa đầy_______đã tạo ra một lực lượng sản xuất nhiều hơn và đồ sộ hơn lực lượng sản xuất của tất cả các thế hệ trước đây gộp lại.",
+    "options": [
+      "ba thập kỷ",
+      "bốn thế kỷ",
+      "một thế kỷ",
+      "hai thập kỷ"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "exam-hk203-ca-13h-35",
+    "question": "Phê phán đấu tranh bác bỏ những trào lưu tư tưởng chống chủ nghĩa xã hội, bảo vệ sự trong sáng của chủ nghĩa Mác-Lênin và những thành quả của cách mạng xã hội chủ nghĩa là:",
+    "options": [
+      "Nhiệm vụ của chủ nghĩa xã hội khoa học",
+      "Phương pháp nghiên cứu của chủ nghĩa xã hội khoa học",
+      "Nội dung của chủ nghĩa xã hội khoa học",
+      "Đối tượng nghiên cứu của chủ nghĩa xã hội khoa học"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "exam-hk203-ca-13h-36",
+    "question": "Sắp xếp theo trình tự từ thấp đến cao sự ra đời và phát triển của các hình thức dân chủ",
+    "options": [
+      "Dân chủ nguyên thủy, dân chủ chủ nô, dân chủ tư sản, dân chủ vô sản",
+      "Dân chủ nguyên thủy, dân chủ phong kiến, dân chủ tư sản, dân chủ vô sản",
+      "Dân chủ quân sự, dân chủ chủ nô, dân chủ phong kiến, dân chủ vô sản",
+      "Dân chủ nguyên thủy, dân chủ chủ nô, dân chủ phong kiến, dân chủ vô sản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "exam-hk203-ca-13h-37",
+    "question": "Yếu tố nào quy định nội dung, đặc điểm, mục tiêu, nhiệm vụ và độ dài của thời kỳ quá độ của mỗi quốc gia",
+    "options": [
+      "Do sự phù hợp giữa trình độ của lực lượng sản xuất với quan hệ sản xuất",
+      "Do việc cải tạo xã hội cũ và xây dựng xã hội mới nhanh hay chậm",
+      "Đặc điểm văn hóa và những đặc thù xuất phát điểm của các nước",
+      "Do tiến trình xây dựng kinh tế - xã hội của đất nước đó quy định"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "exam-hk203-ca-13h-38",
+    "question": "Trong một quốc gia có nhiều dân tộc, vấn đề có ý nghĩa cơ bản cần được giải quyết để thực hiện quyền các dân tộc thực sự bình đẳng",
+    "options": [
+      "Nâng cao trình độ văn hóa cho đồng bào dân tộc thiểu số",
+      "Xóa bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc",
+      "Ưu tiên giúp đỡ tư liệu sinh hoạt cho đồng bào dân tộc thiểu số",
+      "Kiên quyết chống biểu hiện kỳ thị dân tộc"
+    ],
+    "answer": 1,
+    "needsReview": true,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "exam-hk203-ca-13h-39",
+    "question": "Giai cấp công nhân có tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp là do giai cấp công nhân:",
+    "options": [
+      "Gắn liền vs nền sản xuất đại công nghiệp",
+      "Quyết định sự tồn tại và phát triển của xã hội",
+      "Sản xuất ra những sản phẩm công nghiệp",
+      "Đại diện cho phương thức sản xuất"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "exam-hk203-ca-13h-40",
+    "question": "Cuộc cách mạng công nghiệp lần thứ 4 đang tác động sâu sắc đến:",
+    "options": [
+      "Số lượng của giai cấp công nhân",
+      "Trình độ học vấn và tay nghề của giai cấp công nhân",
+      "Chất lượng giai cấp công nhân",
+      "Tính chất, phương thức lao động của giai cấp công nhân"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 ca 13h",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 7
+  }
+]

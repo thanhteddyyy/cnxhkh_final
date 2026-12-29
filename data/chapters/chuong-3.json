@@ -1,0 +1,1650 @@
+[
+  {
+    "id": "ch3-dfcb3a26",
+    "question": "Cấu trúc cơ bản của một hình thái kinh tế – xã hội là:",
+    "options": [
+      "Lực lượng sản xuất và quan hệ sản xuất",
+      "Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng.",
+      "Cơ sở kinh tế và thể chế nhà nước.",
+      "Cả a, b và c"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch3-f483add4",
+    "question": "Có mấy hình thức quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Hai",
+      "Ba",
+      "Bốn",
+      "Cả a, b và c"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 10
+  },
+  {
+    "id": "ch3-4311964e",
+    "question": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là bỏ qua yếu tố nào của chủ nghĩa tư bản?",
+    "options": [
+      "Bỏ qua nhà nước của giai cấp tư sản.",
+      "Bỏ qua cơ sở kinh tế của chủ nghĩa tư bản.",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư tưởng tư bản chủ nghĩa.",
+      "Bỏ qua chế độ áp bức bóc lột của giai cấp tư sản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 10
+  },
+  {
+    "id": "ch3-cf74b550",
+    "question": "Điền từ thiếu vào ô trống : “bước quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội kẻ thù chủ yếu của chúng ta là giai cấp …, những tập quán thói quen của giai cấp ấy” (V.I. Lênin )",
+    "options": [
+      "Phong kiến",
+      "Nông dân",
+      "Tiểu tư sản",
+      "Tư sản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 10
+  },
+  {
+    "id": "ch3-525ffce3",
+    "question": "Hình thái kinh tế - xã hội cộng sản chủ nghĩa bắt đầu và kết thúc khi nào?",
+    "options": [
+      "Từ khi Đảng cộng sản ra đời và xây dựng xong chủ nghĩa xã hội.",
+      "Bắt đầu từ thời kỳ quá độ cho đến khi xây dựng xong giai đoạn cao của xã hội cộng sản.",
+      "Bắt đầu từ giai đoạn cao của xã hội cộng sản và kết thúc ở giai đoạn cao của xã hội cộng sản.",
+      "Cả ba đều không đúng."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 10
+  },
+  {
+    "id": "ch3-7aa1fd37",
+    "question": "Thời kỳ quá độ lên chủ nghĩa xã hội ở trên phạm vi cả nước ta bắt đầu từ khi nào?",
+    "options": [
+      "1945",
+      "1954",
+      "1975",
+      "1930"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch3-43649377",
+    "question": "Xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng có mấy đặc trưng?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1,
+    "needsReview": true,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch3-a1dd61cc",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được Đảng ta nêu ra ở Đại hội nào ?",
+    "options": [
+      "Đại hội IV",
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch3-64a9ec26",
+    "question": "Trong Văn kiện Đại hội IX, Đảng ta xác định phải tiếp thu và kế thừa những gì của chủ nghĩa tư bản trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất, xây dựng nền kinh tế hiện đại.",
+      "Tiếp thu, kế thừa mô hình quản lý kinh tế - xã hội và thành tựu khoa học công nghệ.",
+      "Tiếp thu, kế thừa những giá trị kinh tế, chính trị, văn hoá - xã hội và pháp luật trong chủ nghĩa tư bản.",
+      "Cả ba đều sai"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch3-5876c887",
+    "question": "“Thời kì phát triển mới - đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước” được Đảng ta nêu ra ở Đại hội nào?",
+    "options": [
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội IX"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch3-b5118f57",
+    "question": "Chọn từ thích hợp điền vào ô trống “đối với chúng ta, chủ nghĩa cộng sản không phải là một …. (1) cần phải sáng tạo ra, không phải là một …(2) mà hiện thực phải khuôn theo. Chúng ta gọi chủ nghĩa cộng sản là một phong trào….(3) nó xoá bỏ trạng thái hiện nay” (C.Mác: Hệ tư tưởng Đức).",
+    "options": [
+      "Lý tưởng(1), trạng thái (2), hiện thực (3)",
+      "Trạng thái(1), lý tưởng (2), hiện thực (3)",
+      "Trạng thái (1), hiện thực (2), lý tưởng (3)",
+      "Hiện thực (1), lý tưởng (2), trạng thái (3)"
+    ],
+    "answer": 0,
+    "needsReview": true,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch3-bdeb4c8a",
+    "question": "Nước cộng hoà dân chủ nhân dân đầu tiên ra đời ở châu á là nước nào?",
+    "options": [
+      "Việt Nam",
+      "Trung Quốc",
+      "Triều Tiên",
+      "Mông cổ"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch3-4bf0668c",
+    "question": "Liên bang CH XHCN Xô-viết ( Liên xô) được thành lập năm nào?",
+    "options": [
+      "1917",
+      "1918",
+      "1922",
+      "1924"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch3-e9fd69bb",
+    "question": "Tại sao cho rằng con đường cách mạng Việt Nam là quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là một tất yếu?",
+    "options": [
+      "Đảng cộng sản Việt Nam đã có đường lối đúng đắn",
+      "Do sự phát triển của lực lượng sản xuất",
+      "Vì nó phù hợp với đặc điểm của đất nước và xu thế phát triển của thời đại",
+      "Vì nó đáp ứng được nguyện vọng và mong ước của nhân dân ta"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 13
+  },
+  {
+    "id": "ch3-ab579293",
+    "question": "Nguyên nhân nào dẫn đến sự sụp đổ của CNXH ở Liên Xô và Đông Âu:",
+    "options": [
+      "Quan niệm và vận dụng không đúng đắn về CNXH",
+      "Những sai lầm của Đảng và của những người lãnh đạo cấp cao nhất Đảng Cộng sản Liên Xô.",
+      "Sự chống phá của chủ nghĩa đế quốc và các thế lực thù địch bằng “Diễn biến hoà bình”",
+      "Cả a, b và c"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 14
+  },
+  {
+    "id": "ch3-fbca1681",
+    "question": "Công nghiệp hoá là :",
+    "options": [
+      "Quy luật bắt buộc đối mọi quốc gia quá độ lên CNXH",
+      "Không phải là quy luật bắt buộc đối với mọi quốc gia quá độ lên CNXH.",
+      "Quy luật bắt buộc đối với các quốc gia TBCN khi quá độ lên CNXH.",
+      "Cả a và c."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 15
+  },
+  {
+    "id": "ch3-d1c6375c",
+    "question": "Những đặc trưng cơ bản của chủ nghĩa xã hội mà nhân dân ta đang xây dựng hiện nay được thông qua tại:",
+    "options": [
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội IX"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 16
+  },
+  {
+    "id": "ch3-89c2137b",
+    "question": "Điền từ còn thiếu vào chỗ trống: Lênin viết: “Với sự giúp đỡ của giai cấp vô sản các nước tiên tiến, các nước lạc hậu có thể tiến tới chế độ Xô viết, và qua những giai đoạn phát triển nhất định, tiến tới chủ nghĩa cộng sản, không phải trải qua... phát triển tư bản chủ nghĩa”.",
+    "options": [
+      "Chế độ",
+      "Giai đoạn",
+      "Quá trình",
+      "Hình thức"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "ch3-23780f6f",
+    "question": "HTKT – XH cộng sản là sự phát triển trên cơ sở nào của CNTB:",
+    "options": [
+      "LLSX xã hội.",
+      "QHSX của CNTB.",
+      "Hình thái ý thức xã hội.",
+      "Kiến trúc thượng tầng."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch3-2e3fa666",
+    "question": "Sự phân kỳ HTKT – XH của C. Mác và V.I. Lênin, giống nhau:",
+    "options": [
+      "Thời kỳ quá độ chính trị.",
+      "Quá độ trực tiếp.",
+      "Quá độ gián tiếp.",
+      "CNCS."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch3-899c8862",
+    "question": "Sử dụng những bước quá độ nhỏ ở Việt Nam được thực hiện từ:",
+    "options": [
+      "1945 – 1954.",
+      "1954 – 1975.",
+      "1975 – 1986.",
+      "1986 – Nay."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch3-b3b768a3",
+    "question": "CNXH không xóa bỏ chế độ sở hữu nói chung mà chủ yếu xóa bỏ chế độ sở hữu TBCN vì:",
+    "options": [
+      "Các chế độ sở hữu khác đã bị CNTB xóa bỏ.",
+      "Ý chí chủ quan của giai cấp công nhân.",
+      "Nhu cầu thiết lập chế độ công hữu.",
+      "Thiết lập QHSX mới."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch3-0823c775",
+    "question": "Điều kiện cơ bản nhất để con người phát triển tự do và toàn diện là:",
+    "options": [
+      "Rút ngắn thời gian lao động.",
+      "Thực hiện công bằng, bình đẳng, tiến bộ xã hội.",
+      "Chế độ xã hội mới.",
+      "Nền kinh tế xã hội phát triển cao."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch3-fc823972",
+    "question": "Đâu là tiền đề, điều kiện cho sự ra đời của hình thái kinh tế-xã hội cộng sản chủ nghĩa?",
+    "options": [
+      "Hình thái kinh tế - xã hội cộng sản tự ra đời như một tất yếu",
+      "Sự phát triển của quan hệ sản xuất và sự trưởng thành của giai cấp tư sản trong xã hội",
+      "Có sự lãnh đạo của Đảng cộng sản chống lại chính quyền giai cấp tư sản",
+      "Sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "ch3-981f4ae0",
+    "question": "Về phương diện kinh tế, thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội có đặc điểm gì?",
+    "options": [
+      "Thực hiện nguyên tắc phân phối làm theo năng lực hưởng theo nhu cầu",
+      "Còn tồn tại nền kinh tế nhiều thành phần, trong đó có thành phần đối lập",
+      "Còn tồn tại nhiều tư tưởng, nét văn hóa trái ngược nhau",
+      "Còn tồn tại nhiều giai cấp, tầng lớp xã hội vừa hợp tác, vừa đấu tranh với nhau"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "ch3-f28e2a55",
+    "question": "Đặc trưng nào sau đây thể hiện thuộc tính bản chất của chủ nghĩa xã hội vì con người và do con người?",
+    "options": [
+      "Chủ nghĩa xã hội có mối quan hệ hữu nghị với các nước",
+      "Chủ nghĩa xã hội có nền kinh tế phát triển cao",
+      "Chủ nghĩa xã hội có nhà nước kiểu mới",
+      "Chủ nghĩa xã hội do nhân dân làm chủ"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "ch3-7c8c7a8f",
+    "question": "Đặc điểm nổi bật nhất của thời kỳ quá độ lên chủ nghĩa xã hội là",
+    "options": [
+      "kết cấu giai cấp trong xã hội đa dạng và phức tạp, đan xen tồn tại nhiều giai cấp, tầng lớp",
+      "tồn tại nhiều yếu tố văn hóa và tư tưởng khác nhau trong xã hội mới",
+      "tồn tại nền kinh tế nhiều thành phần trong một hệ thống kinh tế quốc dân thống nhất",
+      "tồn tại những yếu tố của xã hội cũ bên cạnh những nhân tố mới của xã hội mới"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "ch3-23f5dca5",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) đã phát triển mô hình chủ nghĩa xã hội ở Việt Nam với mấy đặc trưng?",
+    "options": [
+      "Sáu",
+      "Tám",
+      "Bảy",
+      "Chín"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "ch3-88bee480",
+    "question": "Xã hội xã hội chủ nghĩa ở Việt Nam là xã hội do",
+    "options": [
+      "giai cấp công nhân làm chủ",
+      "nhân dân làm chủ",
+      "giai cấp nông dân làm chủ",
+      "giai cấp tư sản làm chủ"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "ch3-657b2a06",
+    "question": "Theo chủ nghĩa Mác-Lênin, giai đoạn đầu của hình thái kinh tế-xã hội cộng sản chủ nghĩa là",
+    "options": [
+      "chủ nghĩa xã hội",
+      "chủ nghĩa cộng sản",
+      "thời kỳ quá độ",
+      "chủ nghĩa tư bản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "ch3-7c65fb33",
+    "question": "Hai hình thức quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản là",
+    "options": [
+      "quá độ nhảy vọt và quá độ dần dần",
+      "quá độ trực tiếp và quá độ gián tiếp",
+      "quá độ khách quan và quá độ chủ quan",
+      "quá độ cơ bản và quá độ không cơ bản"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "ch3-a6cc1968",
+    "question": "Việt Nam quá độ lên chủ nghĩa xã hội theo hình thức nào?",
+    "options": [
+      "Quá độ gián tiếp",
+      "Quá độ khách quan",
+      "Quá độ chủ quan",
+      "Quá độ trực tiếp"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "ch3-1b0fc15c",
+    "question": "Một trong những đặc trưng cơ bản của chủ nghĩa xã hội là",
+    "options": [
+      "từng bước xóa bỏ chế độ công hữu đồng thời tiến hành thiết lập chế độ tư hữu về tư liệu sản xuất chủ yếu của xã hội",
+      "thực hiện nguyên tắc phân phối theo nhu cầu của người lao động",
+      "từng bước xóa bỏ chế độ sở hữu tư nhân tư bản chủ nghĩa đồng thời tiến hành thiết lập chế độ công hữu về tư liệu sản xuất",
+      "xây dựng nhà nước mang bản chất phi giai cấp"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch3-a4a7d91b",
+    "question": "Một trong những đặc trưng cơ bản của xã hội xã hội chủ nghĩa là gì?",
+    "options": [
+      "Xóa bỏ hoàn toàn chế độ sở hữu tư nhân, thiết lập chế độ sở hữu nhà nước về tư liệu sản xuất xã hội",
+      "Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ tư hữu về tư liệu sản xuất chủ yếu của xã hội",
+      "Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
+      "Chủ nghĩa xã hội có nền kinh tế phát triển cao do giai cấp công nhân lãnh đạo và làm chủ xã hội"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch3-95919a7e",
+    "question": "Phân phối theo lao động là hình thức phân phối cơ bản của xã hội nào?",
+    "options": [
+      "Xã hội xã hội chủ nghĩa",
+      "Xã hội công xã nguyên thủy",
+      "Xã hội tư bản chủ nghĩa",
+      "Xã hội cộng sản chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 8
+  },
+  {
+    "id": "ch3-b1f561e2",
+    "question": "Nhận định nào dưới đây về chủ nghĩa xã hội là đúng nhất?",
+    "options": [
+      "Chủ nghĩa xã hội là một hình thái kinh tế - xã hội sau chủ nghĩa tư bản",
+      "Chủ nghĩa xã hội là giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+      "Chủ nghĩa xã hội là giai đoạn cao của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+      "Chủ nghĩa xã hội là giai đoạn cao nhất của lịch sử loài người"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 45
+  },
+  {
+    "id": "ch3-7d0e9e6d",
+    "question": "Theo cách phân kỳ của chủ nghĩa duy vật lịch sử, loài người đã và đang trải qua mấy hình thái kinh tế - xã hội?",
+    "options": [
+      "03 hình thái kinh tế - xã hội",
+      "04 hình thái kinh tế - xã hội",
+      "05 hình thái kinh tế - xã hội",
+      "06 hình thái kinh tế - xã hội"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 46
+  },
+  {
+    "id": "ch3-0b89ca61",
+    "question": "Trình tự phát triển của các hình thái kinh tế - xã hội là gì?",
+    "options": [
+      "Công xã nguyên thủy, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, cộng sản chủ nghĩa",
+      "Công xã nguyên thủy, phong kiến, chiếm hữu nô lệ, tư bản chủ nghĩa, cộng sản chủ nghĩa",
+      "Chiếm hữu nô lệ, công xã nguyên thủy, phong kiến, tư bản chủ nghĩa, cộng sản chủ nghĩa",
+      "Phong kiến, chiếm hữu nô lệ, tư bản chủ nghĩa, cộng sản chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 46
+  },
+  {
+    "id": "ch3-6181e0d8",
+    "question": "Đâu là quy luật phát triển của hình thái kinh tế - xã hội cộng sản chủ nghĩa?",
+    "options": [
+      "Ra đời thông qua cách mạng xã hội chủ nghĩa",
+      "Phát triển từ thấp đến cao, từ giai đoạn xã hội chủ nghĩa lên giai đoạn cộng sản chủ nghĩa",
+      "Phát triển trên cơ sở phủ định biện chứng chủ nghĩa tư bản",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 46
+  },
+  {
+    "id": "ch3-e66c7f38",
+    "question": "Giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa được phản ánh qua khái niệm nào dưới đây?",
+    "options": [
+      "Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "Chủ nghĩa xã hội",
+      "Chủ nghĩa cộng sản",
+      "Thời kỳ chuyên chính vô sản"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 46
+  },
+  {
+    "id": "ch3-efaa5933",
+    "question": "Theo chủ nghĩa Mác - Lênin, muốn cho hình thái kinh tế - xã hội cộng sản ra đời, phải thực hiện thông qua con đường nào?",
+    "options": [
+      "Cải cách xã hội",
+      "Cách mạng vô sản",
+      "Bầu cử dân chủ",
+      "Sự giúp đỡ từ bên ngoài"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 47
+  },
+  {
+    "id": "ch3-18a359d9",
+    "question": "Phương pháp phổ biến của cách mạng vô sản để lật đổ chế độ tư bản chủ nghĩa là gì?",
+    "options": [
+      "Phương pháp kiến nghị hòa bình",
+      "Phương pháp bạo lực cách mạng",
+      "Phương pháp vận động nghị trường",
+      "Phương pháp giáo dục, tuyên truyền"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 47
+  },
+  {
+    "id": "ch3-cf6f6610",
+    "question": "Cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội là gì?",
+    "options": [
+      "Nền đại công nghiệp",
+      "Nền nông nghiệp",
+      "Nền kinh tế thị trường",
+      "Nền kinh tế bao cấp"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 47
+  },
+  {
+    "id": "ch3-282b677e",
+    "question": "Đặc trưng về chế độ sở hữu tư liệu sản xuất của chủ nghĩa xã hội là gì?",
+    "options": [
+      "Chế độ tư hữu tư liệu sản xuất",
+      "Chế độ công hữu các tư liệu sản xuất chủ yếu",
+      "Chế độ sở hữu hỗn hợp",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 47
+  },
+  {
+    "id": "ch3-407852f7",
+    "question": "Nguyên tắc phân phối cơ bản của chủ nghĩa xã hội là gì?",
+    "options": [
+      "Làm theo năng lực hưởng theo nhu cầu",
+      "Làm theo năng lực hưởng theo lao động",
+      "Làm theo năng lực hưởng theo phúc lợi xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 47
+  },
+  {
+    "id": "ch3-2faf109d",
+    "question": "Nhận định nào dưới đây về nhà nước trong chủ nghĩa xã hội là đúng nhất?",
+    "options": [
+      "Trong chủ nghĩa xã hội, nhà nước không còn tồn tại",
+      "Trong chủ nghĩa xã hội, nhà nước vẫn tồn tại, mang bản chất của giai cấp công nhân",
+      "Trong chủ nghĩa xã hội, nhà nước trở thành công cụ trấn áp là chính",
+      "Trong chủ nghĩa xã hội, nhà nước tổ chức theo nguyên tắc tam quyền phân lập"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 48
+  },
+  {
+    "id": "ch3-0557765c",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Thiết lập một chế độ xã hội cao hơn chủ nghĩa tư bản, nghĩa là nâng cao (...) và do đó (và nhằm mục đích đó) phải tổ chức lao động theo một trình độ cao hơn” (V.I. Lênin).",
+    "options": [
+      "Năng suất lao động",
+      "Trình độ quản lý",
+      "Trình độ dân trí",
+      "Ý thức kỷ luật"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 48
+  },
+  {
+    "id": "ch3-02c5e17d",
+    "question": "Đâu là đặc trưng của chủ nghĩa xã hội?",
+    "options": [
+      "Có cơ sở vật chất là nền đại công nghiệp",
+      "Có chế độ công hữu các tư liệu sản xuất chủ yếu",
+      "Có nhà nước mang bản chất giai cấp công nhân",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 49
+  },
+  {
+    "id": "ch3-1c0baeb6",
+    "question": "Sự tồn tại nhà nước trong chủ nghĩa xã hội là do đâu?",
+    "options": [
+      "Do chủ nghĩa xã hội vẫn tồn tại giai cấp và đấu tranh giai cấp",
+      "Do chủ nghĩa xã hội cần phải được bảo vệ bởi nhà nước",
+      "Do chủ nghĩa xã hội cần phải được tổ chức, quản lý bởi nhà nước",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 49
+  },
+  {
+    "id": "ch3-5d1094b9",
+    "question": "Đặc trưng về mặt văn hóa của chủ nghĩa xã hội là gì?",
+    "options": [
+      "Có nền văn hóa phát triển cao",
+      "Kế thừa, phát huy giá trị văn hóa truyền thống dân tộc",
+      "Kế thừa tinh hoa văn hóa nhân loại",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 49
+  },
+  {
+    "id": "ch3-ef21ed2b",
+    "question": "Đặc trưng về con người trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "Con người được giải phóng khỏi chế độ áp bức, bóc lột",
+      "Con người có điều kiện để phát triển toàn diện",
+      "Con người có sự bình đẳng về quyền và nghĩa vụ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 49
+  },
+  {
+    "id": "ch3-2da97270",
+    "question": "Giai cấp nào sẽ cầm quyền trong chủ nghĩa xã hội?",
+    "options": [
+      "Giai cấp tư sản",
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Tất cả các giai cấp"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 50
+  },
+  {
+    "id": "ch3-781ada1e",
+    "question": "Đặc trưng về chế độ quản lý kinh tế trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "Lao động được tổ chức có kế hoạch",
+      "Kỷ luật lao động nghiêm minh, chặt chẽ",
+      "Lao động tự giác, tự nguyện",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 50
+  },
+  {
+    "id": "ch3-29b0d508",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội nọ sang xã hội kia. Thích ứng với thời kỳ ấy là một (...) chính trị, và nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản” (C. Mác).",
+    "options": [
+      "Thời kỳ quá độ",
+      "Thời kỳ chuyển tiếp",
+      "Thời đại chuyên chính",
+      "Hình thái"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 50
+  },
+  {
+    "id": "ch3-aa61a543",
+    "question": "Để phản ánh thời kỳ cải biến cách mạng từ chủ nghĩa tư bản lên chủ nghĩa xã hội, các nhà kinh điển của chủ nghĩa Mác - Lênin đã sử dụng phạm trù nào dưới đây?",
+    "options": [
+      "Thời kỳ cách mạng",
+      "Thời kỳ quá độ",
+      "Thời kỳ phát triển hòa bình",
+      "Thời kỳ chuyên chính vô sản"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 51
+  },
+  {
+    "id": "ch3-0b93f12b",
+    "question": "Một nước chưa trải qua giai đoạn phát triển tư bản chủ nghĩa, quá độ lên chủ nghĩa xã hội, sẽ được phản ánh qua khái niệm nào dưới đây?",
+    "options": [
+      "Quá độ trực tiếp",
+      "Quá độ gián tiếp",
+      "Quá độ từng phần",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 51
+  },
+  {
+    "id": "ch3-1546aca0",
+    "question": "Thời kỳ “những cơn đau đẻ kéo dài” mà V.I. Lênin muốn nói đến là thời kỳ nào?",
+    "options": [
+      "Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "Thời kỳ phát triển kinh tế hàng hóa nhiều thành phần",
+      "Thời kỳ công nghiệp hóa, điện khí hóa toàn quốc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 51
+  },
+  {
+    "id": "ch3-4508cd3a",
+    "question": "Trong quá trình xây dựng chủ nghĩa xã hội, công cụ quan trọng nhất để bảo vệ lợi ích của giai cấp công nhân, nhân dân lao động; thực hiện cải tạo xã hội cũ, xây dựng xã hội mới; trấn áp kẻ thù của nhân dân là công cụ nào?",
+    "options": [
+      "Nhà nước xã hội chủ nghĩa",
+      "Tổ chức công đoàn của công nhân",
+      "Quân đội nhân dân",
+      "Cảnh sát nhân dân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 51
+  },
+  {
+    "id": "ch3-66651d5b",
+    "question": "Từ chủ nghĩa tư bản phát triển quá độ lên chủ nghĩa xã hội thuộc kiểu quá độ nào?",
+    "options": [
+      "Quá độ trực tiếp",
+      "Quá độ gián tiếp",
+      "Quá độ đặc biệt",
+      "Quá độ bỏ qua"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 52
+  },
+  {
+    "id": "ch3-ab134016",
+    "question": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa thuộc kiểu quá độ nào?",
+    "options": [
+      "Quá độ trực tiếp",
+      "Quá độ gián tiếp",
+      "Quá độ đặc biệt",
+      "Tất cả đều sai"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 52
+  },
+  {
+    "id": "ch3-99ff464d",
+    "question": "Kiểu quá độ lên chủ nghĩa xã hội nào chưa diễn ra trong lịch sử?",
+    "options": [
+      "Quá độ trực tiếp",
+      "Quá độ gián tiếp",
+      "Quá độ đặc biệt",
+      "Quá độ bỏ qua"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 52
+  },
+  {
+    "id": "ch3-e42fca0e",
+    "question": "Kiểu quá độ lên chủ nghĩa xã hội ở Việt Nam, Trung Quốc là gì?",
+    "options": [
+      "Quá độ trực tiếp",
+      "Quá độ gián tiếp",
+      "Quá độ đặc biệt",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 52
+  },
+  {
+    "id": "ch3-3900cb67",
+    "question": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là bỏ qua yếu tố nào của chủ nghĩa tư bản?",
+    "options": [
+      "Bỏ qua lực lượng sản xuất của chủ nghĩa tư bản",
+      "Bỏ thành tựu quản lý của chủ nghĩa tư bản",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+      "Bỏ qua thành tựu khoa học, công nghệ của chủ nghĩa tư bản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 53
+  },
+  {
+    "id": "ch3-c2dc643d",
+    "question": "Thời kỳ quá độ lên chủ nghĩa xã hội thường bắt đầu từ lúc nào?",
+    "options": [
+      "Sau khi thành lập được chính đảng của giai cấp công nhân",
+      "Sau khi giành được chính quyền về tay giai cấp công nhân và nhân dân lao động",
+      "Sau khi xây dựng thành công chủ nghĩa xã hội",
+      "Sau khi kết thúc chiến tranh"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 53
+  },
+  {
+    "id": "ch3-2c38039b",
+    "question": "Đặc điểm kinh tế nổi bật của thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "options": [
+      "Tồn tại nhiều thành phần kinh tế",
+      "Xóa bỏ kinh tế hàng hóa nhiều thành phần",
+      "Hoàn toàn xóa bỏ bóc lột",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 53
+  },
+  {
+    "id": "ch3-d58c494e",
+    "question": "Theo V.I. Lênin, thời kỳ quá độ lên chủ nghĩa xã hội ở nước Nga sẽ có các thành phần kinh tế nào?",
+    "options": [
+      "Kinh tế gia trưởng; kinh tế hàng hóa nhỏ; kinh tế tư bản; kinh tế tư bản nhà nước; kinh tế xã hội chủ nghĩa",
+      "Kinh tế nhà nước; kinh tế tập thể; kinh tế tư nhân tư bản; kinh tế tư nhân cá thể; kinh tế có vốn đầu tư nước ngoài",
+      "Kinh tế nhà nước và kinh tế tập thể",
+      "Kinh tế nhà nước; kinh tế tập thể; kinh tế tư nhân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 53
+  },
+  {
+    "id": "ch3-0a6b63e4",
+    "question": "Thời kỳ quá độ lên chủ nghĩa xã hội có còn tồn tại đấu tranh giai cấp hay không?",
+    "options": [
+      "Có",
+      "Không",
+      "Vừa có vừa không",
+      "Chưa thể biết được"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 54
+  },
+  {
+    "id": "ch3-b784e1ff",
+    "question": "Chức năng của nhà nước trong thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "options": [
+      "Tổ chức, quản lý xã hội",
+      "Trấn áp giai cấp phản động",
+      "Đối nội, đối ngoại",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 54
+  },
+  {
+    "id": "ch3-5c36a0cf",
+    "question": "Quan hệ giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội diễn ra như thế nào?",
+    "options": [
+      "Vừa hợp tác, vừa đấu tranh",
+      "Hoàn toàn xóa bỏ quan hệ người bóc lột người",
+      "Giai cấp đã bị xóa bỏ",
+      "Tất cả đều đúng"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 54
+  },
+  {
+    "id": "ch3-9106ce81",
+    "question": "Miền Bắc Việt Nam bước vào thời kỳ quá độ lên chủ nghĩa xã hội vào thời gian nào?",
+    "options": [
+      "Sau 1945",
+      "Sau 1954",
+      "Sau 1975",
+      "Sau 1986"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 54
+  },
+  {
+    "id": "ch3-2b0c327f",
+    "question": "Việt Nam bước vào thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi cả nước vào thời gian nào?",
+    "options": [
+      "Sau 1945",
+      "Sau 1954",
+      "Sau 1975",
+      "Sau 1986"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 55
+  },
+  {
+    "id": "ch3-71cc888e",
+    "question": "Đâu là đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Quá độ bỏ qua chủ nghĩa tư bản",
+      "Xuất phát điểm là một nước nông nghiệp lạc hậu, bị chiến tranh tàn phá",
+      "Bị các thế lực thù địch chống phá quyết liệt",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 55
+  },
+  {
+    "id": "ch3-4e5b22f4",
+    "question": "Quá độ bỏ qua chủ nghĩa tư bản ở Việt Nam có đặc điểm nào dưới đây?",
+    "options": [
+      "Bỏ qua tất cả các yếu tố của chủ nghĩa tư bản",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+      "Kế thừa các thành tựu văn minh nhân loại đạt được dưới chủ nghĩa tư bản",
+      "Cả B và C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 55
+  },
+  {
+    "id": "ch3-d91aae56",
+    "question": "Thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam có đặc điểm, tính chất nào dưới đây?",
+    "options": [
+      "Tính phức tạp",
+      "Tính lâu dài",
+      "Gặp nhiều thử thách, khó khăn",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 55
+  },
+  {
+    "id": "ch3-e45a9a7a",
+    "question": "Mô hình kinh tế tổng quát của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Nền kinh tế hàng hóa nhiều thành phần",
+      "Nền kinh tế kế hoạch hóa",
+      "Nền kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "Nền kinh tế thị trường hiện đại"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 56
+  },
+  {
+    "id": "ch3-6555927e",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã nêu ra mục tiêu tổng quát của chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+      "Dân giàu, nước mạnh, hòa bình, thống nhất",
+      "Độc lập, tự do, hạnh phúc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 56
+  },
+  {
+    "id": "ch3-718af67b",
+    "question": "Trong tiến trình xây dựng chủ nghĩa xã hội, Đảng Cộng sản Việt Nam cũng mắc phải một số sai lầm, khuyết điểm, nguyên nhân do đâu?",
+    "options": [
+      "Do giáo điều",
+      "Do chủ quan, duy ý chí",
+      "Do vi phạm các quy luật khách quan của xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 56
+  },
+  {
+    "id": "ch3-3bc168a7",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã xác định bản chất của chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Do Đảng Cộng sản Việt Nam lãnh đạo",
+      "Do nhân dân làm chủ",
+      "Các dân tộc bình đẳng, đoàn kết, tương trợ lẫn nhau",
+      "Quan hệ hữu nghị với các nước trên thế giới"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 56
+  },
+  {
+    "id": "ch3-502b2c8e",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã xác định đặc trưng về kinh tế của chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Có nền kinh tế phát triển cao",
+      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại",
+      "Có nền kinh tế phát triển cao dựa trên quan hệ sản xuất tiến bộ",
+      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 57
+  },
+  {
+    "id": "ch3-1162c5bd",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã xác định đặc trưng về văn hóa của chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Có nền văn hóa vừa truyền thống vừa hiện đại",
+      "Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc",
+      "Có nền văn hóa thống nhất trong đa dạng",
+      "Có nền văn hóa khoa học, dân tộc và đại chúng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 57
+  },
+  {
+    "id": "ch3-8c646cba",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã xác định đặc trưng về con người trong chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện",
+      "Con người phát triển toàn diện",
+      "Con người nhân ái, nghĩa tình",
+      "Con người bình đẳng về quyền lợi và nghĩa vụ"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 57
+  },
+  {
+    "id": "ch3-87ad5005",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã xác định đặc trưng về dân tộc trong chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Các dân tộc trong cộng đồng dân tộc Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp đỡ nhau cùng phát triển",
+      "Các dân tộc trong cộng đồng dân tộc Việt Nam bình đẳng, hữu nghị, đôi bên cùng có lợi",
+      "Các dân tộc trong cộng đồng dân tộc Việt Nam đoàn kết, cùng nhau xây dựng chủ nghĩa xã hội",
+      "Các dân tộc trong cộng đồng dân tộc Việt Nam cùng xây dựng và bảo vệ tổ quốc xã hội chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 58
+  },
+  {
+    "id": "ch3-e43f301b",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã xác định đặc trưng về nhà nước trong chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Có nhà nước pháp quyền xã hội chủ nghĩa",
+      "Có nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân",
+      "Có nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo",
+      "Có nhà nước pháp quyền xã hội chủ nghĩa đặt dưới sự lãnh đạo của Đảng"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 58
+  },
+  {
+    "id": "ch3-877994e7",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam đã xác định đặc trưng về đối ngoại của chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Có quan hệ láng giềng hữu nghị, hợp tác toàn diện, hướng đến tương lai",
+      "Có quan hệ hữu nghị và hợp tác với các nước trên thế giới",
+      "Có quan hệ song phương và đa phương với thế giới",
+      "Có quan hệ bình đẳng, đoàn kết, tương trợ nhau cùng phát triển"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 58
+  },
+  {
+    "id": "ch3-51b83898",
+    "question": "Nhiệm vụ trung tâm của thời kỳ quá độ xây dựng chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+      "Xây dựng và hoàn thiện nhà nước pháp quyền xã hội chủ nghĩa",
+      "Phát triển lực lượng sản xuất, công nghiệp hóa đất nước theo hướng hiện đại",
+      "Xây dựng và phát triển nền văn hóa tiên tiến, đậm đà bản sắc dân tộc",
+      "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 59
+  },
+  {
+    "id": "ch3-7a6a464d",
+    "question": "Đại hội toàn quốc của Đảng Cộng sản Việt Nam lần thứ XIII (2021) đã xác định mục tiêu phát triển của đất nước đến năm 2025 như thế nào?",
+    "options": [
+      "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp",
+      "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao",
+      "Là nước phát triển, thu nhập cao",
+      "Là cường quốc của thế giới"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 59
+  },
+  {
+    "id": "ch3-d5954a1e",
+    "question": "Đại hội toàn quốc của Đảng Cộng sản Việt Nam lần thứ XIII (2021) đã xác định mục tiêu phát triển của đất nước đến năm 2030 như thế nào?",
+    "options": [
+      "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp",
+      "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao",
+      "Là nước phát triển, thu nhập cao",
+      "Là cường quốc của thế giới"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 59
+  },
+  {
+    "id": "ch3-93520ab6",
+    "question": "Đại hội toàn quốc của Đảng Cộng sản Việt Nam lần thứ XIII (2021) đã xác định mục tiêu phát triển của đất nước đến năm 2045 như thế nào?",
+    "options": [
+      "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp",
+      "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao",
+      "Là nước phát triển, thu nhập cao",
+      "Là cường quốc của thế giới"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 60
+  },
+  {
+    "id": "ch3-15f37a0d",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): Cơ chế vận hành của hệ thống chính trị ở nước ta là “Đảng lãnh đạo, Nhà nước quản lý, nhân dân (...)”.",
+    "options": [
+      "Giám sát, phản biện",
+      "Làm chủ",
+      "Là chủ",
+      "Thụ hưởng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 60
+  },
+  {
+    "id": "ch3-3f15b58b",
+    "question": "Nội dung cơ bản, trọng yếu mang tính đột phá trong đổi mới chính trị ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Đổi mới phương thức lãnh đạo của Đảng",
+      "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa",
+      "Mở rộng dân chủ trong Đảng và trong xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 60
+  },
+  {
+    "id": "ch3-b888f700",
+    "question": "Trong công cuộc Đổi mới, phát triển đất nước theo định hướng xã hội chủ nghĩa, công tác nào được xác định là nhiệm vụ then chốt, có ý nghĩa sống còn đối với Đảng và chế độ chủ nghĩa ở Việt Nam?",
+    "options": [
+      "Xây dựng, chỉnh đốn Đảng",
+      "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa",
+      "Xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 60
+  },
+  {
+    "id": "ch3-446497f4",
+    "question": "Phương thức lãnh đạo của Đảng Cộng sản Việt Nam đối với hệ thống chính trị và đất nước được thể hiện như thế nào?",
+    "options": [
+      "Lãnh đạo thông qua công tác tổ chức cán bộ",
+      "Lãnh đạo thông qua công tác kiểm tra, giám sát",
+      "Lãnh đạo thông qua sự nêu gương của đội ngũ cán bộ, đảng viên",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 61
+  },
+  {
+    "id": "ch3-47eddc18",
+    "question": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam thể hiện vai trò quản lý của mình như thế nào?",
+    "options": [
+      "Thể chế hóa đường lối, chủ trương của Đảng thành văn bản luật, chính sách",
+      "Tổ chức, triển khai thực hiện có hiệu lực, hiệu quả các chính sách",
+      "Trấn áp giai cấp phản động và thu thuế",
+      "Cả A và B"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 61
+  },
+  {
+    "id": "ch3-36dc1414",
+    "question": "Trong cơ chế “Đảng lãnh đạo, nhà nước quản lý, nhân dân làm chủ” thì nhân dân thể hiện quyền làm chủ như thế nào?",
+    "options": [
+      "Nhân dân làm chủ trực tiếp hoặc gián tiếp thông qua Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội",
+      "Nhân dân là chủ thể trực tiếp thực hiện đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước",
+      "Nhân dân được thụ hưởng các thành quả do chính mình làm ra",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 61
+  },
+  {
+    "id": "ch3-98a2e95d",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): Trong chế độ chính trị của Việt Nam, “Mối quan hệ giữa Đảng, Nhà nước và Nhân dân là mối quan hệ giữa các chủ thể (...) về mục tiêu và lợi ích”.",
+    "options": [
+      "Khác biệt",
+      "Thống nhất",
+      "Đối kháng",
+      "Vừa khác biệt vừa thống nhất"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 61
+  },
+  {
+    "id": "ch3-6e7f578d",
+    "question": "Vì sao nói “quá độ lên chủ nghĩa xã hội là một sự nghiệp lâu dài, vô cùng khó khăn và phức tạp”?",
+    "options": [
+      "Vì nó phải tạo sự biến đổi sâu sắc về chất trên tất cả các lĩnh vực của đời sống xã hội",
+      "Vì do trình độ của giai cấp công nhân còn hạn chế",
+      "Vì do khủng hoảng kinh tế và đại dịch cản trở",
+      "Vì các thế lực thù địch chống phá"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 62
+  },
+  {
+    "id": "ch3-b1d5fbfd",
+    "question": "Đại hội nào của Đảng Cộng sản Việt Nam đã đưa ra đặc trưng của nền kinh tế thị trường định hướng xã hội chủ nghĩa là “nền kinh tế thị trường hiện đại, hội nhập quốc tế, vận hành đầy đủ, đồng bộ theo quy luật của kinh tế thị trường, có sự quản lý của Nhà nước pháp quyền xã hội chủ nghĩa, do Đảng Cộng sản Việt Nam lãnh đạo; bảo đảm định hướng xã hội chủ nghĩa vì mục tiêu “dân giàu, nước mạnh, dân chủ, công bằng, văn minh” phù hợp với từng giai đoạn phát triển của đất nước”?",
+    "options": [
+      "Đại hội X",
+      "Đại hội XI",
+      "Đại hội XII",
+      "Đại hội XIII"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 62
+  },
+  {
+    "id": "ch3-632475c3",
+    "question": "Mục đích của nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là gì?",
+    "options": [
+      "Xây dựng cơ sở vật chất, kỹ thuật cho chủ nghĩa xã hội",
+      "Nâng cao đời sống của nhân dân",
+      "Giải phóng lực lượng sản xuất",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 62
+  },
+  {
+    "id": "ch3-d733b327",
+    "question": "Cương lĩnh nào của Đảng Cộng sản Việt Nam đã nêu ra các đặc trưng của chủ nghĩa xã hội ở Việt Nam như sau: 1) do nhân dân lao động làm chủ; (2) có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về các tư liệu sản xuất chủ yếu; (3) có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; (4) con người được giải phóng khỏi áp bức, bóc lột, bất công, làm theo năng lực, hưởng theo lao động, có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện cá nhân; (5) các dân tộc trong nước bình đẳng, đoàn kết và giúp đỡ lẫn nhau cùng tiến bộ; (6) có quan hệ hữu nghị và hợp tác với nhân dân tất cả các nước trên thế giới?",
+    "options": [
+      "Chính cương vắn tắt và sách lược vắn tắt (1930)",
+      "Chính cương Đảng Lao động Việt Nam (1951)",
+      "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991)",
+      "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011)"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 63
+  },
+  {
+    "id": "ch3-7bbf373e",
+    "question": "Cương lĩnh nào của Đảng Cộng sản Việt Nam đã nêu ra các đặc trưng của chủ nghĩa xã hội ở Việt Nam như sau: (1) dân giàu, nước mạnh, dân chủ, công bằng, văn minh; (2) do nhân dân làm chủ; (3) có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp; (4) có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; (5) con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện; (6) các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển; (7) có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo; (8) có quan hệ hữu nghị và hợp tác với các nước trên thế giới.",
+    "options": [
+      "Chính cương vắn tắt và sách lược vắn tắt (1930)",
+      "Chính cương Đảng Lao động Việt Nam (1951)",
+      "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991)",
+      "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011)"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 63
+  },
+  {
+    "id": "ch3-49d2df83",
+    "question": "Cương lĩnh nào của Đảng Cộng sản Việt Nam đã nêu ra các mối quan hệ lớn cần chú giải quyết trong quá trình xây dựng chủ nghĩa xã hội ở Việt Nam: quan hệ giữa đổi mới, ổn định và phát triển; giữa đổi mới kinh tế và đổi mới chính trị; giữa kinh tế thị trường và định hướng xã hội chủ nghĩa; giữa phát triển lực lượng sản xuất và xây dựng, hoàn thiện từng bước quan hệ sản xuất xã hội chủ nghĩa; giữa tăng trưởng kinh tế và phát triển văn hóa, thực hiện tiến bộ và công bằng xã hội; giữa xây dựng chủ nghĩa xã hội và bảo vệ Tổ quốc xã hội chủ nghĩa; giữa độc lập, tự chủ và hội nhập quốc tế; giữa Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ?",
+    "options": [
+      "Chính cương vắn tắt và sách lược vắn tắt (1930)",
+      "Chính cương Đảng Lao động Việt Nam (1951)",
+      "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991)",
+      "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011)"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 64
+  },
+  {
+    "id": "ch3-8bdec560",
+    "question": "Đại hội nào của Đảng Cộng sản Việt Nam đã nêu lên các mục tiêu phát triển của đất nước như sau: Đến năm 2025: Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp. Đến năm 2030: Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao. Đến năm 2045: Trở thành nước phát triển, thu nhập cao?",
+    "options": [
+      "Đại hội X",
+      "Đại hội XI",
+      "Đại hội XII",
+      "Đại hội XIII"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 64
+  },
+  {
+    "id": "ch3-dc69b254",
+    "question": "Đại hội nào của Đảng Cộng sản Việt Nam đã nêu lên nhiệm vụ: “Khơi dậy khát vọng phát triển đất nước Việt Nam phồn vinh, hạnh phúc”?",
+    "options": [
+      "Đại hội X",
+      "Đại hội XI",
+      "Đại hội XII",
+      "Đại hội XIII"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 3,
+    "set": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 65
+  }
+]

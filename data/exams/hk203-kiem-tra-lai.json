@@ -1,0 +1,626 @@
+[
+  {
+    "id": "exam-hk203-kiem-tra-lai-02",
+    "question": "Tính tất yếu, nguyên nhân khách quan và những điều kiện để thay thế hình thái kinh tế xã hội chủ nghĩa cộng sản được thể hiện rõ trong các học thuyết của:",
+    "options": [
+      "Triết học Mác Lênin và Kinh tế chính trị Mác – Lênin",
+      "Triết học Mác Lênin và Chủ nghĩa xã hội khoa học",
+      "Kinh tế chính trị Mác – Lênin và Chủ nghĩa xã hội khoa học",
+      "Triết học Mác Lênin, Kinh tế chính trị Mác – Lênin và Chủ nghĩa xã hội khoa học"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 15
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-03",
+    "question": "Hiện nay, bản chất tốt đẹp và tính ưu việt của nền dân chủ xã hội chủ nghĩa ở Việt Nam ngày càng thể hiện rõ tư tưởng",
+    "options": [
+      "Cách mạng là sự nghiệp của quần chúng nhân dân",
+      "Sự nghiệp kháng chiến, kiến quốc là công việc của dân",
+      "Lấy dân làm gốc",
+      "Công cuộc đổi mới xây dựng là trách nhiệm của dân"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 15
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-04",
+    "question": "Trong giai đoạn hiện nay, cơ sở khách quan để giai cấp công nhân hiện đại phát triển mạnh mẽ cả về số lượng và chất lượng là:",
+    "options": [
+      "Khoa học kỹ thuật",
+      "Hiện đại hóa",
+      "Công nghiệp hóa",
+      "Khoa học công nghệ"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 15
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-05",
+    "question": "“Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người” được Mác và Ăngghen đã nhấn mạnh trong “Tuyên ngôn của Đảng Cộng sản” là:",
+    "options": [
+      "Nhiệm vụ quan trọng của Đảng cộng sản",
+      "Mục đích cuối cùng của chủ nghĩa xã hội",
+      "Lý tưởng và mục tiêu của chủ nghĩa cộng sản",
+      "Lý tưởng và mục tiêu của Đảng cộng sản"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 15
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-06",
+    "question": "Trong điều kiện hiện nay, chất lượng giai cấp công nhân thể hiện ở:",
+    "options": [
+      "Lập trường, tư tưởng và ý thức chính trị của giai cấp công nhân",
+      "Năng lực và trình độ làm chủ khoa học kỹ thuật và công nghệ hiện đại",
+      "Trình độ học vấn, tay nghề, bậc thợ của công nhân",
+      "Quá trình lao động sản xuất của giai cấp công nhân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 16
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-07",
+    "question": "Cơ sở để thực hiện quyền dân tộc tự quyết và xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc là:",
+    "options": [
+      "Liên kết giai cấp vô sản các dân tộc",
+      "Quyền bình đẳng giữa các dân tộc",
+      "Liên hiệp công nhân tất cả các dân tộc",
+      "Quyền liên hiệp giữa các dân tộc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 16
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-08",
+    "question": "Trong sự vận động, phát triển của lịch sử từ chủ nghĩa tư bản lên chủ nghĩa xã hội và chủ nghĩa cộng sản, sứ mệnh lịch sử của giai cấp công nhân chính là:",
+    "options": [
+      "Giải quyết mâu thuẫn cơ bản về kinh tế và chính trị trong lòng phương thức sản xuất tư bản chủ nghĩa",
+      "Xóa bỏ mọi áp bức, bóc lột của trong chế độ tư bản chủ nghĩa",
+      "Giải quyết xung đột giữa lực lượng sản xuất và quan hệ sản xuất trong phương thức sản xuất xã hội chủ nghĩa",
+      "Tiến hành cuộc cách mạng nhằm lật đổ sự thống trị của giai cấp tư sản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 16
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-09",
+    "question": "Dân chủ xã hội chủ nghĩa chỉ có thể thực hiện được với điều kiện tiên quyết là:",
+    "options": [
+      "Vai trò lãnh đạo duy nhất của Đảng Cộng sản",
+      "Hoạt động hiệu quả của Nhà nước",
+      "Vai trò của các tổ chức chính trị xã hội",
+      "Ý thức, trách nhiệm của quần chúng nhân dân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 16
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-10",
+    "question": "Nền dân chủ xã hội chủ nghĩa khác về chất so với nền dân chủ tư sản ở chỗ",
+    "options": [
+      "Bản chất xã hội, bản chất nhà nước và chế độ chính trị",
+      "Bản chất kinh tế, bản chất chính trị và bản chất văn hóa – tư tưởng",
+      "Bản chất giai cấp, bản chất nhà nước và cơ chế nhất nguyên chính trị",
+      "Bản chất chính trị, cơ chế đa nguyên chính trị và tổ chức lãnh đạo"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 16
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-11",
+    "question": "Ở Việt Nam, quy chế dân chủ từ cơ sở cho đến Trung ương và trong các tổ chức chính trị - xã hội đều thực hiện phương châm:",
+    "options": [
+      "Dân biết, dân làm, dân bàn, dân kiểm tra",
+      "Dân là gốc, dân làm chủ, dân là chủ",
+      "Dân là gốc, dân là chủ, dân làm chủ",
+      "Dân biết, dân bàn, dân làm, dân kiểm tra"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 16
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-12",
+    "question": "Theo quan điểm của Lênin, phạm trù hệ thống chuyên chính vô sản bao gồm:",
+    "options": [
+      "Hệ thống của Đảng Bônsêvich lãnh đạo, Nhà nước Xô Viết quản lý và tổ chức công đoàn",
+      "Hệ thống của Đảng Bônsêvich lãnh đạo, Nhà nước Xô Viết quản lý và các tổ chức chính trị xã hội",
+      "Đảng cộng sản lãnh đạo, chính quyền Xô Viết và tổ chức công đoàn.",
+      "Đảng cộng sản lãnh đạo, chính quyền Xô Viết và tổ chức chính trị xã hội"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-13",
+    "question": "Theo Lênin, sự lãnh đạo của giai cấp công nhân thông qua Đảng Cộng sản đối với toàn xã hội về mọi mặt được gọi là:",
+    "options": [
+      "Quyền làm chủ của nhân dân",
+      "Vai trò chính trị của nhân dân",
+      "Quyền lực của nhân dân",
+      "Sự thống trị chính trị"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-14",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, hình thức phân phối nào giữ vai trò chủ đạo?",
+    "options": [
+      "phân phối theo quỹ phúc lợi xã hội",
+      "phân phối theo sản phẩm",
+      "phân phối theo lao động",
+      "phân phối theo mức độ đóng góp"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-15",
+    "question": "Ở Việt Nam, lần đầu tiên toàn thể quốc dân được tự do lựa chọn những người có tài, có đức để gánh vác công việc nhà nước là khi nào?",
+    "options": [
+      "Thống nhất đất nước năm 1975",
+      "Cách mạng Tháng Tám năm 1945",
+      "Cuộc Tổng tuyển cử đầu tiên của nước Việt Nam Dân chủ cộng hòa năm 1946",
+      "Tiến hành đổi mới đất nước năm 1986"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-16",
+    "question": "Dân chủ xã hội chủ nghĩa có sự thống nhất biện chứng với",
+    "options": [
+      "Nhà nước pháp quyền xã hội chủ nghĩa",
+      "Đảng Cộng sản",
+      "Hệ thống chính trị xã hội",
+      "Các tổ chức chính trị - xã hội"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-17",
+    "question": "Nguyên nhân cơ bản, sâu xa của đấu tranh giai cấp trong xã hội hiện đại ngày nay là:",
+    "options": [
+      "Sự đối lập về lợi ích giữa các giai cấp",
+      "Sự khác biệt về kinh tế giữa các giai cấp",
+      "Xung đột về lợi ích cơ bản giữa giai cấp tư sản và giai cấp công nhân",
+      "Mâu thuẫn giữa giai cấp bóc lột và giai cấp bị bóc lột."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-18",
+    "question": "Dân chủ là một thành tựu văn hóa, một quá trình sáng tạo văn hóa, thể hiện khát vọng tự do được sáng tạo và phát triển của con người. Điều này thể hiện bản chất nào của dân chủ xã hội chủ nghĩa?",
+    "options": [
+      "Bản chất chính trị - văn hóa – xã hội",
+      "Bản chất tư tưởng - văn hóa – xã hội",
+      "Bản chất kinh tế - văn hóa – xã hội",
+      "Bản chất kinh tế - chính trị - văn hóa – xã hội"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-19",
+    "question": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh là thể hiện nội dung nào của dân chủ xã hội chủ nghĩa:",
+    "options": [
+      "Mục tiêu của dân chủ xã hội chủ nghĩa",
+      "Động lực của dân chủ xã hội chủ nghĩa",
+      "Bản chất của dân chủ xã hội chủ nghĩa",
+      "Nhiệm vụ của dân chủ xã hội chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-20",
+    "question": "Điểm khác biệt cơ bản giữa cộng đồng dân tộc và cộng đồng bộ tộc là:",
+    "options": [
+      "Bản sắc văn hóa, nét tâm lý đặc thù",
+      "Nơi cư trú, lãnh thổ",
+      "Ngôn ngữ và phong tục, tập quán, tín ngưỡng",
+      "Mối quan hệ gắn bó về kinh tế giữa các thành viên"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-21",
+    "question": "Cho rằng sự đan xen của “những mảnh” kinh tế tư bản chủ nghĩa và kinh tế cộng sản chủ nghĩa và cuộc đấu tranh của hai loại hình kinh tế ấy là:",
+    "options": [
+      "Nhiệm vụ của thời kỳ quá độ",
+      "Đặc trưng cơ bản của thời kỳ quá độ",
+      "Nội dung của thời kỳ quá độ",
+      "Tính tất yếu của thời kỳ quá độ"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-22",
+    "question": "Nội dung cơ bản, tiên quyết nhất trong các nội dung của quyền dân tộc tự quyết là:",
+    "options": [
+      "Tự quyết về văn hóa",
+      "Tự quyết về lãnh thổ",
+      "Tự quyết về kinh tế",
+      "Tự quyết về chính trị"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-23",
+    "question": "Chủ nghĩa xã hội khoa học ra đời dựa vào tiền đề kinh tế - xã hội nào:",
+    "options": [
+      "Sự phát triển của nền đại công nghiệp tư bản chủ nghĩa và trưởng thành của phong trào công nhân",
+      "Sự phát triển của công cụ sản xuất và giao lưu kinh tế quốc tế",
+      "Sự xung đột trong mối quan hệ giữa các giai cấp trong xã hội tư bản chủ nghĩa",
+      "Sự phát triển của lực lượng sản xuất và khoa học kỹ thuật hiện đại"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-24",
+    "question": "Lực lượng đi đầu trong các cuộc đấu tranh vì hòa bình, hợp tác và phát triển, vì dân sinh, dân chủ, tiến bộ xã hội và chủ nghĩa xã hội là",
+    "options": [
+      "Phong trào đấu tranh giải phóng dân tộc",
+      "Phong trào cộng sản và công nhân ở nhiều nước",
+      "Giai cấp vô sản ở các nước xã hội chủ nghĩa",
+      "Liên minh công nhân, nông dân và tri thức"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-25",
+    "question": "Công cụ có hiệu lực mạnh mẽ nhất để giai cấp công nhân thực hiện sứ mệnh cải tạo xã hội cũ và tổ chức xây dựng xã hội mới là:",
+    "options": [
+      "Tổ chức chính trị - xã hội",
+      "Công Đoàn",
+      "Đảng Cộng sản",
+      "Nhà nước"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-26",
+    "question": "Các nhà kinh điển của chủ nghĩa Mác-Lênin dùng cụm từ ''những cơn đau đẻ kéo dài'' để nói đến giai đoạn nào trong hình thái kinh tế-xã hội cộng sản chủ nghĩa?",
+    "options": [
+      "Thời kỳ quá độ từ chủ nghĩa tư bản lên cộng sản chủ nghĩa",
+      "Thời kỳ quá độ từ chủ nghĩa xã hội lên chủ nghĩa cộng sản",
+      "Thời kì quá độ từ xã hội phong kiến lên chủ nghĩa tư bản",
+      "Thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-27",
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin xu hướng thứ nhất của sự phát triển dân tộc nổi lên chủ yếu trong giai đoạn nào?",
+    "options": [
+      "Giai đoạn cuối của xã hội phong kiến",
+      "Giai đoạn cuối của xã hội chiếm hữu nô lệ",
+      "Giai đoạn đầu của xã hội chủ nghĩa tư bản",
+      "Giai đoạn đầu của xã hội cộng sản nguyên thủy"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-28",
+    "question": "Trong nội dung cơ bản của dân chủ theo quan niệm của chủ nghĩa Mác - Lênin không đề cập đến phương diện nào?",
+    "options": [
+      "Phương diện tổ chức và quản lý xã hội",
+      "Phương diện đấu tranh giai cấp",
+      "Phương diện chế độ xã hội",
+      "Phương diện quyền lực chính trị"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-29",
+    "question": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân của Mác đã khắc phục hạn chế có tính lịch sử của",
+    "options": [
+      "Chủ nghĩa tư bản hiện đại",
+      "Chủ nghĩa xã hội hiện thực",
+      "Chủ nghĩa cộng sản",
+      "Chủ nghĩa xã hội không tưởng – phê phán"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-30",
+    "question": "Một trong những thành phần kinh tế của nước Nga khác với thành phần kinh tế của Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": [
+      "Kinh tế gia trưởng",
+      "Kinh tế nhà nước",
+      "Kinh tế tư nhân",
+      "Kinh tế có vốn đầu tư nước ngoài"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-31",
+    "question": "Trong một quốc gia có nhiều tộc người, căn cứ vào yếu tố nào để phân thành tộc người đa số và tộc người thiểu số?",
+    "options": [
+      "Bản sắc văn hóa của mỗi cộng đồng",
+      "Trình độ phát triển của mỗi cộng đồng",
+      "Số lượng của mỗi cộng đồng",
+      "Nguồn gốc hình thành cộng đồng"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-32",
+    "question": "Sự khác nhau giữa các cộng đồng người ở nước ta biểu hiện chủ yếu ở:",
+    "options": [
+      "Ngôn ngữ, điều kiện sinh hoạt và trình độ phát triển",
+      "Về phong tục, tập quán, nếp sống",
+      "Đặc trưng văn hóa, lối sống, tâm lý, ý thức tộc người",
+      "Điều kiện sinh hoạt vật chất và tinh thần"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-33",
+    "question": "Chính sách quan trọng để tăng cường khối đại đoàn kết dân tộc ở Việt Nam trong giai đoạn hiện nay là:",
+    "options": [
+      "Tăng cường bồi dưỡng, đào tạo cán bộ dân tộc ít người",
+      "Tôn trọng lợi ích, truyền thống, phong tục tập quán của các dân tộc",
+      "Phát triển kinh tế hàng hóa ở vùng đồng bào dân tộc thiểu số",
+      "Phát huy truyền thống đoàn kết dân tộc"
+    ],
+    "answer": 3,
+    "needsReview": true,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-34",
+    "question": "Cương lĩnh dân tộc của Lênin xuất phát từ:",
+    "options": [
+      "Chủ nghĩa Mác về vấn đề dân tộc, thực tiễn phong trào cách mạng trên thế giới",
+      "Chủ nghĩa Mác về mối quan hệ giữa dân tộc với giai cấp; kinh nghiệm của phong trào cách mạng thế giới và thực tiễn cách mạng Nga",
+      "Lý luận của chủ nghĩa Mác – Lênin và thực tiễn cách mạng Tháng 10 Nga",
+      "Lý luận của chủ nghĩa Mác-Lênin, phong trào giải phóng dân tộc trên thế giới và thực tiễn cách mạng Tháng 10 Nga"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-35",
+    "question": "Nguyên nhân quyết định sự thay đổi của cộng đồng dân tộc là:",
+    "options": [
+      "Sự thay đổi về số lượng thành viên",
+      "Sự thay đổi về trình độ phát triển của dân tộc",
+      "Sự thay đổi về lực lượng sản xuất",
+      "Sự thay đổi về phương thức sản xuất"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-36",
+    "question": "Trong một quốc gia đa tộc người, vấn đề có ý nghĩa cơ bản nhất để thực hiện quyền bình đẳng giữa các dân tộc là:",
+    "options": [
+      "Nâng cao trình độ dân trí văn hóa cho đồng bào",
+      "Chống tư tưởng phân biệt chủng tộc kỳ thị và chia rẽ dân tộc",
+      "Xóa bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc do lịch sử để lại",
+      "Ban hành hệ thống hiến pháp và pháp luật về bình đẳng giữa các dân tộc"
+    ],
+    "answer": 2,
+    "needsReview": true,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-37",
+    "question": "Chọn đáp án SAI: Căn cứ quan trọng nhất để so sánh sự khác nhau giữa nền dân chủ xã hội chủ nghĩa và nền dân chủ tư sản là",
+    "options": [
+      "Trình độ phát triển kinh tế",
+      "Bản chất nhà nước",
+      "Bản chất giai cấp",
+      "Cơ chế chính trị"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-38",
+    "question": "Chủ nghĩa xã hội khoa học nghiên cứu những quy luật, tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển của hình thái kinh tế - xã hội:",
+    "options": [
+      "Cộng sản chủ nghĩa",
+      "Chủ nghĩa xã hội",
+      "Chủ nghĩa cộng sản",
+      "Xã hội chủ nghĩa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-39",
+    "question": "Tại sao Lênin cho rằng các nhà tư tưởng xã hội chủ nghĩa không tưởng - phê phán vẫn thuộc hàng ngũ những bậc trí tuệ vĩ đại nhất?",
+    "options": [
+      "Vì tư tưởng của họ mang tính hiện thực cao",
+      "Vì lý tưởng cao đẹp của họ về một xã hội tốt đẹp",
+      "Vì học thuyết của họ mang tính nhân văn, vì con người",
+      "Vì họ đã tiên đoán những chân lý mà khoa học ngày nay đã chứng minh"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 21
+  },
+  {
+    "id": "exam-hk203-kiem-tra-lai-40",
+    "question": "Chọn đáp án SAI:",
+    "options": [
+      "Sứ mệnh lịch sử của giai cấp công nhân là thay thế chế độ sở hữu tư nhân này bằng một chế độ sở hữu tư nhân khác",
+      "Giai cấp công nhân giành lấy quyền lực thống trị xã hội để cải tạo xã hội cũ và xây dựng thành công xã hội mới",
+      "Thực hiện sứ mệnh lịch sử của giai cấp công nhân là sự nghiệp cách mạng của bản thân giai cấp công nhân cùng với đông đảo quần chúng nhân dân",
+      "Giai cấp công nhân cùng với nhân dân lao động tiến hành cách mạng chính trị để lật đổ quyền thống trị của giai cấp tư sản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": null,
+    "set": "HK203 kiểm tra lại",
+    "sourceFile": "exam/old_exam/Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
+    "sourcePage": 21
+  }
+]

@@ -1,0 +1,1554 @@
+[
+  {
+    "id": "ch2-fb3a54c9",
+    "question": "Tìm ra định nghĩa đúng nhất về giai cấp công nhân:",
+    "options": [
+      "Là giai cấp bị thống trị.",
+      "Là giai cấp lao động trong nền sản xuất công nghiệp có trình độ kỹ thuật và công nghệ hiện đại của xã hội.",
+      "Là giai cấp đông đảo trong dân cư.",
+      "Là giai cấp bị áp bức bóc lột nặng nề nhất"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "ch2-8dae67b3",
+    "question": "Vì sao giai cấp nông dân không thể lãnh đạo được cuộc cách mạng xã hội chủ nghĩa? (chọn 1 phương án đúng)",
+    "options": [
+      "Họ đông nhưng không mạnh.",
+      "Họ không có chính đảng.",
+      "Họ không đại diện cho phương thức sản xuất tiên tiến",
+      "Cả a và b."
+    ],
+    "answer": 3,
+    "needsReview": true,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch2-97e60fe9",
+    "question": "Đặc trưng nào trong số các đặc trưng sau được coi là đặc trưng cơ bản nhất của giai cấp công nhân nói chung?",
+    "options": [
+      "Không có tư liệu sản xuất, phải bán sức lao động.",
+      "Họ lao động trong nền công nghiệp có trình độ công nghệ và kỹ thuật hiện đại.",
+      "Bị giai cấp tư sản bóc lột",
+      "Cả ba đều sai"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch2-f2d73d1b",
+    "question": "Tìm ý đúng cho luận điểm sau: “Cùng với sự phát triển của khoa học và công nghệ ngày càng hiện đại, giai cấp công nhân:",
+    "options": [
+      "Giảm về số lượng và nâng cao về chất lượng.",
+      "Tăng về số lượng và nâng cao về chất lượng.",
+      "Giảm về số lượng và có trình độ sản xuất ngày càng cao",
+      "Cả a, b và c."
+    ],
+    "answer": 0,
+    "needsReview": true,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch2-73f6c078",
+    "question": "Xét về phương thức lao động, phương thức sản xuất, giai cấp công nhân mang thuộc tính cơ bản nào.",
+    "options": [
+      "Có số lượng đông nhất trong dân cư.",
+      "Là giai cấp tạo ra của cải vật chất làm giàu cho xã hội",
+      "Là giai cấp trực tiếp vận hành máy móc có tính chất công nghiệp ngày càng hiện đại",
+      "Cả a, b và c"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch2-dfa04d5c",
+    "question": "Xét trong quan hệ sản xuất tư bản chủ nghĩa giai cấp công nhân là :",
+    "options": [
+      "Giai cấp nghèo khổ nhất",
+      "Giai cấp không có tư liệu sản xuất, đi làm thuê cho nhà tư bản, bị nhà tư bản bóc lột giá trị thặng dư",
+      "Giai cấp có số lượng đông trong dân cư",
+      "Cả a, b và c đều đúng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch2-702e8636",
+    "question": "Nội dung sứ mệnh lịch sử của giai cấp công nhân là:",
+    "options": [
+      "Xoá bỏ chế độ tư bản chủ nghĩa, xoá bỏ chế độ người bóc lột người",
+      "Giải phóng giai cấp công nhân, nhân dân lao động và toàn thể nhân loại khỏi mọi sự áp bức, bóc lột, nghèo nàn lạc hậu.",
+      "Xây dựng xã hội cộng sản chủ nghĩa văn minh",
+      "Cả a, b và c đều đúng"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch2-d9f2a30c",
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân do các yếu tố khách quan nào quy định?",
+    "options": [
+      "Địa vị kinh tế - xã hội và đặc điểm chính trị - xã hội",
+      "Là con đẻ của nền đại công nghiệp",
+      "Do sự phát triển của lực lượng sản xuất hiện đại",
+      "Cả a, b và c"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch2-b075e5d7",
+    "question": "Giai cấp công nhân là giai cấp triệt để cách mạng bởi vì:",
+    "options": [
+      "Xoá bỏ chủ nghĩa tư bản và xây dựng chủ nghĩa xã hội",
+      "Là giai cấp không có tư liệu sản xuất",
+      "Là giai cấp cùng khổ nhất trong xã hội",
+      "Là giai cấp thực hiện xoá bỏ mọi chế độ tư hữu"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch2-be002d2a",
+    "question": "Theo Lênin, quy luật hình thành và phát triển Đảng cộng sản của giai cấp công nhân là:",
+    "options": [
+      "Chủ nghĩa Mác kết hợp với phong trào công nhân",
+      "Chủ nghĩa Mác – Lênin kết hợp với Phong trào công nhân",
+      "Chủ nghĩa Mác – Lênin kết hợp với phong trào công nhân và Phong trào yêu nước",
+      "Cả a, b và c"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch2-e82d4320",
+    "question": "Điền từ còn thiếu vào chỗ trống: Giai cấp công nhân là cơ sở.... của Đảng cộng sản, là nguồn bổ sung lực lượng của Đảng cộng sản.",
+    "options": [
+      "Chính trị - xã hội",
+      "Giai cấp",
+      "Xã hội - giai cấp",
+      "Chính trị"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch2-076af2ac",
+    "question": "Điền từ còn thiếu vào chỗ trống: Đảng cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp chủ nghĩa Mác - Lênin, với phong trào công nhân và .... ở nước ta vào những năm cuối thập kỷ của thế kỷ XX.",
+    "options": [
+      "Chủ nghĩa yêu nước",
+      "Phong trào yêu nước",
+      "Truyền thống yêu nước",
+      "Truyền thống dân tộc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 12
+  },
+  {
+    "id": "ch2-79be6f37",
+    "question": "Điền từ còn thiếu vào chỗ trống: Đảng cộng sản là … chiến đấu, là bộ tham mưu của giai cấp công nhân, là biểu hiện tập trung lợi ích, nguyện vọng, phẩm chất, trí tuệ của giai cấp công nhân và của dân tộc.",
+    "options": [
+      "Đội tiên phong",
+      "Lực lượng",
+      "Cơ sở",
+      "Cơ quan chỉ huy"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 13
+  },
+  {
+    "id": "ch2-cdaf43ad",
+    "question": "Quy luật hình thành và phát triển của Đảng cộng sản Việt Nam",
+    "options": [
+      "Chủ nghĩa Mác, tư tưởng Hồ Chí Minh và phong trào công nhân",
+      "Chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và phong trào công nhân",
+      "Chủ nghĩa Mác - Lênin, phong trào công nhân, phong trào yêu nước",
+      "Chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, phong trào công nhân và phong trào yêu nước."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 13
+  },
+  {
+    "id": "ch2-2ee9edfd",
+    "question": "Quan hệ giữa lợi ích dân tộc với lợi ích của giai cấp công nhân dưới chủ nghĩa xã hội:",
+    "options": [
+      "Là mâu thuẫn",
+      "Là thống nhất",
+      "Là thống nhất về căn bản",
+      "Đồng nhất với nhau"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 15
+  },
+  {
+    "id": "ch2-005cab2c",
+    "question": "Câu “Giữ vững và tăng cường bản chất giai cấp công nhân của Đảng. Đây là nhiệm vụ có ý nghĩa quan trọng hàng đầu đối với Đảng ta”. Được ghi ở Văn kiện nào Đại hội nào của Đảng?",
+    "options": [
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội IX"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 17
+  },
+  {
+    "id": "ch2-75903bae",
+    "question": "Điền từ vào ô trống: “Lực lượng sản xuất hàng đầu của nhân loại là…, là người lao động” ( V.I.Lênin).",
+    "options": [
+      "Khoa học kỹ thuật",
+      "Nền đại công nghiệp",
+      "Công nhân",
+      "Trí thức"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 22
+  },
+  {
+    "id": "ch2-8baa4c5c",
+    "question": "Phương thức lao động và phương thức sản xuất khác nhau ở chỗ:",
+    "options": [
+      "Lao động cụ thể.",
+      "Lao động trừu tượng.",
+      "Kết quả của quá trình lao động sản xuất.",
+      "Lao động chân tay."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-c0c65dcc",
+    "question": "Tập đoàn xã hội, nghĩa là “ một tổ chức lao động xã hội nhất định” do quá trình nào tạo ra:",
+    "options": [
+      "Sự phân công lao động trong công trường thủ công.",
+      "Hợp tác giản đơn.",
+      "Nền công nghiệp hiện đại.",
+      "Sự phân chia lao động thành các lĩnh vực."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-c68f6f2a",
+    "question": "Giai cấp vô sản phát triển trong xã hội tư bản do:",
+    "options": [
+      "Quá trình tích lũy nguyên thủy.",
+      "Bị bóc lột giá trị thặng dư.",
+      "Sự phát triển của đại công nghiệp.",
+      "Sự thống trị của nhà tư bản."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-8da8882f",
+    "question": "Công nhân công xưởng bao gồm:",
+    "options": [
+      "Giám đốc công xưởng, những kỹ sư.",
+      "Thợ máy, thợ chính, thợ phụ.",
+      "Người đi chào hàng, kẻ môi giới bán hàng…",
+      "Tất cả mọi người nói trên."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-45687f3f",
+    "question": "Điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân:",
+    "options": [
+      "Sự phát triển của nền sản xuất vật chất đại công nghiệp TBCN",
+      "Đấu tranh kinh tế trước mắt.",
+      "Đấu tranh chính trị.",
+      "Sự hình thành chính Đảng của giai cấp công nhân."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-cf9df77b",
+    "question": "Phong trào hiến chương công nhân Anh với nội dung:",
+    "options": [
+      "Đập phá máy móc.",
+      "Đình công, bãi công.",
+      "Đấu tranh kinh tế.",
+      "Đòi cải cách tuyển cử."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-725bf155",
+    "question": "Ngày 1/5 hàng năm, tiến hành lễ quốc tế của giai cấp vô sản được đưa ra trong:",
+    "options": [
+      "Tuyên ngôn của Đảng Cộng sản năm 1848.",
+      "Hội liên hiệp lao động quốc tế năm 1864.",
+      "Hội liên hiệp công nhân quốc tế năm 1866.",
+      "Đại hội công nhân Pari năm 1889."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-9ff171a3",
+    "question": "Sự ra đời của Đảng Cộng sản là sự kết hợp giữa chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước thường diễn ra ở:",
+    "options": [
+      "Các nước tư bản chủ nghĩa.",
+      "Các nước thuộc địa, nửa thuộc địa.",
+      "Các nước phong kiến.",
+      "Các nước đang phát triển."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch2-6396240b",
+    "question": "Điểm khác biệt của giai cấp công nhân hiện đại so với công nhân thế kỷ XIX là gì?",
+    "options": [
+      "Là lực lượng sản xuất hàng đầu của xã hội hiện đại",
+      "Tồn tại xung đột về lợi ích cơ bản giữa giai cấp tư sản và giai cấp công nhân",
+      "Phong trào cộng sản và công nhân ở nhiều nước luôn là lực lượng đi đầu trong các cuộc đấu tranh vì hòa bình, hợp tác và phát triển",
+      "Gắn liền với cách mạng khoa học và công nghệ hiện đại, với sự phát triển kinh tế tri thức, có xu hướng trí tuệ hóa"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "ch2-805a042f",
+    "question": "Đại bộ phận công nhân Việt Nam xuất thân từ đâu?",
+    "options": [
+      "Từ nông dân và các tầng lớp lao động khác",
+      "Từ tầng lớp tri thức và học sinh - sinh viên",
+      "Từ hàng ngũ tay sai của thực dân",
+      "Từ tầng lớp buôn bán nhỏ"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "ch2-0edbd7f5",
+    "question": "Tổ chức nào sau đây được xem là có vai trò quan trọng trực tiếp trong chăm lo xây dựng giai cấp công nhân?",
+    "options": [
+      "Nhà nước",
+      "Đoàn thanh niên",
+      "Đảng Cộng sản",
+      "Công đoàn"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "ch2-75a2955e",
+    "question": "Gắn liền công nghiệp hóa với hiện đại hóa, đẩy mạnh công nghiệp hóa gắn với bảo vệ tài nguyên, môi trường là việc thực hiện nội dung nào trong sứ mệnh lịch sử của giai cấp công nhân?",
+    "options": [
+      "Nội dung kinh tế",
+      "Nội dung an ninh - quốc phòng",
+      "Nội dung văn hóa - tư tưởng",
+      "Nội dung chính trị - xã hội"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "ch2-3d315c96",
+    "question": "Nhận định nào sau đây là đúng?",
+    "options": [
+      "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ triệt để mọi chế độ sở hữu",
+      "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ chế độ công hữu về tư liệu sản xuất",
+      "Sứ mệnh lịch sử của giai cấp công nhân là thay thế chế độ sở hữu tư nhân này bằng một chế độ sở hữu tư nhân khác",
+      "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ triệt để chế độ tư hữu về tư liệu sản xuất"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "ch2-dfc22c95",
+    "question": "Tổ chức nào sau đây được xem là đội tiên phong của giai cấp công nhân Việt Nam?",
+    "options": [
+      "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "Hội Liên hiệp Thanh niên Việt Nam",
+      "Đảng Cộng sản Việt Nam",
+      "Mặt trận tổ quốc Việt Nam"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "ch2-6378b008",
+    "question": "Công nhân nước nào được C.Mác và Ph.Ăngghen xem là “đứa con đầu lòng của nền công nghiệp hiện đại”?",
+    "options": [
+      "Đức",
+      "Mỹ",
+      "Anh",
+      "Pháp"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 4
+  },
+  {
+    "id": "ch2-1302e65f",
+    "question": "Vấn đề nổi bật nhất đối với việc thực hiện sứ mệnh lịch sử giai cấp công nhân Việt Nam hiện nay là gì?",
+    "options": [
+      "Phát huy sức mạnh đại đoàn kết dân tộc",
+      "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+      "Phát huy vai trò của giai cấp tiên phong",
+      "Thực hiện khối liên minh công - nông - tri thức"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "ch2-9d3458d8",
+    "question": "Điền vào chỗ trống từ còn thiếu để hoàn thành quan điểm của Đảng ta khi nói về giai cấp công nhân Việt Nam: “Giai cấp công nhân Việt Nam là một lực lượng xã hội to lớn, đang phát triển, bao gồm những người lao động …… và ……, làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp hoặc sản xuất, kinh doanh, dịch vụ có tính chất công nghiệp.”",
+    "options": [
+      "Chân tay - trí óc",
+      "Chân tay - máy móc",
+      "Giản đơn - phức tạp",
+      "Thủ công - máy móc"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "ch2-f10822a7",
+    "question": "Mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa về mặt xã hội được biểu hiện thành mâu thuẫn nào sau đây?",
+    "options": [
+      "Mâu thuẫn giữa các nhà tư bản với nhau",
+      "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất",
+      "Mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản",
+      "Mâu thuẫn giữa những người lao động với nhau"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "ch2-84fe732e",
+    "question": "Giai cấp nào sau đây được xem là sản phẩm của bản thân nền đại công nghiệp, là chủ thể của quá trình sản xuất vật chất hiện đại?",
+    "options": [
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Giai cấp chủ nô",
+      "Giai cấp tư sản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "ch2-4a5bc057",
+    "question": "Điền vào chỗ trống từ còn thiếu để hoàn chỉnh nhận định sau của C.Mác và Ph.Ăngghen: “Các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của nền đại công nghiệp, còn …… lại là sản phẩm của bản thân nền đại công nghiệp.”?",
+    "options": [
+      "Giai cấp tư sản",
+      "Tầng lớp tri thức",
+      "Giai cấp nông dân",
+      "Giai cấp vô sản"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch2-e80bb9a6",
+    "question": "Khái niệm giai cấp công nhân được các nhà kinh điển xác định trên những phương diện cơ bản nào?",
+    "options": [
+      "Phương diện văn hóa - xã hội và phương diện tự nhiên - xã hội",
+      "Phương diện chính trị - xã hội và phương diện văn hóa xã hội",
+      "Phương diện kinh tế - xã hội và phương diện văn hóa xã hội",
+      "Phương diện kinh tế - xã hội và phương diện chính trị - xã hội"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch2-5c265d2f",
+    "question": "Bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin, chống lại những quan điểm sai trái, những sự xuyên tạc của các thế lực thù địch là biểu hiện của việc giải quyết các nhiệm vụ cụ thể thuộc nội dung sứ mệnh lịch sử của giai cấp công nhân trong lĩnh vực nào sau đây?",
+    "options": [
+      "Lĩnh vực chính trị - xã hội",
+      "Lĩnh vực văn hóa tư tưởng",
+      "Lĩnh vực kinh tế",
+      "Lĩnh vực an ninh quốc phòng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 1_ Attempt review.pdf",
+    "sourcePage": 8
+  },
+  {
+    "id": "ch2-8b261a2c",
+    "question": "Mục tiêu cuối cùng của giai cấp công nhân, của cuộc cách mạng xã hội chủ nghĩa là",
+    "options": [
+      "đánh đổ chủ nghĩa tư bản",
+      "giành chính quyền về tay giai cấp bị bóc lột",
+      "giành quyền lãnh đạo cho giai cấp công nhân",
+      "giải phóng con người, giải phóng xã hội"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 2_ Attempt review.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "ch2-7d25c7cc",
+    "question": "Giai cấp công nhân đồng nghĩa với thuật ngữ nào dưới đây?",
+    "options": [
+      "Giai cấp vô sản",
+      "Giai cấp công nhân đại công nghiệp",
+      "Giai cấp vô sản hiện đại",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "ch2-bd47b6e5",
+    "question": "Đặc điểm về mặt kinh tế của giai cấp công nhân là gì?",
+    "options": [
+      "Là lực lượng sản xuất chính của nền đại công nghiệp",
+      "Trực tiếp hoặc gián tiếp vận hành máy móc hiện đại",
+      "Là sản phẩm của bản thân nền đại công nghiệp",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 29
+  },
+  {
+    "id": "ch2-c9ade491",
+    "question": "Hãy chọn phương án đúng điền vào chỗ trống (...) để hoàn tất nhận định sau của C. Mác và Ph. Ăngghen: “các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản lại là (...) của bản thân nền đại công nghiệp”.",
+    "options": [
+      "Sản phẩm",
+      "Đứa con",
+      "Hệ quả",
+      "Kết cục"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "ch2-fc8d18e4",
+    "question": "Theo C. Mác, bộ phận nào tiêu biểu cho giai cấp công nhân hiện đại?",
+    "options": [
+      "Giai cấp công nhân công nghiệp công xưởng",
+      "Giai cấp công nhân nông nghiệp",
+      "Giai cấp công nhân công trường thủ công",
+      "Giai cấp công nhân Anh"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "ch2-b50d0f44",
+    "question": "Cách mạng công nghiệp diễn ra đầu tiên ở nước nào?",
+    "options": [
+      "Nước Anh",
+      "Nước Pháp",
+      "Nước Đức",
+      "Nước Nga"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "ch2-006a4d34",
+    "question": "Theo C. Mác và Ph. Ăngghen, giai cấp công nhân trong chủ nghĩa tư bản có đặc điểm nào dưới đây?",
+    "options": [
+      "Là con đẻ của nền sản xuất đại công nghiệp",
+      "Mất hết tư liệu sản xuất, phải bán sức lao động làm thuê",
+      "Bị bóc lột giá trị thặng dư",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 30
+  },
+  {
+    "id": "ch2-d8afca63",
+    "question": "Vì sao giai cấp công nhân trong chủ nghĩa tư bản được gọi là giai cấp vô sản?",
+    "options": [
+      "Vì họ mất hết tư liệu sản xuất, sống bằng việc bán sức lao động",
+      "Vì họ bị bóc lột nặng nề",
+      "Vì họ chủ trương xóa bỏ chế độ tư hữu tư bản chủ nghĩa",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "ch2-9a7be210",
+    "question": "Nguyên nhân nào dẫn tới việc giai cấp công nhân trong chủ nghĩa tư bản phải bán sức lao động để kiếm sống?",
+    "options": [
+      "Vì họ mất hết tư liệu sản xuất của bản thân",
+      "Vì họ muốn có tiền công",
+      "Vì họ không có tài năng, phải phụ thuộc vào ông chủ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "ch2-cbfb4d56",
+    "question": "Giá trị thặng dư chủ yếu được tạo ra bởi giai cấp nào?",
+    "options": [
+      "Giai cấp tư sản",
+      "Giai cấp công nhân",
+      "Máy móc",
+      "Giai cấp nông dân"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "ch2-3c69d7f4",
+    "question": "Vì sao giai cấp công nhân mâu thuẫn với giai cấp tư sản?",
+    "options": [
+      "Vì giai cấp công nhân bị giai cấp tư sản bóc lột sức lao động",
+      "Vì giai cấp công nhân căm ghét với sự giàu có của giai cấp tư sản",
+      "Vì giai cấp công nhân ít học",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "ch2-ab4b2d29",
+    "question": "Mâu thuẫn giữa giai cấp vô sản và giai cấp tư sản trong chủ nghĩa tư bản thuộc loại mâu thuẫn nào dưới đây?",
+    "options": [
+      "Mâu thuẫn đối kháng",
+      "Mâu thuẫn không đối kháng",
+      "Mâu thuẫn không cơ bản",
+      "Mâu thuẫn thứ yếu"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 31
+  },
+  {
+    "id": "ch2-8158ba4b",
+    "question": "Giai cấp nào dưới đây sẽ phát triển về số lượng và chất lượng cùng với sự phát triển của nền sản xuất đại công nghiệp?",
+    "options": [
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Giai cấp phong kiến",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 32
+  },
+  {
+    "id": "ch2-fdcc4d69",
+    "question": "Đặc điểm chính trị - xã hội của giai cấp công nhân là gì?",
+    "options": [
+      "Tính tiên tiến",
+      "Tính kỷ luật, đoàn kết",
+      "Tính cách mạng triệt để",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 32
+  },
+  {
+    "id": "ch2-a4e4c4e7",
+    "question": "Nội dung sứ mệnh lịch sử của giai cấp công nhân là gì?",
+    "options": [
+      "Xóa bỏ chủ nghĩa tư bản",
+      "Xây dựng chủ nghĩa xã hội và chủ nghĩa cộng sản",
+      "Giành chính quyền và giữ chính quyền",
+      "Xóa bỏ chủ nghĩa tư bản và xây dựng chủ nghĩa xã hội, chủ nghĩa cộng sản"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 32
+  },
+  {
+    "id": "ch2-2c590e40",
+    "question": "Nhận định nào dưới đây chưa chính xác?",
+    "options": [
+      "Giai cấp công nhân là giai cấp cách mạng vì nó đại diện cho lực lượng sản xuất hiện đại",
+      "Giai cấp công nhân là giai cấp cách mạng vì nó là giai cấp tiên tiến, có ý thức tổ chức kỷ luật, có tinh thần đoàn kết, cách mạng triệt để",
+      "Giai cấp công nhân là giai cấp cách mạng vì nó là giai cấp nghèo khổ nhất",
+      "Giai cấp công nhân ra đời, phát triển cùng với sự ra đời và phát triển của nền sản xuất đại công nghiệp"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 32
+  },
+  {
+    "id": "ch2-3203fe83",
+    "question": "Vì sao giai cấp công nhân được xem là giai cấp tiên tiến nhất trong số các giai cấp lao động?",
+    "options": [
+      "Vì họ lao động trong nền sản xuất đại công nghiệp",
+      "Vì họ được giáo dục chủ nghĩa Mác - Lênin",
+      "Vì họ lao động trí óc là chính",
+      "Vì họ có chính đảng lãnh đạo"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 33
+  },
+  {
+    "id": "ch2-86cd2c54",
+    "question": "Tổ chức nào được coi là hạt nhân chính trị của phong trào công nhân?",
+    "options": [
+      "Công đoàn",
+      "Đảng cộng sản",
+      "Nhà nước xã hội chủ nghĩa",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 33
+  },
+  {
+    "id": "ch2-bd0ca75d",
+    "question": "Điều kiện chủ quan giữ vai trò quyết định đến việc thực hiện thắng lợi sứ mệnh lịch sử của giai cấp công nhân là gì?",
+    "options": [
+      "Có chính đảng của giai cấp công nhân lãnh đạo",
+      "Có liên hệ mật thiết với nông dân và các tầng lớp lao động khác",
+      "Có số lượng đông đảo trong xã hội",
+      "Có sự đoàn kết giai cấp"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 33
+  },
+  {
+    "id": "ch2-a935ff85",
+    "question": "Quy luật chung, phổ biến dẫn tới ra đời các Đảng Cộng sản là gì?",
+    "options": [
+      "Sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào công nhân",
+      "Sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào yêu nước",
+      "Sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
+      "Sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào nông dân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 33
+  },
+  {
+    "id": "ch2-38b23f94",
+    "question": "Điều kiện chủ quan để thực hiện thắng lợi sứ mệnh lịch sử của giai cấp công nhân là gì?",
+    "options": [
+      "Phải có sự lãnh đạo của chính đảng mang bản chất giai cấp công nhân",
+      "Phải có sự liên minh với nông dân và các giai cấp, tầng lớp tiến bộ",
+      "Phải có sự phát triển về số lượng và chất lượng của giai cấp công nhân",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 34
+  },
+  {
+    "id": "ch2-f72ff279",
+    "question": "Nhận định nào dưới đây là đúng nhất?",
+    "options": [
+      "Đảng Cộng sản là đội tiền phong của giai cấp công nhân",
+      "Đảng Cộng sản với giai cấp công nhân là đồng nhất với nhau",
+      "Đảng viên Đảng Cộng sản phải là công nhân",
+      "Đảng Cộng sản chỉ đấu tranh cho quyền lợi kinh tế của công nhân"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 34
+  },
+  {
+    "id": "ch2-e2e97266",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Mục đích trước mắt của những người cộng sản cũng là mục đích trước mắt của tất cả các đảng vô sản khác: tổ chức những người vô sản thành giai cấp, lật đổ sự thống trị của giai cấp tư sản, giai cấp vô sản giành lấy (...)” (C. Mác và Ph. Ăngghen).",
+    "options": [
+      "Chính quyền",
+      "Quyền lợi",
+      "Quyền lãnh đạo",
+      "Tư bản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 34
+  },
+  {
+    "id": "ch2-92b08a5f",
+    "question": "“...về mặt lý luận, họ hơn bộ phận còn lại của giai cấp vô sản ở chỗ là họ hiểu rõ những điều kiện, tiến trình và kết quả chung của phong trào vô sản” (C. Mác và Ph. Ăngghen). Họ ở đây là ai?",
+    "options": [
+      "Những người cộng sản",
+      "Những nhà trí thức",
+      "Lãnh đạo Đảng cộng sản",
+      "Nhà tư bản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 34
+  },
+  {
+    "id": "ch2-e6c28c18",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Trong tất cả các giai cấp hiện đang đối lập với giai cấp tư sản thì chỉ có giai cấp vô sản là giai cấp thực sự cách mạng. Tất cả các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản lại là sản phẩm của bản thân nền (...)” (C. Mác và Ph. Ăngghen).",
+    "options": [
+      "Đại công nghiệp",
+      "Kinh tế thị trường tư bản chủ nghĩa",
+      "Công nghiệp hóa",
+      "Công nghiệp hóa và hiện đại hóa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 35
+  },
+  {
+    "id": "ch2-01cc306b",
+    "question": "Tổ chức cộng sản đầu tiên của giai cấp công nhân trên thế giới là tổ chức nào?",
+    "options": [
+      "Liên đoàn những người cộng sản",
+      "Hội liên hiệp công nhân quốc tế",
+      "Quốc tế xã hội chủ nghĩa",
+      "Quốc tế cộng sản"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 35
+  },
+  {
+    "id": "ch2-b3be6f84",
+    "question": "Khẩu hiệu của tổ chức Liên đoàn những người chính nghĩa là gì?",
+    "options": [
+      "Vô sản tất cả các nước đoàn kết lại",
+      "Mọi người đều là anh em",
+      "Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại",
+      "Cộng hòa hay là chết"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 36
+  },
+  {
+    "id": "ch2-a3e683e9",
+    "question": "Khẩu hiệu của tổ chức Liên đoàn những người cộng sản là gì?",
+    "options": [
+      "Mọi người đều là anh em",
+      "Vô sản tất cả các nước đoàn kết lại",
+      "Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại",
+      "Cộng hòa hay là chết"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 36
+  },
+  {
+    "id": "ch2-2078ca4c",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Trong tất cả các giai cấp hiện đang đối lập với giai cấp tư sản thì chỉ có (...) là giai cấp thực sự cách mạng” (C. Mác và Ph. Ăngghen).",
+    "options": [
+      "Giai cấp nông dân",
+      "Giai cấp vô sản",
+      "Tiểu tư sản",
+      "Trí thức"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 36
+  },
+  {
+    "id": "ch2-3c4a9021",
+    "question": "Giai cấp công nhân ở các nước tư bản hiện nay giống với giai cấp công nhân thế kỷ XIX ở điểm nào?",
+    "options": [
+      "Là lực lượng sản xuất hàng đầu của nền đại công nghiệp",
+      "Vẫn bị bóc lột giá trị thặng dư",
+      "Vẫn mâu thuẫn, xung đột lợi ích với giai cấp tư sản",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 36
+  },
+  {
+    "id": "ch2-79a9e1f9",
+    "question": "Xu hướng biến đổi của giai cấp công nhân hiện đại là gì?",
+    "options": [
+      "Xu hướng trí tuệ hóa",
+      "Xu hướng trung lưu hóa",
+      "Xu hướng toàn cầu hóa",
+      "Cả A và B"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 37
+  },
+  {
+    "id": "ch2-3eebfc51",
+    "question": "Xu hướng trí thức hóa công nhân hiện đại xuất phát từ đâu?",
+    "options": [
+      "Do sự phát triển của sản xuất và dịch vụ hiện đại",
+      "Do quá trình toàn cầu hóa",
+      "Do quá trình hội nhập quốc tế",
+      "Do sự phát triển của giáo dục và đào tạo"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 37
+  },
+  {
+    "id": "ch2-ce50a620",
+    "question": "Khái niệm nào dưới đây chưa xuất hiện trong thế kỷ XIX?",
+    "options": [
+      "Công nhân hiện đại",
+      "Công nhân trí thức",
+      "Giai cấp vô sản",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 37
+  },
+  {
+    "id": "ch2-aa3dc2f3",
+    "question": "Hao phí sức lao động của giai cấp công nhân hiện đại thể hiện chủ yếu dưới hình thức nào?",
+    "options": [
+      "Hao phí sức lực cơ bắp",
+      "Hao phí trí lực",
+      "Hao phí vật chất",
+      "Hao phí tinh thần"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 37
+  },
+  {
+    "id": "ch2-78380a22",
+    "question": "Những điều chỉnh của chủ nghĩa tư bản hiện đại về quan hệ sản xuất đã dẫn tới kết quả nào dưới đây?",
+    "options": [
+      "Công nhân tham gia vào sở hữu tư liệu sản xuất thông qua cổ phần",
+      "Xuất hiện chế độ tham dự của công nhân",
+      "Mức sống, phúc lợi xã hội của công nhân tăng lên",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 37
+  },
+  {
+    "id": "ch2-ba64a2e5",
+    "question": "Việc giai cấp công nhân ở các nước tư bản hiện nay có sở hữu cổ phần đã dẫn tới điều gì dưới đây?",
+    "options": [
+      "Công nhân không còn bị bóc lột giá trị thặng dư",
+      "Học thuyết sứ mệnh lịch sử của giai cấp công nhân đã lỗi thời",
+      "Mâu thuẫn giữa công nhân và tư sản không còn tồn tại",
+      "Giảm bớt sự mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 38
+  },
+  {
+    "id": "ch2-b320d282",
+    "question": "Sở hữu tư liệu sản xuất của giai cấp công nhân ở các nước tư bản hiện nay có đặc điểm gì?",
+    "options": [
+      "Tỷ lệ giá trị sở hữu của họ đã cao hơn giai cấp tư sản",
+      "Tỷ lệ giá trị sở hữu của họ vẫn thấp hơn rất nhiều so với giai cấp tư sản",
+      "Tỷ lệ giá trị sở hữu của họ đã ngang bằng với giai cấp tư sản",
+      "Công nhân vẫn vô sản như thế kỷ XIX"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 38
+  },
+  {
+    "id": "ch2-55d11531",
+    "question": "Việc điều chỉnh quan hệ sản xuất của chủ nghĩa tư bản hiện đại là kết quả của nguyên nhân nào?",
+    "options": [
+      "Do sự đấu tranh của giai cấp công nhân",
+      "Do lòng tốt của giai cấp tư sản",
+      "Do chính phủ ban hành",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 38
+  },
+  {
+    "id": "ch2-f145ae05",
+    "question": "Đặc điểm phong trào cộng sản và công nhân quốc tế hiện nay là gì?",
+    "options": [
+      "Tạm thời thoái trào",
+      "Phát triển rộng khắp trên phạm vi thế giới",
+      "Thất bại hoàn toàn",
+      "Chỉ còn phát triển ở châu Á như Việt Nam và Trung Quốc"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 38
+  },
+  {
+    "id": "ch2-bc3f38b7",
+    "question": "Giai cấp công nhân Việt Nam ra đời là sản phẩm của nền kinh tế nào?",
+    "options": [
+      "Nền đại công nghiệp",
+      "Công nghiệp thuộc địa",
+      "Công trường thủ công",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 39
+  },
+  {
+    "id": "ch2-7ec3692e",
+    "question": "Giai cấp công nhân Việt Nam ra đời vào khoảng thời gian nào?",
+    "options": [
+      "Đầu thế kỷ XVIII",
+      "Đầu thế kỷ XIX",
+      "Đầu thế kỷ XX",
+      "Đầu thế kỷ XXI"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 39
+  },
+  {
+    "id": "ch2-2cd82e4d",
+    "question": "Giai cấp công nhân Việt Nam từ khi mới ra đời đã có đặc điểm nào dưới đây?",
+    "options": [
+      "Ra đời trước giai cấp tư sản dân tộc",
+      "Ra đời sau giai cấp tư sản dân tộc",
+      "Ra đời đồng thời với giai cấp tư sản dân tộc",
+      "Ra đời gắn với sự phát triển của nền sản xuất tư bản hiện đại"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 39
+  },
+  {
+    "id": "ch2-34b88245",
+    "question": "Giai cấp công nhân Việt Nam khi mới ra đời có những đặc điểm nào dưới đây?",
+    "options": [
+      "Số lượng ít",
+      "Có mối liên hệ mật thiết với nông dân",
+      "Chất lượng còn nhiều hạn chế",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 39
+  },
+  {
+    "id": "ch2-f2ac2ae2",
+    "question": "Sự kiện lịch sử nào dưới đây đánh dấu bước chuyển của giai cấp công nhân Việt Nam từ đấu tranh tự phát chuyển lên thời kỳ đấu tranh tự giác?",
+    "options": [
+      "Thành lập Đảng Cộng sản Việt Nam",
+      "Thành lập Công hội",
+      "Tiếp thu chủ nghĩa Mác - Lênin",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 40
+  },
+  {
+    "id": "ch2-a5e9d4df",
+    "question": "Quy luật ra đời của Đảng Cộng sản Việt Nam là gì?",
+    "options": [
+      "Là sản phẩm của sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào công nhân",
+      "Là sản phẩm của sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào yêu nước",
+      "Là sản phẩm của sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
+      "Là sản phẩm kết hợp giữa sức mạnh dân tộc và sức mạnh thời đại"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 40
+  },
+  {
+    "id": "ch2-c6c0723e",
+    "question": "Yếu tố nào đã làm cho giai cấp công nhân Việt Nam khi ra đời, tuy còn non trẻ, song vẫn là giai cấp lãnh đạo cách mạng Việt Nam?",
+    "options": [
+      "Sớm thành lập được Đảng Cộng sản",
+      "Có những phẩm chất tiên tiến hơn các giai cấp khác",
+      "Có mối liên hệ mật thiết với các giai cấp lao động khác",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 40
+  },
+  {
+    "id": "ch2-2dea375f",
+    "question": "Hiện nay ở Việt Nam, đội ngũ công nhân trong khu vực kinh tế nào là nòng cốt, chủ đạo?",
+    "options": [
+      "Khu vực kinh tế nhà nước",
+      "Khu vực kinh tế tư nhân",
+      "Khu vực kinh tế tập thể",
+      "Khu vực kinh tế có vốn đầu tư nước ngoài"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 40
+  },
+  {
+    "id": "ch2-a80e4a86",
+    "question": "Vì sao giai cấp công nhân Việt Nam khi vừa mới ra đời lại có sự hạn chế về chất lượng và số lượng?",
+    "options": [
+      "Vì ra đời trong nền công nghiệp thuộc địa",
+      "Phần lớn xuất thân từ giai cấp nông dân",
+      "Sinh trưởng trong một xã hội tiểu nông",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 41
+  },
+  {
+    "id": "ch2-269c9a0c",
+    "question": "Giai cấp công nhân Việt Nam lãnh đạo cách mạng Việt Nam thông qua tổ chức nào?",
+    "options": [
+      "Thông qua Đảng Cộng sản",
+      "Thông qua công đoàn",
+      "Thông qua chính phủ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 41
+  },
+  {
+    "id": "ch2-81747587",
+    "question": "Yếu tố nào được coi là “then chốt” để giữ vững sự lãnh đạo của giai cấp công nhân Việt Nam hiện nay?",
+    "options": [
+      "Xây dựng Đảng Cộng sản Việt Nam",
+      "Đổi mới hệ thống chính trị Việt Nam",
+      "Xây dựng Công đoàn Việt Nam",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 41
+  },
+  {
+    "id": "ch2-f131d9a3",
+    "question": "Trong quá trình đẩy mạnh sự nghiệp công nghiệp hóa, hiện đại hóa ở Việt Nam hiện nay, giai cấp công nhân giữ vị trí, vai trò gì?",
+    "options": [
+      "Là lực lượng lao động chủ yếu",
+      "Là giai cấp lãnh đạo",
+      "Là lực lượng nòng cốt trong liên minh với giai cấp, tầng lớp lao động khác",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 41
+  },
+  {
+    "id": "ch2-d6042ba3",
+    "question": "Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay là gì?",
+    "options": [
+      "Đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa đất nước",
+      "Bảo vệ Đảng và chế độ xã hội chủ nghĩa",
+      "Xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 42
+  },
+  {
+    "id": "ch2-7577716e",
+    "question": "Quy luật của cách mạng Việt Nam dưới sự lãnh đạo của giai cấp công nhân là gì?",
+    "options": [
+      "Độc lập dân tộc gắn liền với hội nhập quốc tế",
+      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+      "Độc lập dân tộc gắn liền với công nghiệp hóa, hiện đại hóa đất nước",
+      "Độc lập dân tộc gắn liền với kinh tế thị trường định hướng xã hội chủ nghĩa"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 42
+  },
+  {
+    "id": "ch2-6523542f",
+    "question": "Giải pháp nào là căn bản để nâng cao trình độ cho giai cấp công nhân Việt Nam hiện nay?",
+    "options": [
+      "Nâng cao chất lượng giáo dục và đào tạo",
+      "Phát triển công đoàn",
+      "Giảm thiểu thất nghiệp",
+      "Thực hiện chính sách xã hội"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 42
+  },
+  {
+    "id": "ch2-84ea08b5",
+    "question": "Phương hướng phát triển giai cấp công nhân Việt Nam hiện nay là gì?",
+    "options": [
+      "Phát triển nhanh về số lượng",
+      "Nâng cao chất lượng",
+      "Cơ cấu hợp lý",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 43
+  },
+  {
+    "id": "ch2-a4132884",
+    "question": "Yếu tố nào đóng vai trò quyết định trong xây dựng, phát triển giai cấp công nhân Việt Nam hiện nay?",
+    "options": [
+      "Sự lãnh đạo của Đảng",
+      "Sự quản lý của Nhà nước",
+      "Hoạt động của Công đoàn",
+      "Cả A và B"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 43
+  },
+  {
+    "id": "ch2-a65ecaf5",
+    "question": "Tổ chức nào đại diện trực tiếp cho quyền và lợi ích hợp pháp của giai cấp công nhân Việt Nam?",
+    "options": [
+      "Công đoàn",
+      "Đoàn Thanh niên",
+      "Hội Phụ nữ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 43
+  },
+  {
+    "id": "ch2-8ac28b0a",
+    "question": "Việc xây dựng và phát triển giai cấp công nhân ở Việt Nam cần chú ý vấn đề nào dưới đây?",
+    "options": [
+      "Cần gắn kết chặt chẽ với chiến lược phát triển kinh tế - xã hội",
+      "Cần chú ý củng cố khối liên minh công - nông - trí thức",
+      "Cần chú ý xây dựng về bản lĩnh chính trị lẫn chuyên môn nghề nghiệp",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 2,
+    "set": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 43
+  }
+]

@@ -1,0 +1,1917 @@
+[
+  {
+    "id": "ch6-707a81c0",
+    "question": "Khái niệm nào trong sau đây được dùng để chỉ một cộng đồng người ổn định được hình thành trong lịch sử trong một lãnh thổ nhất định, có chung mối liên hệ về kinh tế, ngôn ngữ và một nền văn hoá?",
+    "options": [
+      "Bộ lạc",
+      "Dân tộc",
+      "Quốc gia",
+      "Bộ tộc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 7
+  },
+  {
+    "id": "ch6-43fe6aad",
+    "question": "Tôn giáo hình thành là do:",
+    "options": [
+      "Trình độ nhận thức.",
+      "Trong xã hội có áp bức bóc lột.",
+      "Do tâm lý, tình cảm.",
+      "Cả a, b và c"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 9
+  },
+  {
+    "id": "ch6-886bed1f",
+    "question": "Hiện nay tôn giáo nào ở Việt Nam có số lượng tín đồ đông nhất?",
+    "options": [
+      "Phật giáo",
+      "Công giáo",
+      "Tin lành",
+      "Hồi giáo"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 10
+  },
+  {
+    "id": "ch6-c4fd5d4c",
+    "question": "Chủ nghĩa xã hội nghiên cứu vấn đề tín ngưỡng, tôn giáo dưới góc độ nào?",
+    "options": [
+      "Góc độ chính trị-xã hội.",
+      "Hình thái ý thức xã hội.",
+      "Tâm lý-xã hội.",
+      "Cả a, b và c"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 11
+  },
+  {
+    "id": "ch6-473fccad",
+    "question": "Nội dung cương lĩnh dân tộc của chủ nghĩa Mác - Lênin là:",
+    "options": [
+      "Các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền tự quyết, liên hiệp công nhân tất cả các dân tộc lại.",
+      "Các dân tộc đoàn kết, bình đẳng và liên hiệp công nhân tất cả các dân tộc lại.",
+      "Các dân tộc có quyền tự quyết, các dân tộc có quyền bình đẳng, liên hiệp công nhân tất cả các dân tộc lại.",
+      "Các dân tộc hoàn toàn bình đẳng, tự quyết và liên hiệp công nhân các nước."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "ch6-02f9cf0a",
+    "question": "Điền từ còn thiếu vào chỗ trống: Quyền dân tộc tự quyết là quyền làm chủ của mỗi dân tộc đối với vận mệnh dân tộc mình, quyền tự quyết định chế độ chính trị – xã hội và ... phát triển của dân tộc mình.",
+    "options": [
+      "Cách thức",
+      "Con đường",
+      "Mục tiêu",
+      "Hình thức"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "ch6-eb65a302",
+    "question": "Trong các nội dung của quyền dân tộc tự quyết thì nội dung nào được coi là cơ bản nhất, tiên quyết nhất?",
+    "options": [
+      "Tự quyết về chính trị",
+      "Tự quyết về kinh tế",
+      "Tự quyết về văn hoá",
+      "Tự quyết về lãnh thổ"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "ch6-d7da9a04",
+    "question": "Trong một quốc gia đa tộc người thì vấn đề gì cần giải quyết được coi là có ý nghĩa cơ bản nhất để thực hiện quyền bình đẳng giữa các dân tộc?",
+    "options": [
+      "Ban hành hệ thống hiến pháp và pháp luật về quyền bình đẳng giữa các dân tộc",
+      "Chống tư tưởng phân biệt chủng tộc, kì thị và chia rẽ dân tộc",
+      "Nâng cao trình độ dân trí, văn hoá cho đồng bào",
+      "Xoá bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc do lịch sử để lại"
+    ],
+    "answer": 3,
+    "needsReview": true,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "ch6-1e82b187",
+    "question": "Nước ta có bao nhiêu dân tộc cùng nhau chung sống?",
+    "options": [
+      "49",
+      "52",
+      "54",
+      "56"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "ch6-66493fa3",
+    "question": "Hiện nay các dân tộc thiểu số ở nước ta có dân số chiếm tỉ lệ bao nhiêu phần trăm số dân cả nước:",
+    "options": [
+      "15%",
+      "13,5%",
+      "13%",
+      "17%"
+    ],
+    "answer": 2,
+    "needsReview": true,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 18
+  },
+  {
+    "id": "ch6-005aeea8",
+    "question": "Nghị quyết “Về phát huy sức mạnh đại đoàn kết dân tộc vì dân giàu nước mạnh, xã hội công bằng, dân chủ, văn minh” được đề cập đến ở Hội nghị Trung ương nào?",
+    "options": [
+      "Hội nghị Trung ương II khoá VII",
+      "Hội nghị Trung ương V khoá VIII.",
+      "Hội nghị Trung ương VI khoá VIII.",
+      "Hội nghị Trung ương VII khoá IX."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "ch6-e0436018",
+    "question": "Để tăng cường, củng cố khối đại đoàn kết dân tộc ở nước ta hiện nay thì chính sách cụ thể nào của Đảng và Nhà nước ta được coi là vấn đề cực kỳ quan trọng?",
+    "options": [
+      "Tôn trọng lợi ích, truyền thống, văn hoá của các dân tộc.",
+      "Phát huy truyền thống đoàn kết giữa các dân tộc.",
+      "Phát triển kinh tế hàng hoá ở các vùng dân tộc thiểu số.",
+      "Tăng cường bồi dưỡng, đào tạo đội ngũ cán bộ là người dân tộc thiểu số."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "ch6-3a410ae9",
+    "question": "Hãy tìm ý đúng trong các phương án dưới đây. Trong Văn kiện Đại hội đại biểu toàn quốc lần thứ IX, Đảng Cộng sản Việt Nam đã nêu rõ:",
+    "options": [
+      "Vấn đề dân tộc có vai trò quan trọng đối với sự nghiệp phát triển kinh tế - xã hội ở nước ta hiện nay.",
+      "Vấn đề dân tộc và đoàn kết các dân tộc luôn có vị trí chiến lược trong sự nghiệp cách mạng.",
+      "Vấn đề dân tộc và đoàn kết các dân tộc có vị trí quyết định đến sự sống còn của dân tộc ta hiện nay.",
+      "Vấn đề dân tộc và tăng cường khối đại đoàn kết toàn dân tộc là vấn đề chiến lược của Việt Nam hiện nay."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "ch6-8edc45f3",
+    "question": "Bản chất của tôn giáo là gì?",
+    "options": [
+      "Là sự phản ánh hiện thực khách quan và tồn tại xã hội.",
+      "Là sự phản ánh thế giới quan của con người đối với xã hội.",
+      "Là một hình thái ý thức xã hội nó phản ánh một cách hoang đường hư ảo cái hiện thực khách quan vào đầu óc con người. Tôn giáo thể hiện sự bất lực của con người trước tự nhiên và xã hội",
+      "Cả a, b và c"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "ch6-de6d1b7c",
+    "question": "Cơ sở tồn tại của tôn giáo là gì?",
+    "options": [
+      "Nhận thức của con người đối với thế giới khách quan",
+      "Niềm tin của con người",
+      "Sự tưởng tượng của con người",
+      "Tồn tại xã hội"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "ch6-52b78b9c",
+    "question": "Nguồn gốc kinh tế - xã hội của tôn giáo là:",
+    "options": [
+      "Trình độ phát triển lực lượng sản xuất",
+      "Do sự bần cùng về kinh tế, áp bức về chính trị của con người",
+      "Do sự thất vọng, bất lực của con người trước những bất công xã hội",
+      "Cả a, b và c"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "ch6-ba804df3",
+    "question": "Tôn giáo là một phạm trù lịch sử bởi vì:",
+    "options": [
+      "Là sản phẩm của con người.",
+      "Là do điều kiện kinh tế - xã hội sinh ra.",
+      "Tôn giáo ra đời, tồn tại và biến đổi trong một giai đoạn lịch sử nhất định của loài người.",
+      "Tôn giáo sẽ tồn tại và phát triển cùng với sự phát triển của lịch sử nhân loại."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 19
+  },
+  {
+    "id": "ch6-16d07826",
+    "question": "Khi nào thì tôn giáo mang tính chính trị?",
+    "options": [
+      "Phản ánh nguyện vọng của nhân dân.",
+      "Khi các cuộc chiến tranh tôn giáo nổ ra.",
+      "Khi các giai cấp thống trị đã lợi dụng và sử dụng tôn giáo để phục vụ lợi ích của mình.",
+      "Cả a, b và c."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch6-8e253332",
+    "question": "Số lượng tôn giáo lớn và số lượng tín đồ của các tôn giáo đó ở nước ta có khoảng bao nhiêu?",
+    "options": [
+      "6 tôn giáo với khoảng 30 triệu tín đồ",
+      "6 tôn giáo với khoảng 20 triệu tín đồ",
+      "5 tôn giáo với khoảng 15 triệu tín đồ",
+      "Cả a, b và c đều sai"
+    ],
+    "answer": 1,
+    "needsReview": true,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch6-5a01461c",
+    "question": "Điền từ còn thiếu vào chỗ trống: Tôn trọng, bảo đảm quyền tự do ... và không ... của nhân dân.",
+    "options": [
+      "Tôn giáo",
+      "Tín ngưỡng",
+      "Tín ngưỡng - tôn giáo",
+      "Tôn giáo - tín ngưỡng"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch6-fc61706e",
+    "question": "Điền từ còn thiếu vào chỗ trống: Tôn giáo là một hình thái ý thức – xã hội phản ánh một cách hoang đường, hư ảo ... khách quan. Qua sự phản ánh của tôn giáo, những sức mạnh tự phát trong tự nhiên và xã hội đều trở thành thần bí.",
+    "options": [
+      "Thực tiễn",
+      "Hiện thực",
+      "Điều kiện",
+      "Cuộc sống"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch6-45b6a134",
+    "question": "Giữa chủ nghĩa Mác - Lênin và hệ tư tưởng tôn giáo khác nhau ở điểm nào?",
+    "options": [
+      "Khác nhau về thế giới quan",
+      "Khác nhau về nhân sinh quan",
+      "Khác nhau ở con đường mưu cầu hạnh phúc cho nhân dân",
+      "Cả a, b và c"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch6-d1b4b19d",
+    "question": "Về phương diện thế giới quan thì thế giới quan duy vật mácxít và thế giới quan tôn giáo là đối lập nhau.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/215-cau-hoi-va-dap-an-trac-nghiem-chu-nghia-xa-hoi-khoa-hoc.pdf",
+    "sourcePage": 20
+  },
+  {
+    "id": "ch6-ecfabb61",
+    "question": "Quốc gia dân tộc hình thành sớm ở phương Đông do :",
+    "options": [
+      "Quá trình đấu tranh dựng nước và giữ nước.",
+      "Phát triển kinh tế hàng hóa sớm.",
+      "Hình thành ngôn ngữ sớm.",
+      "Phát triển cao nền văn hóa."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-92db86c6",
+    "question": "Quốc gia tư sản nào xác lập sớm trong lịch sử:",
+    "options": [
+      "Nước Anh .",
+      "Hợp chủng quốc Hoa Kỳ.",
+      "Nước Pháp.",
+      "Hà Lan."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-1d81dc70",
+    "question": "Chủ nghĩa xã hội khoa học nghiên cứu:",
+    "options": [
+      "Dân tộc là bộ phận của quốc gia.",
+      "Quốc gia dân tộc.",
+      "Bộ lạc, bộ tộc.",
+      "Cả a, b, c"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-1f3fd452",
+    "question": "Xu hướng tách ra xác lập các cộng đồng dân tộc độc lập trong giai đoạn :",
+    "options": [
+      "Hình thành và phát triển của CNTB.",
+      "Giai đoạn đế quốc chủ nghĩa.",
+      "Quá độ lên chủ nghĩa xã hội.",
+      "Cả a, b, c"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-28737dcd",
+    "question": "Xu hướng liên hiệp các quốc gia do:",
+    "options": [
+      "Nhu cầu phát triển PTSX hàng hóa – Quốc tế hóa.",
+      "Chủ nghĩa đế quốc thực hiện chiến tranh xâm lược.",
+      "Các dân tộc thuộc địa liên hiệp lại chống CNĐQ.",
+      "Cả a, b, c"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-d1f6c6dc",
+    "question": "Phong trào đấu tranh giành độc lập dân tộc phát triển mạnh vào giai đoạn :",
+    "options": [
+      "1870 – 1917.",
+      "1917 – 1945.",
+      "1945 – 1960.",
+      "1960 – 1975."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-f0de684d",
+    "question": "Nguyên tắc thống nhất của đường lối đối ngoại của Đảng và Nhà nước Việt Nam, trên cơ sở:",
+    "options": [
+      "Phân tích hai xu hướng phát triển khách quan vấn đề dân tộc .",
+      "Sự phát triển của chủ nghĩa tư bản.",
+      "Quá độ lên chủ nghĩa xã hội.",
+      "Sự sụp đổ XHCN ở Liên Xô và Đông Âu."
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-4f673b79",
+    "question": "Tư tưởng cơ bản nhất trong cương lĩnh dân tộc của V.I. Lênin là:",
+    "options": [
+      "Các dân tộc hoàn toàn bình đẳng.",
+      "Các dân tộc được quyền tự quyết.",
+      "Liên hiệp công nhân tất cả các dân tộc.",
+      "Cả a, b, c"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-dea6d9fc",
+    "question": "Đặc trưng nổi bật trong quan hệ giữa các dân tộc ở Việt Nam là:",
+    "options": [
+      "Sự cố kết, hòa hợp dân tộc trong một cộng đồng thống nhất.",
+      "Trình độ phát triển kinh tế không đều.",
+      "Đa dạng bản sắc văn hóa.",
+      "Cả a, b, c,"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-c92f090f",
+    "question": "“ Tất cả mọi tôn giáo, chẳng qua chỉ là sự phản ánh hư ảo – vào trong đầu óc của con người – của những lực lượng bên ngoài chi phối cuộc sống hàng ngày của họ…”. Ph. Ăngghen nhận xét về:",
+    "options": [
+      "Nguồn gốc tôn giáo.",
+      "Bản chất của tôn giáo.",
+      "Tính chất của tôn giáo.",
+      "Cả ba nội dung trên."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-1ae38ad3",
+    "question": "Mặt khác tôn giáo phản ánh nhu cầu, khát vọng được cứu giúp, được che chở, được công bằng, được hạnh phúc của con người. Nội dung nói về:",
+    "options": [
+      "Tính lịch sử của tôn giáo.",
+      "Tính nhân văn, nhân đạo, hướng thiện của tôn giáo.",
+      "Tính chính trị của tôn giáo.",
+      "Cả ba nội dung trên."
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-073b4622",
+    "question": "Quan điểm của C. Mác, giải quyết vấn đề tôn giáo là:",
+    "options": [
+      "Phê phán lễ nghi tôn giáo.",
+      "Phê phán giáo lý tôn giáo.",
+      "Đấu tranh chống các thành thần.",
+      "Cải tạo xã hội hiện thực."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-b6360a0b",
+    "question": "Tôn giáo mới ra đời ở Việt Nam giai đoạn đầu thế kỷ XX là:",
+    "options": [
+      "Phật giáo.",
+      "Công giáo.",
+      "Tin lành.",
+      "Cao đài."
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-067480cc",
+    "question": "Luôn luôn cảnh giác, kịp thời chống lại những âm mưu và thủ đoạn lợi dụng tôn giáo chống lại sự nghiệp cách mạng… Nội dung chính sách này trên cơ sở:",
+    "options": [
+      "Nguồn gốc tôn giáo.",
+      "Bản chất của tôn giáo.",
+      "Tính chính trị của tôn giáo.",
+      "Tính lịch sử của tôn giáo."
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "exam/mcq/chu_nghia_xa_hoi_khoa_hoc_bo_cau_hoi_trac_nghiem_va_tu_luan.docx",
+    "sourcePage": null
+  },
+  {
+    "id": "ch6-5171ac98",
+    "question": "Theo nghĩa hẹp, Việt Nam có bao nhiêu dân tộc?",
+    "options": [
+      "54",
+      "56",
+      "55",
+      "52"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "ch6-6fb47974",
+    "question": "Theo V.I.Lênin, các xu hướng khách quan của sự phát triển quan hệ dân tộc là",
+    "options": [
+      "xu hướng tách ra và liên minh của các dân tộc",
+      "xu hướng liên minh và bình đẳng của các dân tộc",
+      "xu hướng bình đẳng và tự quyết của các dân tộc",
+      "xu hướng tách ra và tự do của các dân tộc"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 1
+  },
+  {
+    "id": "ch6-8bbac4e1",
+    "question": "Điền vào chỗ trống từ còn thiếu để hoàn chỉnh khái quát Cương lĩnh dân tộc của Lênin: “Các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền ……, liên hiệp công nhân tất cả các dân tộc lại.”",
+    "options": [
+      "độc lập",
+      "hạnh phúc",
+      "tự quyết",
+      "tự do"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "ch6-373d1cfe",
+    "question": "Trong các hình thức cộng đồng người sau đây, hình thức nào là sơ khai nhất?",
+    "options": [
+      "Bộ tộc",
+      "Bộ lạc",
+      "Dân tộc",
+      "Thị tộc"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 2
+  },
+  {
+    "id": "ch6-7bade470",
+    "question": "Hình thức thờ cúng tổ tiên, thờ anh hùng dân tộc được gọi là",
+    "options": [
+      "mê tín",
+      "mê tín dị đoan",
+      "tôn giáo",
+      "tín ngưỡng"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "ch6-21619498",
+    "question": "Về phương diện thế giới quan, các tôn giáo mang thế giới quan",
+    "options": [
+      "duy vật",
+      "duy tâm",
+      "duy lý",
+      "duy nghiệm"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 3
+  },
+  {
+    "id": "ch6-19c7c13c",
+    "question": "Mê tín là",
+    "options": [
+      "niềm tin mê muội, viễn vông, không dựa trên một cơ sở khoa học nào",
+      "một hình thái ý thức xã hội phản ánh một cách hoang đường và hư ảo hiện thực khách quan vào đầu óc của con người",
+      "niềm tin của con người vào các lực lượng xã hội, thần thánh đến mức độ mê muội, cuồng tín, dẫn đến những hành vi cực đoan, sai lệch quá mức",
+      "hệ thống những niềm tin, sự ngưỡng mộ của con người trước các sự vật hiện tượng, lực lượng có tính thần thánh, linh thiêng để cầu mong sự che chở giúp đỡ"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 5
+  },
+  {
+    "id": "ch6-5f424eb5",
+    "question": "Theo quan điểm chính sách tôn giáo của Đảng và Nhà nước Việt Nam hiện nay thì công tác tôn giáo là trách nhiệm của",
+    "options": [
+      "hàng ngũ chức sắc",
+      "hệ thống chính trị",
+      "Đảng Cộng sản",
+      "giáo dân"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "ch6-1d30bd7a",
+    "question": "Chủ nghĩa Mác - Lênin chỉ rõ bản chất của tôn giáo là",
+    "options": [
+      "một hiện tượng xã hội - văn hóa do con người sáng tạo ra",
+      "hệ thống những niềm tin, sự ngưỡng mộ trước các sự vật hiện tượng, lực lượng thần thánh linh thiêng để cầu mong sự che chở, giúp đỡ",
+      "niềm tin của con người vào các lực lượng siêu nhiên, thần thánh đến mức mê muội, cuồng tín",
+      "sự suy đoán, hành động một cách tùy tiện, sai lệch những điều bình thường, chuẩn mực trong cuộc sống"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/Bài kiểm tra trắc nghiệm số 3_ Attempt review.pdf",
+    "sourcePage": 6
+  },
+  {
+    "id": "ch6-136722ce",
+    "question": "Dân tộc theo nghĩa là một cộng đồng chính trị - xã hội, sẽ có các đặc trưng cơ bản nào dưới đây?",
+    "options": [
+      "Có lãnh thổ thống nhất; có chung phương thức sinh hoạt kinh tế",
+      "Có lãnh thổ thống nhất; có chung phương thức sinh hoạt kinh tế; có sự quản lý của một nhà nước",
+      "Có lãnh thổ thống nhất; có chung phương thức sinh hoạt kinh tế; có ngôn ngữ chung của quốc gia",
+      "Có lãnh thổ thống nhất; có chung phương thức sinh hoạt kinh tế; có ngôn ngữ chung của quốc gia; có chung nhà nước; có chung những nét văn hóa, tâm lý dân tộc"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 101
+  },
+  {
+    "id": "ch6-169e65eb",
+    "question": "Trong câu nói sau, dân tộc được hiểu theo nghĩa nào?: “Nước Việt Nam là một, Dân tộc Việt Nam là một. Sông có thể cạn, núi có thể mòn song chân lý ấy không bao giờ thay đổi” (Hồ Chí Minh).",
+    "options": [
+      "Dân tộc hiểu theo nghĩa là quốc gia dân tộc",
+      "Dân tộc hiểu theo nghĩa là tộc người",
+      "Dân tộc hiểu theo nghĩa là dân tộc thiểu số",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 102
+  },
+  {
+    "id": "ch6-b2193c70",
+    "question": "Trong cách diễn đạt sau, dân tộc được hiểu theo nghĩa nào?: “Việt Nam là một quốc gia gồm 54 dân tộc, trong đó dân tộc Kinh (Việt) chiếm đa số”.",
+    "options": [
+      "Dân tộc hiểu theo nghĩa là quốc gia dân tộc",
+      "Dân tộc hiểu theo nghĩa là tộc người",
+      "Dân tộc hiểu theo nghĩa là dân tộc thiểu số",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 102
+  },
+  {
+    "id": "ch6-995096b7",
+    "question": "Các hình thức cộng đồng người tồn tại trước dân tộc là gì?",
+    "options": [
+      "Thị tộc và bộ lạc",
+      "Bộ lạc và bộ tộc",
+      "Bộ tộc và liên minh bộ tộc",
+      "Thị tộc, bộ lạc, bộ tộc"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 102
+  },
+  {
+    "id": "ch6-438a4a2a",
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin đâu là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc?",
+    "options": [
+      "Sự biến đổi của phương thức sản xuất",
+      "Sự biến đổi của quan hệ sản xuất",
+      "Sự biến đổi của kiến trúc thượng tầng",
+      "Sự biến đổi của khoa học, kỹ thuật"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 102
+  },
+  {
+    "id": "ch6-5598cd8e",
+    "question": "Ở phương Tây, dân tộc xuất hiện gắn với phương thức sản xuất nào?",
+    "options": [
+      "Phương thức sản xuất chiếm hữu nô lệ",
+      "Phương thức sản xuất phong kiến",
+      "Phương thức sản xuất tư bản chủ nghĩa",
+      "Phương thức sản xuất cộng sản chủ nghĩa"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 103
+  },
+  {
+    "id": "ch6-5990c3d1",
+    "question": "Ở Phương Đông, dân tộc được hình thành dựa trên cơ sở nào?",
+    "options": [
+      "Nhu cầu trị thủy của phương thức sản xuất nông nghiệp lúa nước",
+      "Nhu cầu có kết để chống giặc ngoại xâm",
+      "Nhu cầu có kết để chinh phục tự nhiên",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 103
+  },
+  {
+    "id": "ch6-b449a914",
+    "question": "Cơ sở quan trọng nhất để liên kết các bộ phận, các thành viên của dân tộc, tạo nên nền tảng vững chắc cho sự tồn tại và phát triển dân tộc là gì?",
+    "options": [
+      "Sự phát triển của phương thức sinh hoạt kinh tế",
+      "Sự ổn định về lãnh thổ",
+      "Sự quản lý của một nhà nước thống nhất",
+      "Sử dụng chung ngôn ngữ của quốc gia"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 103
+  },
+  {
+    "id": "ch6-0a1061ec",
+    "question": "Nếu hiểu dân tộc theo nghĩa là tộc người (Ethnies), thì tiêu chí nào được xem là quan trọng nhất để xác định một thành viên nào đó thuộc về một tộc người nhất định?",
+    "options": [
+      "Có chung những nét đặc sắc về văn hóa",
+      "Có chung một phương thức sản xuất",
+      "Có chung ngôn ngữ",
+      "Có ý thức tự giác tộc người"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 103
+  },
+  {
+    "id": "ch6-35a604f5",
+    "question": "Trong các xu hướng khách quan của dân tộc, theo V.I. Lênin xu hướng nào dưới đây thể hiện rõ nét trong giai đoạn đầu của chủ nghĩa tư bản?",
+    "options": [
+      "Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập",
+      "Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên kết lại với nhau",
+      "Đấu tranh thoát khỏi sự kỳ thị dân tộc, phân biệt chủng tộc",
+      "Đấu tranh để thoát khỏi tình trạng bị đồng hóa văn hóa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 104
+  },
+  {
+    "id": "ch6-70ad7153",
+    "question": "Trong các xu hướng khách quan của dân tộc, theo V.I. Lênin xu hướng nào dưới đây thể hiện nổi bật trong giai đoạn đế quốc chủ nghĩa?",
+    "options": [
+      "Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập",
+      "Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau",
+      "Đấu tranh thoát khỏi sự kỳ thị dân tộc, phân biệt chủng tộc",
+      "Đấu tranh để thoát khỏi tình trạng bị đồng hóa văn hóa"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 104
+  },
+  {
+    "id": "ch6-71217886",
+    "question": "Đâu là nội dung cương lĩnh dân tộc của chủ nghĩa Mác - Lênin?",
+    "options": [
+      "Các dân tộc hoàn toàn bình đẳng; các dân tộc được quyền tự quyết; liên hiệp công nhân tất cả các dân tộc lại",
+      "Các dân tộc đoàn kết, bình đẳng và liên hiệp công nhân tất cả các dân tộc lại",
+      "Vô sản các nước, và các dân tộc bị áp bức đoàn kết lại",
+      "Các dân tộc bình đẳng, đoàn kết, tương trợ giúp đỡ nhau cùng phát triển"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 104
+  },
+  {
+    "id": "ch6-e041a7ae",
+    "question": "Trong các nội dung của cương lĩnh dân tộc của chủ nghĩa Mác - Lênin, nội dung nào giữ vai trò quyết định nhất?",
+    "options": [
+      "Các dân tộc được quyền tự quyết",
+      "Các dân tộc hoàn toàn bình đẳng",
+      "Liên hiệp công nhân tất cả các dân tộc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 105
+  },
+  {
+    "id": "ch6-4d82e980",
+    "question": "Theo cương lĩnh dân tộc của chủ nghĩa Mác - Lênin, nội dung nào là cơ sở để thực hiện quyền dân tộc tự quyết; xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc?",
+    "options": [
+      "Các dân tộc hoàn toàn bình đẳng",
+      "Các dân tộc được quyền tự quyết",
+      "Liên hiệp công nhân tất cả các dân tộc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 105
+  },
+  {
+    "id": "ch6-5da2bd36",
+    "question": "Nội dung nào được xem là cơ bản nhất, tiên quyết nhất của quyền dân tộc tự quyết?",
+    "options": [
+      "Tự quyết về kinh tế",
+      "Tự quyết về chính trị",
+      "Tự quyết về văn hóa",
+      "Tự quyết về lãnh thổ"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 105
+  },
+  {
+    "id": "ch6-58184cc3",
+    "question": "Theo chủ nghĩa Mác - Lênin, vấn đề giai cấp và vấn đề dân tộc có mối quan hệ như thế nào?",
+    "options": [
+      "Hai vấn đề này xuất hiện đồng thời với nhau",
+      "Dân tộc có trước, giai cấp có sau",
+      "Giai cấp có trước, dân tộc có sau",
+      "Giai cấp có trước, dân tộc có sau và chúng tác động biện chứng với nhau"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 106
+  },
+  {
+    "id": "ch6-3ddf0c37",
+    "question": "Chủ nghĩa Mác - Lênin nhìn nhận vấn đề dân tộc như thế nào?",
+    "options": [
+      "Đặt vấn đề dân tộc trong quỹ đạo của cách mạng vô sản",
+      "Đặt vấn đề giai cấp lên hàng đầu, ít chú ý vấn đề dân tộc",
+      "Chỉ quan tâm giải phóng giai cấp, không quan trọng vấn đề dân tộc",
+      "Chỉ quan tâm vấn đề dân tộc, coi nhẹ vấn đề đấu tranh giai cấp"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 106
+  },
+  {
+    "id": "ch6-b69505d0",
+    "question": "Trong một quốc gia đa dân tộc, điều quan trọng nhất cần thực hiện để có sự bình đẳng dân tộc là gì?",
+    "options": [
+      "Xóa bỏ sự chênh lệch kinh tế - xã hội giữa các dân tộc",
+      "Giữ gìn, phát huy các giá trị văn hóa của các dân tộc",
+      "Bảo vệ quyền và lợi ích của các dân tộc thiểu số",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 106
+  },
+  {
+    "id": "ch6-410704e6",
+    "question": "Trong thời đại đế quốc chủ nghĩa, cách mạng vô sản và cách mạng giải phóng dân tộc có kẻ thù chung là gì?",
+    "options": [
+      "Chủ nghĩa đế quốc",
+      "Chế độ phong kiến",
+      "Chế độ làm thuê",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 106
+  },
+  {
+    "id": "ch6-bd5ca496",
+    "question": "Vì sao V.I. Lênin kêu gọi phải liên hiệp công nhân các dân tộc bị áp bức lại với nhau?",
+    "options": [
+      "Để tạo ra sức mạnh chống chủ nghĩa đế quốc",
+      "Để tạo ra sức mạnh xây dựng chủ nghĩa xã hội",
+      "Để tạo ra sức mạnh bảo vệ chủ nghĩa xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 107
+  },
+  {
+    "id": "ch6-96b805b4",
+    "question": "Để thực hiện quyền dân tộc tự quyết, chủ nghĩa Mác - Lênin đưa ra các yêu cầu gì?",
+    "options": [
+      "Bảo đảm lợi ích của giai cấp công nhân và nhân dân lao động",
+      "Chống phong trào tự quyết giả hiệu, vì lợi ích của một thiểu số nào đó",
+      "Đảng Cộng sản phải đứng vững trên lập trường của giai cấp công nhân",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 107
+  },
+  {
+    "id": "ch6-65778b1f",
+    "question": "Trong một quốc gia đa dân tộc, dưới chế độ áp bức, bóc lột, các dân tộc thiểu số thường đối mặt với vấn đề nào sau đây?",
+    "options": [
+      "Sự áp bức và phân biệt đối xử",
+      "Sự thiếu hụt về tài nguyên và cơ hội",
+      "Sự kỳ thị và phân biệt chủng tộc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 107
+  },
+  {
+    "id": "ch6-3d6a5297",
+    "question": "Dân tộc nào chiếm đa số trong dân cư ở Việt Nam?",
+    "options": [
+      "Dân tộc Việt (Kinh)",
+      "Dân tộc Tày",
+      "Dân tộc H'Mông",
+      "Dân tộc Pa Kô"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 107
+  },
+  {
+    "id": "ch6-d5505317",
+    "question": "Tỉnh nào có tỷ lệ dân tộc thiểu số cao nhất ở Việt Nam?",
+    "options": [
+      "Sơn La",
+      "Hà Giang",
+      "Lào Cai",
+      "Điện Biên"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 108
+  },
+  {
+    "id": "ch6-9f4cc66f",
+    "question": "Các dân tộc thiểu số ở Việt Nam thường tập trung cư trú ở đâu?",
+    "options": [
+      "Các tỉnh miền núi, vùng biên giới",
+      "Các tỉnh miền Trung",
+      "Các tỉnh miền Tây Nam bộ",
+      "Các tỉnh miền Đông Nam bộ"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 108
+  },
+  {
+    "id": "ch6-0ffcb16a",
+    "question": "Dân tộc ở Việt Nam có đặc điểm nào dưới đây?",
+    "options": [
+      "Có sự đa dạng về dân tộc",
+      "Có truyền thống đoàn kết, yêu nước",
+      "Có sự chênh lệch trong phát triển kinh tế - xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 108
+  },
+  {
+    "id": "ch6-cb601f3a",
+    "question": "Truyền thống của các dân tộc ở Việt Nam là gì?",
+    "options": [
+      "Tôn trọng và đoàn kết giữa các dân tộc",
+      "Luôn có sự phân biệt và kỳ thị dân tộc",
+      "Tự trị, biệt lập với nhau",
+      "Thống nhất trong đa dạng"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 109
+  },
+  {
+    "id": "ch6-39bedf7d",
+    "question": "Đâu không phải là đặc điểm quan hệ dân tộc ở Việt Nam?",
+    "options": [
+      "Đoàn kết, tương trợ lẫn nhau",
+      "Luôn có xung đột dân tộc",
+      "Kỳ thị dân tộc",
+      "Cả B & C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 109
+  },
+  {
+    "id": "ch6-d1352cce",
+    "question": "Ở Việt Nam, khái niệm “đồng bào dân tộc” thường dùng để chỉ đối tượng nào?",
+    "options": [
+      "Các dân tộc thiểu số",
+      "Dân tộc đa số",
+      "Các dân tộc ở Tây Nguyên",
+      "Các dân tộc ở vùng biên giới"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 109
+  },
+  {
+    "id": "ch6-3d057440",
+    "question": "Đặc điểm văn hóa nổi bật của các dân tộc ở Việt Nam là gì?",
+    "options": [
+      "Có sự đa dạng trong thống nhất",
+      "Có sự phong phú về ngôn ngữ và lễ hội văn hóa",
+      "Có sự đa dạng tín ngưỡng, tôn giáo",
+      "Có sự giao lưu, học hỏi lẫn nhau"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 109
+  },
+  {
+    "id": "ch6-2620cd08",
+    "question": "Các thế lực thù địch thường lợi dụng vấn đề dân tộc ở Việt Nam nhằm mục đích gì?",
+    "options": [
+      "Phá hoại kinh tế của các dân tộc",
+      "Phá hoại khối đoàn kết giữa các dân tộc",
+      "Thúc đẩy dân chủ cho các dân tộc",
+      "Phá hoại bản sắc văn hóa dân tộc"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 109
+  },
+  {
+    "id": "ch6-07c1d674",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Vấn đề dân tộc và đoàn kết dân tộc là vấn đề (...) cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay của cách mạng Việt Nam”.",
+    "options": [
+      "Chiến lược",
+      "Sách lược",
+      "Quốc kế dân sinh",
+      "Cách mạng"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 110
+  },
+  {
+    "id": "ch6-d3455998",
+    "question": "Quan điểm của Đảng Cộng sản Việt Nam về vấn đề dân tộc là gì?",
+    "options": [
+      "Các dân tộc ở Việt Nam bình đẳng, đoàn kết, tương trợ, giúp nhau cùng phát triển",
+      "Các dân tộc ở Việt Nam được xóa đói, giảm nghèo",
+      "Các dân tộc ở Việt Nam được sự quan tâm hỗ trợ của Nhà nước",
+      "Các dân tộc ở Việt Nam được quan tâm bồi dưỡng văn hóa"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 110
+  },
+  {
+    "id": "ch6-e1caeebb",
+    "question": "Hãy chọn phương án đúng để điền vào chỗ trống (...): “Công tác dân tộc và thực hiện chính sách dân tộc là nhiệm vụ của toàn Đảng, toàn dân, toàn quân, của các cấp, các ngành, của toàn bộ (...)”.",
+    "options": [
+      "Hệ thống chính trị",
+      "Người dân Việt Nam",
+      "Đảng viên",
+      "Cán bộ, đảng viên"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 110
+  },
+  {
+    "id": "ch6-1bd271aa",
+    "question": "Nhiệm vụ trọng tâm trong thực hiện chính sách dân tộc ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Khắc phục khoảng cách chênh lệch giữa các dân tộc",
+      "Thực hiện công bằng xã hội",
+      "Giữ gìn, phát huy giá trị văn hóa truyền thống các dân tộc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 110
+  },
+  {
+    "id": "ch6-1d4ac8aa",
+    "question": "Yêu cầu đặt ra đối với chính sách dân tộc ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Phải chú trọng toàn diện về kinh tế, chính trị, văn hóa, an ninh, quốc phòng",
+      "Phải chú trọng tính đặc thù của các vùng dân tộc thiểu số",
+      "Phải có sự ưu tiên, trọng tâm, trọng điểm",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 111
+  },
+  {
+    "id": "ch6-a6422a91",
+    "question": "Điều quan trọng nhất để khắc phục khoảng cách chênh lệch giữa các dân tộc ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Phát huy tiềm năng, thế mạnh của từng vùng",
+      "Có sự hỗ trợ từ trung ương và các địa phương",
+      "Phát huy nội lực của mỗi dân tộc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 111
+  },
+  {
+    "id": "ch6-a0c5cf21",
+    "question": "Mục tiêu chung để đoàn kết các dân tộc ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Xây dựng nước Việt Nam dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+      "Xây dựng nước Việt Nam hòa bình, thống nhất",
+      "Xây dựng nước Việt Nam độc lập và tự chủ",
+      "Xây dựng nước Việt Nam hiện đại, nghĩa tình"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 111
+  },
+  {
+    "id": "ch6-5c87be0a",
+    "question": "Theo chủ nghĩa Mác - Lênin, bản chất của tôn giáo là gì?",
+    "options": [
+      "Là một tồn tại xã hội",
+      "Là một hình thái ý thức xã hội",
+      "Là một hình thái ý thức xã hội, phản ánh hư ảo hiện thực khách quan",
+      "Là một kiến trúc thượng tầng"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 112
+  },
+  {
+    "id": "ch6-fe3616bf",
+    "question": "Điểm giống nhau giữa tôn giáo và tín ngưỡng là gì?",
+    "options": [
+      "Đều thể hiện niềm tin vào các lực lượng siêu nhiên",
+      "Có đông đảo tín đồ, người tin theo",
+      "Có sức ảnh hưởng to lớn đến quần chúng",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 112
+  },
+  {
+    "id": "ch6-c749ff8a",
+    "question": "Niềm tin vào các hiện tượng, thế lực siêu nhiên một cách mê muội, viễn vông, gây hậu quả tiêu cực được phản ánh qua khái niệm nào dưới đây?",
+    "options": [
+      "Tôn giáo",
+      "Tín ngưỡng",
+      "Mê tín",
+      "Tất cả A, B, C"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 112
+  },
+  {
+    "id": "ch6-ff48e665",
+    "question": "Nguyên nhân nào mà người nguyên thủy đã nảy sinh niềm tin tôn giáo?",
+    "options": [
+      "Do trình độ của lực lượng sản xuất còn thấp kém",
+      "Do nhận thức hạn chế về thế giới",
+      "Do sợ hãi trước thế giới",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 112
+  },
+  {
+    "id": "ch6-c5023ed7",
+    "question": "Tôn giáo có những tính chất nào dưới đây?",
+    "options": [
+      "Tính lịch sử",
+      "Tính quần chúng",
+      "Tính chính trị",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 113
+  },
+  {
+    "id": "ch6-c1e496bb",
+    "question": "Tôn giáo mang tính lịch sử có thể hiểu như thế nào?",
+    "options": [
+      "Tôn giáo tồn tại và biến đổi cùng với sự tồn tại và biến đổi của thời đại",
+      "Tôn giáo là hiện tượng tồn tại lâu dài trong lịch sử",
+      "Có con người là có tôn giáo",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 113
+  },
+  {
+    "id": "ch6-d240183e",
+    "question": "Theo chủ nghĩa Mác - Lênin, tôn giáo có thể mất đi hay không?",
+    "options": [
+      "Có thể mất đi",
+      "Không bao giờ mất"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 114
+  },
+  {
+    "id": "ch6-7d76760b",
+    "question": "Tôn giáo có tính quần chúng biểu hiện như thế nào?",
+    "options": [
+      "Tín đồ tôn giáo luôn chiếm tỉ lệ khá đông trong dân số thế giới",
+      "Tôn giáo thu hút đông đảo nhân dân lao động tham gia",
+      "Hầu như quốc gia, dân tộc nào cũng có tôn giáo",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 114
+  },
+  {
+    "id": "ch6-48a5c159",
+    "question": "Tôn giáo có tính chính trị được biểu hiện ra như thế nào?",
+    "options": [
+      "Tôn giáo bị chính trị chi phối, lợi dụng",
+      "Tôn giáo thường bị giai cấp thống trị cấm đoán",
+      "Tôn giáo luôn thống trị nhà nước",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 114
+  },
+  {
+    "id": "ch6-09d40b5d",
+    "question": "Nhận định nào sau đây về tôn giáo là đúng nhất?",
+    "options": [
+      "Có tôn giáo là có con người",
+      "Có con người là có tôn giáo",
+      "Tôn giáo là một hiện tượng lịch sử",
+      "Tôn giáo là một hiện tượng mê tín dị đoan"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 114
+  },
+  {
+    "id": "ch6-9805cb56",
+    "question": "Theo chủ nghĩa Mác - Lênin, trong chủ nghĩa xã hội tôn giáo có còn tồn tại hay không?",
+    "options": [
+      "Vẫn còn tồn tại",
+      "Không còn tồn tại",
+      "Chủ nghĩa Mác - Lênin không đề cập đến vấn đề này"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 114
+  },
+  {
+    "id": "ch6-6bf982cf",
+    "question": "Theo chủ nghĩa Mác - Lênin, để khắc phục những ảnh hưởng tiêu cực của tôn giáo trong đời sống xã hội cần phải làm gì?",
+    "options": [
+      "Cấm đoán tôn giáo",
+      "Cải tạo xã hội cũ, xây dựng xã hội mới",
+      "Ban hành luật pháp nghiêm minh",
+      "Tuyên truyền chủ nghĩa vô thần"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 115
+  },
+  {
+    "id": "ch6-b295dbd6",
+    "question": "Theo chủ nghĩa Mác - Lênin, trong quá trình xây dựng chủ nghĩa xã hội, nguyên tắc cần thực hiện trong giải quyết vấn đề tôn giáo là gì?",
+    "options": [
+      "Tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của công dân",
+      "Thực hiện chính sách đoàn kết tôn giáo",
+      "Phân biệt rõ mặt chính trị và tư tưởng của tôn giáo",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 115
+  },
+  {
+    "id": "ch6-e8152774",
+    "question": "Mặt chính trị của tôn giáo phản ánh mâu thuẫn nào dưới đây?",
+    "options": [
+      "Mâu thuẫn đối kháng về lợi ích giữa các tôn giáo",
+      "Mâu thuẫn đối kháng giữa một bên là thế lực thù địch lợi dụng tôn giáo chống lại chủ nghĩa xã hội và bên kia là lực lượng của chủ nghĩa xã hội",
+      "Mâu thuẫn giữa thế giới quan giữa hữu thần và vô thần",
+      "Tất cả A, B, C"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 115
+  },
+  {
+    "id": "ch6-2b0894e2",
+    "question": "Mặt tư tưởng của tôn giáo phản ánh mâu thuẫn nào dưới đây?",
+    "options": [
+      "Mâu thuẫn đối kháng lợi ích giữa các thế lực lợi dụng tôn giáo chống lại chủ nghĩa xã hội",
+      "Mâu thuẫn không đối kháng, là sự khác biệt về nhận thức, tư tưởng giữa những người theo hoặc ko theo tôn giáo, giữa những người theo tôn giáo khác nhau",
+      "Mâu thuẫn bên trong và bên ngoài của mỗi tôn giáo",
+      "Mâu thuẫn giữa tôn giáo và nhà nước"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 115
+  },
+  {
+    "id": "ch6-fe496d30",
+    "question": "Vì sao cần có quan điểm lịch sử cụ thể khi giải quyết các vấn đề liên quan đến tôn giáo?",
+    "options": [
+      "Vì ở những thời kỳ lịch sử khác nhau, tôn giáo có vị trí, vai trò khác nhau",
+      "Vì quan điểm, thái độ của giáo hội, giáo sĩ, giáo dân về các lĩnh vực của đời sống chính trị - xã hội luôn có sự khác nhau",
+      "Vì tôn giáo luôn biến đổi theo lịch sử",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 116
+  },
+  {
+    "id": "ch6-3b8726ec",
+    "question": "Đâu là đặc điểm của đời sống tôn giáo ở Việt Nam?",
+    "options": [
+      "Đa dạng tôn giáo",
+      "Tôn giáo tồn tại hòa bình, không có chiến tranh tôn giáo",
+      "Tín đồ phần lớn là nhân dân lao động, có lòng yêu nước",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 116
+  },
+  {
+    "id": "ch6-d9466154",
+    "question": "Tôn giáo nào dưới đây được xem là tôn giáo nội sinh ở Việt Nam?",
+    "options": [
+      "Công giáo",
+      "Tin Lành",
+      "Hòa Hảo",
+      "Phật giáo"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 116
+  },
+  {
+    "id": "ch6-3418c85a",
+    "question": "Tôn giáo nào dưới đây là tôn giáo ngoại nhập vào Việt Nam?",
+    "options": [
+      "Công giáo",
+      "Tin Lành",
+      "Hồi giáo",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 116
+  },
+  {
+    "id": "ch6-4413319c",
+    "question": "Đường lối hành đạo: “Đạo pháp - dân tộc - chủ nghĩa xã hội” là của tổ chức tôn giáo nào?",
+    "options": [
+      "Giáo hội Phật giáo Việt Nam",
+      "Giáo hội Công giáo Việt Nam",
+      "Hội Truyền giáo Cơ đốc Việt Nam",
+      "Hội thánh Cao Đài Tây Ninh"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 117
+  },
+  {
+    "id": "ch6-6cc57133",
+    "question": "Ở Việt Nam hiện nay, số lượng tín đồ tôn giáo nào là đông nhất?",
+    "options": [
+      "Công giáo",
+      "Tin Lành",
+      "Phật giáo",
+      "Hồi giáo"
+    ],
+    "answer": 2,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 117
+  },
+  {
+    "id": "ch6-ebae4590",
+    "question": "Tính đến năm 2023, số lượng tín đồ các tôn giáo ở Việt Nam là khoảng bao nhiêu?",
+    "options": [
+      "Khoảng 20 triệu tín đồ",
+      "Khoảng 23 triệu tín đồ",
+      "Khoảng 25 triệu tín đồ",
+      "Khoảng 26,5 triệu tín đồ"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 117
+  },
+  {
+    "id": "ch6-c7a5568f",
+    "question": "Đâu là quan điểm của Đảng Cộng sản về tôn giáo?",
+    "options": [
+      "Tôn giáo sẽ tồn tại cùng dân tộc trong quá trình xây dựng chủ nghĩa xã hội",
+      "Tín ngưỡng, tôn giáo là nhu cầu tinh thần của một bộ phận nhân dân",
+      "Đạo đức tôn giáo có nhiều điều phù hợp với công cuộc xây dựng xã hội mới",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 117
+  },
+  {
+    "id": "ch6-710c93a5",
+    "question": "Chính sách về tôn giáo, tín ngưỡng của Đảng và Nhà nước Việt Nam hiện nay là gì?",
+    "options": [
+      "Thực hiện chính sách tôn trọng và bảo đảm tự do tín ngưỡng, tôn giáo",
+      "Thực hiện nhất quán chính sách đại đoàn kết toàn dân tộc, đoàn kết tôn giáo",
+      "Giữ gìn và phát huy những giá trị tích cực của truyền thống thờ cúng tổ tiên, truyền thống tôn vinh những người có công với Tổ quốc và nhân dân",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 118
+  },
+  {
+    "id": "ch6-5686cc58",
+    "question": "Về vấn đề theo đạo và truyền đạo, chính sách của Đảng và Nhà nước Việt Nam như thế nào?",
+    "options": [
+      "Được tự do hành đạo tại gia đình; tại cơ sở thờ tự theo quy định của pháp luật",
+      "Các tổ chức tôn giáo hợp pháp sẽ được pháp luật bảo hộ; được hoạt động tôn giáo; mở trường đào tạo chức sắc, nhà tu hành",
+      "Nghiêm cấm truyền đạo trái pháp luật",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 118
+  },
+  {
+    "id": "ch6-e84e658b",
+    "question": "Đảng và Nhà nước Việt Nam nghiêm cấm hành vi nào dưới đây?",
+    "options": [
+      "Phân biệt đối xử với công dân vì lý do tín ngưỡng, tôn giáo",
+      "Lợi dụng tín ngưỡng, tôn giáo để hoạt động mê tín dị đoan",
+      "Dùng tôn giáo để kích động chia rẽ nhân dân, chia rẽ các dân tộc, gây rối, xâm phạm an ninh quốc gia",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 118
+  },
+  {
+    "id": "ch6-d7237573",
+    "question": "Đặc điểm mối quan hệ dân tộc và tôn giáo ở Việt Nam là gì?",
+    "options": [
+      "Dân tộc và tôn giáo có mối quan hệ mật thiết với nhau",
+      "Được củng cố trên cơ sở ý thức chung về cội nguồn",
+      "Được củng cố trên cơ sở ý thức chung về một quốc gia dân tộc",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 119
+  },
+  {
+    "id": "ch6-b5f622fd",
+    "question": "Vấn đề dân tộc và tôn giáo có đặc điểm nào dưới đây?",
+    "options": [
+      "Là những vấn đề nhạy cảm, phức tạp",
+      "Các thế lực thù địch thường lợi dụng để chống phá",
+      "Mối quan hệ dân tộc và tôn giáo ảnh hưởng rất lớn đến ổn định chính trị - xã hội",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 119
+  },
+  {
+    "id": "ch6-0c2e9d3c",
+    "question": "Tín ngưỡng nào dưới đây mang tính phổ biến của các dân tộc ở Việt Nam?",
+    "options": [
+      "Tín ngưỡng tôtem",
+      "Tín ngưỡng thờ cúng tổ tiên",
+      "Tín ngưỡng thờ Mẫu",
+      "Ma thuật"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 119
+  },
+  {
+    "id": "ch6-34a16f74",
+    "question": "Tín ngưỡng thờ cúng tổ tiên có ý nghĩa gì đối với dân tộc Việt Nam?",
+    "options": [
+      "Giáo dục lòng biết ơn",
+      "Kết nối các thế hệ",
+      "Kết nối các thành viên trong gia đình, dòng họ",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 119
+  },
+  {
+    "id": "ch6-5917c1c9",
+    "question": "Tín ngưỡng thờ cúng những người có công với làng, với nước thể hiện đạo lý gì của người Việt Nam?",
+    "options": [
+      "Uống nước nhớ nguồn",
+      "Lòng tự hào dân tộc",
+      "Đoàn kết cộng đồng",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 120
+  },
+  {
+    "id": "ch6-e19c11bf",
+    "question": "Các tôn giáo bên ngoài khi du nhập vào Việt Nam đều có đặc điểm gì dưới đây?",
+    "options": [
+      "Phải biến đổi để thích nghi với văn hóa Việt Nam",
+      "Văn hóa Việt Nam phải biến đổi để thích nghi với tôn giáo ngoại nhập",
+      "Rất hấp dẫn dân tộc Việt Nam ngay từ đầu",
+      "Tất cả A, B, C"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 120
+  },
+  {
+    "id": "ch6-e553def8",
+    "question": "Trong quá trình đổi mới, hội nhập quốc tế, Việt Nam xuất hiện các hiện tượng tôn giáo mới; dưới đây tôn giáo nào được xếp vào tôn giáo mới?",
+    "options": [
+      "Long Hoa Di Lặc",
+      "Tin Lành Vàng Chứ",
+      "Thanh Hải vô thượng sư",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 120
+  },
+  {
+    "id": "ch6-f45eb7a8",
+    "question": "Các tôn giáo mới nào dưới đây được xếp vào tôn giáo bất hợp pháp ở Việt Nam?",
+    "options": [
+      "Đạo Hà Mòn ở Tây Nguyên",
+      "Đạo Tin Lành ở Tây Nguyên",
+      "Tin Lành Vàng Chứ",
+      "Thanh Hải vô thượng sư"
+    ],
+    "answer": 0,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 120
+  },
+  {
+    "id": "ch6-2eaca335",
+    "question": "Luật Tín ngưỡng, tôn giáo ở Việt Nam được Quốc hội nước Cộng hòa Xã hội Chủ nghĩa Việt Nam thông qua vào thời gian nào?",
+    "options": [
+      "Năm 2004",
+      "Năm 2016",
+      "Năm 2023",
+      "Tất cả A, B, C đều sai"
+    ],
+    "answer": 1,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 121
+  },
+  {
+    "id": "ch6-a88ccb29",
+    "question": "Định hướng của Đảng và Nhà nước Việt Nam trong giải quyết mối quan hệ giữa dân tộc và tôn giáo là gì?",
+    "options": [
+      "Tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo",
+      "Củng cố khối đại đoàn kết dân tộc và đoàn kết tôn giáo",
+      "Kiên quyết đấu tranh chống các thế lực lợi dụng vấn đề dân tộc và tôn giáo",
+      "Tất cả A, B, C"
+    ],
+    "answer": 3,
+    "needsReview": false,
+    "chapter": 6,
+    "set": "Chương 6: Vấn đề dân tộc và tôn giáo",
+    "sourceFile": "quiz/ussh_mcq.pdf",
+    "sourcePage": 121
+  }
+]

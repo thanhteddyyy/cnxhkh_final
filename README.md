@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ôn thi CNXHKH — Quiz Web
 
-## Getting Started
+Ứng dụng web luyện trắc nghiệm tĩnh phục vụ ôn thi cuối kỳ môn **Chủ nghĩa xã hội khoa học (CNXHKH)**, được xây dựng bằng [Next.js](https://nextjs.org) (16.5.3), React 19, Tailwind CSS 4 và TypeScript.
 
-First, run the development server:
+Dữ liệu câu hỏi được đóng gói sẵn trong thư mục `data/` (`chapters/` và `exams/`), không cần đăng nhập, không cần cơ sở dữ liệu hay cấu hình biến môi trường. Các câu làm sai và cấu hình làm bài được lưu trực tiếp trên `localStorage` của trình duyệt.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Yêu cầu hệ thống
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- [Node.js](https://nodejs.org/) phiên bản **20 trở lên**
+- `npm` (đi kèm với Node.js)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Cách chạy web trên máy (Local)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Mở terminal và di chuyển vào thư mục `quiz-web`:
 
-## Learn More
+   ```bash
+   cd quiz-web
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. Cài đặt các thư viện phụ thuộc (chỉ cần chạy lần đầu hoặc khi `package.json` thay đổi):
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. Khởi chạy server phát triển (development):
 
-## Deploy on Vercel
+   ```bash
+   npm run dev
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. Mở trình duyệt và truy cập địa chỉ:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   [http://localhost:3000](http://localhost:3000)
+
+## Các lệnh khác
+
+- **Build và chạy bản production trên local:**
+
+  ```bash
+  npm run build
+  npm run start
+  ```
+
+- **Kiểm tra lỗi lint:**
+
+  ```bash
+  npm run lint
+  ```
