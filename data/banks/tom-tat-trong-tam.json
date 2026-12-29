@@ -9,6 +9,7 @@
       "Lao động nông nghiệp theo mùa vụ, tự cung tự cấp và phụ thuộc vào tự nhiên"
     ],
     "answer": 1,
+    "explanation": "Xét về phương thức lao động, giai cấp công nhân vận hành công cụ máy móc hiện đại theo phương thức công nghiệp, là sản phẩm trực tiếp của nền đại công nghiệp.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -25,6 +26,7 @@
       "Thay đổi ngẫu nhiên, không tuân theo quy luật khách quan"
     ],
     "answer": 2,
+    "explanation": "Nền đại công nghiệp ngày càng hiện đại với dây chuyền liên hoàn và phân công lao động sâu sắc khiến tính chất xã hội hóa lao động của giai cấp công nhân ngày càng cao.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -41,6 +43,7 @@
       "Độc lập về kinh tế, không chịu sự chi phối của quan hệ sản xuất tư bản chủ nghĩa"
     ],
     "answer": 0,
+    "explanation": "Trong chủ nghĩa tư bản, giai cấp công nhân không sở hữu tư liệu sản xuất chủ yếu nên phải bán sức lao động; cần phân biệt điều này với chế độ công hữu của chủ nghĩa xã hội.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -57,6 +60,7 @@
       "Trình độ phát triển của các tổ chức phi chính phủ"
     ],
     "answer": 2,
+    "explanation": "Sự ra đời và lãnh đạo của Đảng Cộng sản là nhân tố chủ quan quan trọng nhất giúp giai cấp công nhân tự giác thực hiện thắng lợi sứ mệnh lịch sử của mình.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -73,6 +77,7 @@
       "Phong trào công nhân với chủ nghĩa xã hội không tưởng"
     ],
     "answer": 1,
+    "explanation": "Theo quy luật phổ biến do V.I. Lênin tổng kết, Đảng Cộng sản hình thành từ sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào công nhân.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -89,6 +94,7 @@
       "Phong trào yêu nước"
     ],
     "answer": 3,
+    "explanation": "Tại một nước thuộc địa nửa phong kiến như Việt Nam, Đảng Cộng sản Việt Nam ra đời là sự kết hợp của chủ nghĩa Mác - Lênin, phong trào công nhân và phong trào yêu nước.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -105,6 +111,7 @@
       "Tách rời hoàn toàn khỏi sản xuất công nghiệp và khoa học"
     ],
     "answer": 0,
+    "explanation": "Dưới tác động của cách mạng khoa học - công nghệ và kinh tế tri thức, giai cấp công nhân hiện đại nổi bật với xu hướng trí tuệ hóa tăng nhanh và trung lưu hóa gia tăng.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -121,6 +128,7 @@
       "Xu hướng xóa bỏ hoàn toàn quan hệ làm thuê"
     ],
     "answer": 2,
+    "explanation": "Cổ phần hóa cho phép công nhân mua cổ phiếu và cải thiện mức sống, tạo nên xu hướng trung lưu hóa; tuy nhiên về bản chất họ vẫn là người làm thuê.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -137,6 +145,7 @@
       "Ra đời trước giai cấp tư sản dân tộc vào đầu thế kỷ XX"
     ],
     "answer": 3,
+    "explanation": "Khác với phương Tây nơi giai cấp công nhân ra đời sau tư sản, công nhân Việt Nam xuất hiện vào đầu thế kỷ XX do khai thác thuộc địa, trước giai cấp tư sản dân tộc.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -153,6 +162,7 @@
       "Xuất thân chủ yếu từ trí thức phong kiến, đối kháng với quân đội phát xít"
     ],
     "answer": 1,
+    "explanation": "Trước năm 1945, phần lớn công nhân Việt Nam xuất thân từ nông dân bị bần cùng hóa và chịu sự bóc lột trực tiếp, đối kháng gay gắt với thực dân Pháp.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -169,6 +179,7 @@
       "Tập trung phát triển độc lập ngoài sự lãnh đạo của Đảng"
     ],
     "answer": 0,
+    "explanation": "Ở Việt Nam hiện nay, nội dung kinh tế trọng tâm trong sứ mệnh lịch sử của giai cấp công nhân là đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa đất nước.",
     "needsReview": false,
     "chapter": 2,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -185,6 +196,7 @@
       "Chế độ sở hữu tư nhân cá thể giữ vai trò thống trị duy nhất"
     ],
     "answer": 1,
+    "explanation": "Về mặt kinh tế, chủ nghĩa xã hội xác lập chế độ công hữu về những tư liệu sản xuất chủ yếu, thay thế chế độ tư hữu tư bản chủ nghĩa.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -201,6 +213,7 @@
       "Liên minh giữa giai cấp tư sản và nông dân"
     ],
     "answer": 2,
+    "explanation": "Nhà nước và nền dân chủ xã hội chủ nghĩa trong thời kỳ quá độ mang bản chất chính trị của giai cấp công nhân, đại biểu cho lợi ích nhân dân lao động.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -217,6 +230,7 @@
       "Các học thuyết duy tâm tôn giáo"
     ],
     "answer": 0,
+    "explanation": "Trên lĩnh vực văn hóa - tư tưởng, chủ nghĩa Mác - Lênin giữ vai trò hệ tư tưởng chủ đạo, định hướng xây dựng nền văn hóa và con người mới.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -233,6 +247,7 @@
       "Chủ nghĩa xã hội — làm theo năng lực, hưởng theo lao động"
     ],
     "answer": 3,
+    "explanation": "Giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa là chủ nghĩa xã hội, thực hiện nguyên tắc phân phối làm theo năng lực, hưởng theo lao động.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -249,6 +264,7 @@
       "Phân phối bình quân tuyệt đối không phụ thuộc lao động"
     ],
     "answer": 1,
+    "explanation": "Khi lực lượng sản xuất phát triển rất cao ở giai đoạn cộng sản chủ nghĩa, xã hội thực hiện nguyên tắc phân phối làm theo năng lực, hưởng theo nhu cầu.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -265,6 +281,7 @@
       "Mọi giai cấp kể cả giai cấp bóc lột"
     ],
     "answer": 0,
+    "explanation": "Trong lý luận chung của chủ nghĩa Mác - Lênin, một đặc trưng cơ bản của chủ nghĩa xã hội được diễn đạt là xã hội do nhân dân lao động làm chủ.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -281,6 +298,7 @@
       "Đội ngũ doanh nhân làm chủ"
     ],
     "answer": 2,
+    "explanation": "Khác với cách diễn đạt chung trong lý luận Mác - Lênin, Cương lĩnh xây dựng đất nước ở Việt Nam xác định đặc trưng là xã hội do nhân dân làm chủ.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -297,6 +315,7 @@
       "Có 2 hình thức (trực tiếp và gián tiếp); đến nay chưa có nước nào quá độ trực tiếp"
     ],
     "answer": 3,
+    "explanation": "Lý luận nêu hai hình thức quá độ là trực tiếp và gián tiếp; trên thực tế lịch sử đến nay chưa có nước nào quá độ trực tiếp từ chủ nghĩa tư bản phát triển cao.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -313,6 +332,7 @@
       "Quá độ trực tiếp từ chủ nghĩa tư bản phát triển cao lên chủ nghĩa xã hội"
     ],
     "answer": 1,
+    "explanation": "Quá độ bỏ qua chế độ tư bản chủ nghĩa chỉ bỏ qua vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, đồng thời tiếp thu thành tựu khoa học - công nghệ.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -329,6 +349,7 @@
       "Độc lập dân tộc gắn với tự cung tự cấp; đến năm 2045 hoàn thành quá độ trực tiếp lên CNCS"
     ],
     "answer": 0,
+    "explanation": "Mục tiêu tổng quát xây dựng chủ nghĩa xã hội ở Việt Nam là dân giàu, nước mạnh, dân chủ, công bằng, văn minh; phấn đấu đến năm 2045 trở thành nước phát triển, thu nhập cao.",
     "needsReview": false,
     "chapter": 3,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -345,6 +366,7 @@
       "Dân chủ xã hội chủ nghĩa chưa có nhà nước; dân chủ tư sản là nền dân chủ đầu tiên"
     ],
     "answer": 1,
+    "explanation": "Dân chủ nguyên thủy (dân chủ quân sự) là hình thức sơ khai khi chưa có nhà nước; dân chủ chủ nô mới là nền dân chủ đầu tiên gắn với hình thái nhà nước.",
     "needsReview": false,
     "chapter": 4,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -361,6 +383,7 @@
       "Dân chủ quân sự, dân chủ chủ nô và dân chủ tư sản"
     ],
     "answer": 2,
+    "explanation": "Lịch sử nhân loại ghi nhận ba nền dân chủ gắn với hình thái nhà nước: chủ nô, tư sản và xã hội chủ nghĩa; thời phong kiến là chế độ quân chủ chuyên chế.",
     "needsReview": false,
     "chapter": 4,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -377,6 +400,7 @@
       "Dân chủ XHCN chỉ tồn tại về mặt pháp lý, còn dân chủ tư sản tồn tại trên cả kinh tế và chính trị"
     ],
     "answer": 1,
+    "explanation": "Dân chủ tư sản dù tiến bộ về pháp lý nhưng thực chất bảo vệ lợi ích thiểu số tư sản; dân chủ xã hội chủ nghĩa hướng tới quyền làm chủ thực chất của đại đa số nhân dân.",
     "needsReview": false,
     "chapter": 4,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -393,6 +417,7 @@
       "Phạm vi: hành chính, tư pháp; lĩnh vực: giai cấp, xã hội; tính chất: đối nội, đối ngoại"
     ],
     "answer": 0,
+    "explanation": "Chức năng nhà nước xã hội chủ nghĩa được phân loại rõ theo phạm vi (đối nội, đối ngoại), lĩnh vực (kinh tế, chính trị, văn hóa, xã hội) và tính chất (giai cấp, xã hội).",
     "needsReview": false,
     "chapter": 4,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -409,6 +434,7 @@
       "Dân chủ là cơ sở, nền tảng; nhà nước là công cụ thực thi quyền làm chủ của nhân dân"
     ],
     "answer": 3,
+    "explanation": "Dân chủ xã hội chủ nghĩa là cơ sở, nền tảng cho việc xây dựng nhà nước; ngược lại, nhà nước xã hội chủ nghĩa là công cụ quan trọng để thực thi quyền làm chủ của nhân dân.",
     "needsReview": false,
     "chapter": 4,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -425,6 +451,7 @@
       "Dân chủ quân sự (gắn với bộ lạc) và dân chủ đại nghị (chỉ do giai cấp tư sản thực hiện)"
     ],
     "answer": 1,
+    "explanation": "Dân chủ trực tiếp là việc nhân dân tự thể hiện ý chí, hành động trực tiếp; dân chủ gián tiếp là hình thức đại diện thông qua việc giao quyền, ủy quyền cho cơ quan dân cử.",
     "needsReview": false,
     "chapter": 4,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -441,6 +468,7 @@
       "Quyền lực nhà nước phân chia cho các đảng phái chính trị đối lập cạnh tranh"
     ],
     "answer": 2,
+    "explanation": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam tổ chức theo nguyên tắc quyền lực thống nhất, tập trung dân chủ và coi con người là chủ thể, khác với tam quyền phân lập tuyệt đối.",
     "needsReview": false,
     "chapter": 4,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -457,6 +485,7 @@
       "Vị trí tạm thời trong công nghiệp hóa; do tâm lý xã hội quyết định"
     ],
     "answer": 0,
+    "explanation": "Cơ cấu xã hội - giai cấp giữ vị trí quan trọng hàng đầu vì gắn trực tiếp với sở hữu và quyền lực chính trị; sự biến đổi của nó do cơ cấu kinh tế quy định.",
     "needsReview": false,
     "chapter": 5,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -473,6 +502,7 @@
       "Các giai cấp tự động hòa tan ngay từ đầu thời kỳ quá độ lên chủ nghĩa xã hội"
     ],
     "answer": 2,
+    "explanation": "Trong thời kỳ quá độ, các giai cấp vừa đấu tranh vừa liên minh để phát triển; tại Việt Nam, quá trình này vừa tuân theo quy luật chung vừa mang đặc thù riêng.",
     "needsReview": false,
     "chapter": 5,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -489,6 +519,7 @@
       "Đội ngũ doanh nhân"
     ],
     "answer": 1,
+    "explanation": "Cùng với quá trình công nghiệp hóa và đô thị hóa, lao động chuyển dịch mạnh sang công nghiệp và dịch vụ nên giai cấp nông dân giảm dần cả về số lượng lẫn tỷ trọng.",
     "needsReview": false,
     "chapter": 5,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -505,6 +536,7 @@
       "Thị tộc → Bộ lạc → Bộ tộc → Dân tộc"
     ],
     "answer": 3,
+    "explanation": "Theo chủ nghĩa Mác - Lênin, lịch sử hình thức cộng đồng người phát triển tuần tự từ thấp đến cao: thị tộc, bộ lạc, bộ tộc và cao nhất là dân tộc.",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -521,6 +553,7 @@
       "Nghĩa rộng là vùng lãnh thổ; nghĩa hẹp là ngôn ngữ giao tiếp chung"
     ],
     "answer": 0,
+    "explanation": "Nghĩa rộng dùng để chỉ quốc gia dân tộc có chung lãnh thổ, chủ quyền và lịch sử; nghĩa hẹp dùng để chỉ từng cộng đồng tộc người như Kinh, Tày, Thái, Mường.",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -537,6 +570,7 @@
       "Xu hướng phân chia chủng tộc và xu hướng thống trị thuộc địa"
     ],
     "answer": 1,
+    "explanation": "Lênin chỉ ra hai xu hướng khách quan: cộng đồng dân cư muốn tách ra thành lập quốc gia độc lập và các dân tộc muốn liên hiệp lại với nhau.",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -553,6 +587,7 @@
       "Tự quyết về tín ngưỡng tôn giáo"
     ],
     "answer": 2,
+    "explanation": "Trong ba nội dung của Cương lĩnh dân tộc, tự quyết về chính trị là tiên quyết vì quyết định quyền tự do lập quốc hoặc tự nguyện liên hiệp của một dân tộc.",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -569,6 +604,7 @@
       "Đặc điểm nổi bật là thường xuyên xung đột lợi ích; ưu tiên thu hẹp khu vực biên giới"
     ],
     "answer": 1,
+    "explanation": "Truyền thống đoàn kết là đặc điểm nổi bật nhất của dân tộc Việt Nam; chính sách dân tộc ưu tiên phát triển kinh tế - xã hội vùng đồng bào miền núi, vùng khó khăn.",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -585,6 +621,7 @@
       "Thế giới quan duy tâm; nguồn gốc kinh tế - xã hội, nhận thức và tâm lý"
     ],
     "answer": 3,
+    "explanation": "Tôn giáo mang thế giới quan duy tâm vì dựa vào niềm tin siêu nhiên; ba nguồn gốc cơ bản gồm kinh tế - xã hội, nhận thức và tâm lý.",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -601,6 +638,7 @@
       "Xuất hiện trong xã hội xã hội chủ nghĩa; xem cả hai mặt hoàn toàn đồng nhất"
     ],
     "answer": 0,
+    "explanation": "Tính chính trị của tôn giáo chỉ xuất hiện khi xã hội có giai cấp và tư hữu; khi giải quyết phải tách biệt mặt chính trị (lợi ích giai cấp) với mặt tư tưởng (niềm tin).",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -617,6 +655,7 @@
       "Cốt lõi là tách tín đồ khỏi đời sống xã hội; chỉ do Mặt trận Tổ quốc phụ trách"
     ],
     "answer": 2,
+    "explanation": "Công tác tôn giáo ở Việt Nam lấy vận động quần chúng làm nội dung cốt lõi và là trách nhiệm chung của cả hệ thống chính trị dưới sự lãnh đạo của Đảng.",
     "needsReview": false,
     "chapter": 6,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -633,6 +672,7 @@
       "Hôn nhân là quan hệ tự nhiên cùng dòng máu; nuôi dưỡng là quan hệ nền tảng cơ sở"
     ],
     "answer": 1,
+    "explanation": "Quan hệ hôn nhân là nền tảng cơ sở pháp lý và xã hội tạo lập gia đình, còn quan hệ huyết thống là mối liên hệ tự nhiên giữa những người cùng dòng máu.",
     "needsReview": false,
     "chapter": 7,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -649,6 +689,7 @@
       "Gia đình một vợ một chồng; quyền thừa kế thuộc riêng người cha"
     ],
     "answer": 2,
+    "explanation": "Gia đình huyết tộc là hình thức đầu tiên thời quần hôn với sinh hoạt kinh tế tập thể và chưa xác định rõ quan hệ cha mẹ như các hình thái về sau.",
     "needsReview": false,
     "chapter": 7,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -665,6 +706,7 @@
       "Xã hội xã hội chủ nghĩa, khi xác lập chế độ công hữu"
     ],
     "answer": 0,
+    "explanation": "Chế độ tư hữu ra đời trong xã hội chiếm hữu nô lệ làm phát sinh nhu cầu xác định con cái để thừa kế tài sản, thúc đẩy hình thành gia đình một vợ một chồng.",
     "needsReview": false,
     "chapter": 7,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -681,6 +723,7 @@
       "Chức năng tái sản xuất ra con người"
     ],
     "answer": 3,
+    "explanation": "Chỉ có gia đình mới thực hiện chức năng tái sản xuất ra con người một cách tự nhiên để duy trì nòi giống và cung cấp nguồn nhân lực cho xã hội.",
     "needsReview": false,
     "chapter": 7,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -697,6 +740,7 @@
       "Kết hôn và ly hôn đều phải do gia đình hai bên định đoạt"
     ],
     "answer": 1,
+    "explanation": "Nguyên tắc hôn nhân tự nguyện bảo đảm quyền tự do kết hôn và quyền tự do ly hôn khi hôn nhân không thể cứu vãn, nhưng xã hội không khuyến khích việc ly hôn.",
     "needsReview": false,
     "chapter": 7,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",
@@ -713,6 +757,7 @@
       "Phổ biến là hộ đơn thân; chấm dứt hoạt động kinh tế hộ gia đình; bỏ hoàn toàn vai trò giáo dục gia đình"
     ],
     "answer": 2,
+    "explanation": "Gia đình Việt Nam hiện nay phổ biến mô hình hạt nhân hai thế hệ, chuyển từ kinh tế tự cấp tự túc sang kinh tế thị trường và gắn giáo dục gia đình với giáo dục xã hội.",
     "needsReview": false,
     "chapter": 7,
     "set": "Tóm tắt trọng tâm & lưu ý tránh bẫy",

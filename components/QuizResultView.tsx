@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import type { QuestionAttemptRecord } from "@/lib/quiz-types";
 import { NeedsReviewBadge } from "@/components/NeedsReviewBadge";
+import { ExplanationBox } from "@/components/ExplanationBox";
 
 interface QuizResultViewProps {
   setTitle: string;
@@ -180,10 +181,10 @@ export function QuizResultView({
           </button>
         </div>
 
-        {/* Chi tiết từng câu — chỉ hiện đáp án đúng, không có giải thích */}
+        {/* Chi tiết từng câu — hiện đáp án đúng và giải thích nếu có */}
         <section aria-label="Kết quả từng câu" className="mt-8">
           <h2 className="text-sm font-semibold text-[var(--muted)] mb-3">
-            Chi tiết từng câu (chạm để xem đáp án đúng)
+            Chi tiết từng câu (chạm để xem đáp án và giải thích)
           </h2>
           <ul className="divide-y divide-[var(--border)] border-t border-b border-[var(--border)]">
             {records.map((record) => {
@@ -264,6 +265,7 @@ export function QuizResultView({
                       <p className="font-medium text-[var(--correct)]">
                         Đáp án đúng: {q.answer + 1}. {correctLabel}
                       </p>
+                      <ExplanationBox explanation={q.explanation} className="mt-1" />
                     </div>
                   )}
                 </li>

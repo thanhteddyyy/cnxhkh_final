@@ -40,7 +40,7 @@ web
   - **Câu sai & bỏ trống (`localStorage`):**
     - Lưu id câu sai và câu bỏ trống bền vững qua các lần tắt/mở web.
     - Nút **Làm lại câu sai** có ở cả trang kết quả và trang chọn bài.
-    - Khi làm lại câu sai: trả lời đúng thì xóa khỏi danh sách, sai thì giữ lại; chỉ hiện đáp án đúng, không có giải thích.
+    - Khi làm lại câu sai: trả lời đúng thì xóa khỏi danh sách, sai thì giữ lại; hiện đáp án đúng và giải thích ngắn gọn nếu câu hỏi có sẵn (hiện đã phủ đủ 660 câu phần Ngân hàng câu hỏi).
   - **Độ tin cậy dữ liệu & bảo toàn thứ tự:**
     - Không đảo thứ tự lựa chọn (`options[]`).
     - Bỏ qua các câu `answer = null` hoặc lỗi định dạng; một câu lỗi không làm hỏng cả bộ.
@@ -48,7 +48,7 @@ web
   - **Ẩn nguồn tài liệu:** tuyệt đối không hiển thị `sourceFile`, `sourcePage`, số trang, số slide, tên file gốc hay trích dẫn trên giao diện.
 - **Quyết định mở (chưa chốt):**
   - Tên chính thức của ứng dụng (hiện gọi theo mục đích "Ôn thi CNXHKH").
-  - Đợi người dùng duyệt lại 20 câu đang có `needsReview = true` (theo `needs_review.md` và `suspicious_answers.md`).
+  - Đợi người dùng duyệt lại 25 câu đang có `needsReview = true` (theo `needs_review.md` và `suspicious_answers.md`).
 
 ## Evidence on Hand
 - Dữ liệu JSON thật trong `quiz-web/data/`:
@@ -57,7 +57,7 @@ web
   - `quiz-web/data/banks/`: 4 file (`ngan-hang-450.json` — **450 câu**, `tuyen-tap-150.json` — **150 câu**, `tom-tat-trong-tam.json` — **45 câu**, `quiz-khanh-bang.json` — **15 câu**).
 - `quiz-web/needs_review.md` và `quiz-web/suspicious_answers.md`: hồ sơ đối chiếu đáp án.
 - `quiz-web/DESIGN.md`: tài liệu quy tắc thiết kế đã cập nhật.
-- **Không có sẵn (không được bịa đặt):** giải thích đáp án, nội dung lý thuyết, số liệu người dùng, testimonial hay tuyên bố tiếp thị.
+- **Không có sẵn (không được bịa đặt):** nội dung lý thuyết đầy đủ, số liệu người dùng, testimonial hay tuyên bố tiếp thị. (Trường `explanation` chỉ được bổ sung cho 660 câu thuộc `quiz-web/data/banks/`.)
 
 ## Product Principles
 - **Vào thẳng việc luyện đề:** không landing page, không đăng nhập, không bước tải file; mở web là chọn chương hoặc đề và bắt đầu ngay.

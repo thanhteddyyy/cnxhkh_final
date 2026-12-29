@@ -45,10 +45,10 @@
   - Chọn đáp án là khóa câu đó và hiện đúng/sai ngay; ở chế độ **Từng câu** phải bấm nút mới sang câu kế.
 
 ## Kết quả và làm lại câu sai
-- Hiện điểm (thang 10), số câu đúng, sai, bỏ trống và chi tiết từng câu (chỉ hiện đáp án đúng, không có giải thích).
+- Hiện điểm (thang 10), số câu đúng, sai, bỏ trống và chi tiết từng câu (hiển thị đáp án đúng và giải thích ngắn gọn nếu câu hỏi có sẵn).
 - Nút chính: **Làm lại câu sai** (gồm cả câu sai và bỏ trống). Nút phụ: **Làm lại từ đầu** và **Về trang chọn bài**.
 - Lưu id câu sai và câu bỏ trống vào `localStorage`; tắt web mở lại vẫn còn.
-- Khi làm lại câu sai: không giới hạn giờ, chỉ hiện đáp án đúng (không có giải thích). Trả lời đúng thì xóa khỏi danh sách đã lưu, sai thì giữ lại; bấm nút mới sang câu kế.
+- Khi làm lại câu sai: không giới hạn giờ, hiện đáp án đúng và giải thích (nếu có). Trả lời đúng thì xóa khỏi danh sách đã lưu, sai thì giữ lại; bấm nút mới sang câu kế.
 
 ## Câu cần kiểm tra lại
 - Câu có `needsReview = true` hiện nhãn nhỏ "Cần kiểm tra lại" (icon + chữ, màu trung tính, không giống màu đúng/sai) ngay cạnh số câu ở cả ba chế độ làm bài, màn Kết quả và màn Làm lại câu sai.

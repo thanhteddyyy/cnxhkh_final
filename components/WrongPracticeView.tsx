@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import type { QuizQuestion } from "@/lib/quiz-types";
 import { NeedsReviewBadge } from "@/components/NeedsReviewBadge";
+import { ExplanationBox } from "@/components/ExplanationBox";
 
 interface WrongPracticeViewProps {
   title: string;
@@ -344,8 +345,8 @@ export function WrongPracticeView({
             })}
           </div>
 
-          {/* Phản hồi: chỉ báo đúng/sai và đáp án đúng, không có giải thích */}
-          <div className="mt-5 min-h-[52px] flex items-center" aria-live="polite">
+          {/* Phản hồi: đúng/sai, đáp án đúng và giải thích nếu có */}
+          <div className="mt-5 min-h-[52px] flex flex-col gap-2.5 justify-center" aria-live="polite">
             {!isAnswered ? (
               <p className="text-sm text-[var(--muted)]">
                 Chọn đáp án để kiểm tra. Trả lời đúng sẽ xóa câu này khỏi danh sách câu sai.
@@ -366,6 +367,9 @@ export function WrongPracticeView({
                   . Câu này vẫn được giữ lại.
                 </span>
               </div>
+            )}
+            {isAnswered && (
+              <ExplanationBox explanation={currentQuestion.explanation} />
             )}
           </div>
         </section>

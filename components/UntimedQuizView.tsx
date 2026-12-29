@@ -16,6 +16,7 @@ import type {
   UntimedLayout,
 } from "@/lib/quiz-types";
 import { NeedsReviewBadge } from "@/components/NeedsReviewBadge";
+import { ExplanationBox } from "@/components/ExplanationBox";
 
 interface UntimedQuizViewProps {
   setTitle: string;
@@ -245,8 +246,8 @@ export function UntimedQuizView({
           })}
         </div>
 
-        {/* Phản hồi ngay dưới lựa chọn, chỉ báo đáp án đúng — không có giải thích */}
-        <div className="mt-4 min-h-[48px] flex items-center" aria-live="polite">
+        {/* Phản hồi ngay dưới lựa chọn, kèm giải thích nếu có */}
+        <div className="mt-4 min-h-[48px] flex flex-col gap-2.5 justify-center" aria-live="polite">
           {!isAnswered ? (
             <p className="text-sm text-[var(--muted)]">
               {layout === "single"
@@ -267,6 +268,7 @@ export function UntimedQuizView({
               </span>
             </div>
           )}
+          {isAnswered && <ExplanationBox explanation={question.explanation} />}
         </div>
       </section>
     );

@@ -29,7 +29,7 @@ export interface SanitizeResult {
  * Kiểm tra từng câu độc lập:
  * - Bỏ qua câu có answer = null hoặc thiếu/sai trường bắt buộc mà không làm hỏng cả bộ.
  * - Giữ nguyên thứ tự options[] để bảo toàn các câu kiểu "Cả A và B đều đúng".
- * - Loại bỏ hoàn toàn sourceFile, sourcePage và explanation khỏi dữ liệu đưa ra UI.
+ * - Giữ lại explanation (nếu có); loại bỏ hoàn toàn sourceFile và sourcePage khỏi dữ liệu đưa ra UI.
  */
 export function sanitizeQuestionList(raw: unknown): SanitizeResult {
   if (!Array.isArray(raw)) {
@@ -87,11 +87,18 @@ export function sanitizeQuestionList(raw: unknown): SanitizeResult {
     const setLabel = typeof candidate.set === "string" ? candidate.set : "";
     const needsReview = candidate.needsReview === true;
 
+    const explanation =
+      typeof candidate.explanation === "string" &&
+      candidate.explanation.trim().length > 0
+        ? candidate.explanation.trim()
+        : undefined;
+
     questions.push({
       id: id.trim(),
       question: question.trim(),
       options: options.map((opt) => opt.trim()),
       answer,
+      ...(explanation ? { explanation } : {}),
       needsReview,
       chapter,
       set: setLabel,

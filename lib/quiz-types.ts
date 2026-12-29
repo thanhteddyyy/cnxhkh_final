@@ -13,6 +13,7 @@ export interface QuizQuestion {
   question: string;
   options: string[];
   answer: number;
+  explanation?: string;
   needsReview: boolean;
   chapter: number | null;
   set: string;
